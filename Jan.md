@@ -1,4 +1,5 @@
 ## Worth checking:
+* [Seven Ways to Think Like a Programmer](http://third-bit.com/2018/03/16/seven-ways.html)
 * [ ] [Machine Learning for Artists](https://ml4a.github.io/)
 * [Neural Style Transfer: Creating Art with Deep Learning using tf.keras and eager execution](https://medium.com/tensorflow/neural-style-transfer-creating-art-with-deep-learning-using-tf-keras-and-eager-execution-7d541ac31398)
 * [The Comprehensive Guide to Speaking at Technology Conferences in 2020](https://www.cfpland.com/guides/speaking/)
