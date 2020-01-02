@@ -1,4 +1,5 @@
 ## Worth checking:
+* [The Comprehensive Guide to Speaking at Technology Conferences in 2020](https://www.cfpland.com/guides/speaking/)
 * [Event Sourcing](https://arkwright.github.io/event-sourcing.html)
 * [What Will Happen In The 2020s](https://avc.com/2020/01/what-will-happen-in-the-2020s/)
 * [Good times create weak men](https://tonsky.me/blog/good-times-weak-men/)
