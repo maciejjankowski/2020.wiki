@@ -1,4 +1,5 @@
 ## Worth checking:
+* [Neural Style Transfer: Creating Art with Deep Learning using tf.keras and eager execution](https://medium.com/tensorflow/neural-style-transfer-creating-art-with-deep-learning-using-tf-keras-and-eager-execution-7d541ac31398)
 * [The Comprehensive Guide to Speaking at Technology Conferences in 2020](https://www.cfpland.com/guides/speaking/)
 * [Event Sourcing](https://arkwright.github.io/event-sourcing.html)
 * [What Will Happen In The 2020s](https://avc.com/2020/01/what-will-happen-in-the-2020s/)
