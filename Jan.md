@@ -1,4 +1,5 @@
 ## Worth checking:
+* [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/2e/)
 * [Home | Mildly entertainingᵝ](https://beepb00p.xyz/)
 * [Alexey Guzey](https://guzey.com/)
 * [Idle Words](https://idlewords.com/)
