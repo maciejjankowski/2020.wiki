@@ -1,4 +1,5 @@
 ## Worth checking:
+* [Terrain rendering algorithm in less than 20 lines of code s-macke/VoxelSpace](https://github.com/s-macke/VoxelSpace)
 * [Any way to find a lost Kindle inside a house?](https://ebooks.stackexchange.com/questions/7357/any-way-to-find-a-lost-kindle-inside-a-house)
 * [training a neural network to create new beetle species](https://www.cunicode.com/works/confusing-coleopterists/#StyleGAN)
 * [Seven Ways to Think Like a Programmer](http://third-bit.com/2018/03/16/seven-ways.html)
