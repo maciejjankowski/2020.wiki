@@ -1,4 +1,5 @@
 ## Worth checking:
+* [I wasted $40k on a fantastic startup idea](https://tjcx.me/posts/i-wasted-40k-on-a-fantastic-startup-idea/)
 * [Dive into Deep Learning¶](https://d2l.ai/)
 * [Simple job queues for Python rq/rq](https://github.com/rq/rq)
 * [Terrain rendering algorithm in less than 20 lines of code s-macke/VoxelSpace](https://github.com/s-macke/VoxelSpace)
