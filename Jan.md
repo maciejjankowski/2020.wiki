@@ -1,4 +1,5 @@
 ## Worth checking:
+* [How The CIA Overthrew Iran's Democracy In 4 Days](https://www.npr.org/2019/01/31/690363402/how-the-cia-overthrew-irans-democracy-in-four-days?t=1578139137988)
 * [historia szpiegowska z czasów zimnej wojny Selectric bug](https://www.cryptomuseum.com/covert/bugs/selectric/)
 * [Amazon Kinesis Video Streams Webrtc awslabs/amazon-kinesis-video-streams-webrtc-sdk-c](https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-c)
 * [I wasted $40k on a fantastic startup idea](https://tjcx.me/posts/i-wasted-40k-on-a-fantastic-startup-idea/)
