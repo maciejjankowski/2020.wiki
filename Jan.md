@@ -1,4 +1,5 @@
 ## Worth checking:
+* [historia szpiegowska z czasów zimnej wojny Selectric bug](https://www.cryptomuseum.com/covert/bugs/selectric/)
 * [Amazon Kinesis Video Streams Webrtc awslabs/amazon-kinesis-video-streams-webrtc-sdk-c](https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-c)
 * [I wasted $40k on a fantastic startup idea](https://tjcx.me/posts/i-wasted-40k-on-a-fantastic-startup-idea/)
 * [Dive into Deep Learning¶](https://d2l.ai/)
