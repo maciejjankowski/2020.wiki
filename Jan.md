@@ -1,4 +1,5 @@
 ## Worth checking:
+* [Dive into Deep Learning¶](https://d2l.ai/)
 * [Simple job queues for Python rq/rq](https://github.com/rq/rq)
 * [Terrain rendering algorithm in less than 20 lines of code s-macke/VoxelSpace](https://github.com/s-macke/VoxelSpace)
 * [Any way to find a lost Kindle inside a house?](https://ebooks.stackexchange.com/questions/7357/any-way-to-find-a-lost-kindle-inside-a-house)
