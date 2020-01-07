@@ -1,3 +1,4 @@
+## [[Feb]] | 
 ## Worth checking:
 * [typing game shooter](https://zty.pe/)
 * [lessons from several years in consulting Embedded Use](https://www.embeddeduse.com/2019/06/26/lessons-from-six-years-as-a-solo-consultant/)
