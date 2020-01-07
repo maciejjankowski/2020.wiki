@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [product I wish existed in 2020 Elad Blog](http://blog.eladgil.com/2020/01/products-i-wish-existed-2020-edition.html)
 * [A general purpose community detection and network embedding library for research built on NetworkX. benedekrozemberczki/karateclub](https://github.com/benedekrozemberczki/karateclub)
 * [typing game shooter](https://zty.pe/)
 * [lessons from several years in consulting Embedded Use](https://www.embeddeduse.com/2019/06/26/lessons-from-six-years-as-a-solo-consultant/)
