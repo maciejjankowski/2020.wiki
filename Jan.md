@@ -1,4 +1,5 @@
 ## Worth checking:
+* [typing game shooter](https://zty.pe/)
 * [lessons from several years in consulting Embedded Use](https://www.embeddeduse.com/2019/06/26/lessons-from-six-years-as-a-solo-consultant/)
 * [How The CIA Overthrew Iran's Democracy In 4 Days](https://www.npr.org/2019/01/31/690363402/how-the-cia-overthrew-irans-democracy-in-four-days?t=1578139137988)
 * [historia szpiegowska z czasów zimnej wojny Selectric bug](https://www.cryptomuseum.com/covert/bugs/selectric/)
