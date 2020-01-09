@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [The Learning Strategies Center - note taking system](http://lsc.cornell.edu/study-skills/cornell-note-taking-system/)
 * [TensorFlow Face Recognition: Three Quick Tutorials](https://missinglink.ai/guides/tensorflow/tensorflow-face-recognition-three-quick-tutorials/)
 * [Face recognition using Tensorflow davidsandberg
 /
