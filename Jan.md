@@ -1,5 +1,8 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Basic Face Recognition System athulpn
+/
+face-authenication](https://github.com/athulpn/face-authenication)
 * [Building a face recognition system with FaceNet](https://medium.com/@athul929/building-a-facial-recognition-system-with-facenet-b9c249c2388a)
 * [unsupervised learning tool from google](https://ai.googleblog.com/2019/12/albert-lite-bert-for-self-supervised.html)
 * [A resource cloud scanner that analyzes and reports wasteful and unused resources to cut unwanted expenses.  similarweb/finala](https://github.com/similarweb/finala)
