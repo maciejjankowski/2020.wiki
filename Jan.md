@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Blog](https://ai.googleblog.com/2019/12/albert-lite-bert-for-self-supervised.html)
 * [A resource cloud scanner that analyzes and reports wasteful and unused resources to cut unwanted expenses.  similarweb/finala](https://github.com/similarweb/finala)
 * [product I wish existed in 2020 Elad Blog](http://blog.eladgil.com/2020/01/products-i-wish-existed-2020-edition.html)
 * [A general purpose community detection and network embedding library for research built on NetworkX. benedekrozemberczki/karateclub](https://github.com/benedekrozemberczki/karateclub)
