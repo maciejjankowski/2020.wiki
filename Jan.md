@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [TensorFlow Face Recognition: Three Quick Tutorials](https://missinglink.ai/guides/tensorflow/tensorflow-face-recognition-three-quick-tutorials/)
 * [Face recognition using Tensorflow davidsandberg
 /
 facenet](https://github.com/davidsandberg/facenet)
