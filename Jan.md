@@ -1,5 +1,8 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Face recognition with deep neural networks cmusatyalab
+/
+openface](https://github.com/cmusatyalab/openface)
 * [Introduction to FaceNet: A Unified Embedding for Face Recognition and Clustering](https://medium.com/analytics-vidhya/introduction-to-facenet-a-unified-embedding-for-face-recognition-and-clustering-dbdac8e6f02)
 * [Basic Face Recognition System athulpn
 /
