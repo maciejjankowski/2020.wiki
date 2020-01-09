@@ -1,5 +1,8 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Face recognition using Tensorflow davidsandberg
+/
+facenet](https://github.com/davidsandberg/facenet)
 * [Face recognition with deep neural networks cmusatyalab
 /
 openface](https://github.com/cmusatyalab/openface)
