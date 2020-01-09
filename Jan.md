@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Introduction to FaceNet: A Unified Embedding for Face Recognition and Clustering](https://medium.com/analytics-vidhya/introduction-to-facenet-a-unified-embedding-for-face-recognition-and-clustering-dbdac8e6f02)
 * [Basic Face Recognition System athulpn
 /
 face-authenication](https://github.com/athulpn/face-authenication)
