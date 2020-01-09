@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Work on these things](https://marginalrevolution.com/marginalrevolution/2019/12/work-on-these-things.html)
 * [Embedded Use](https://www.embeddeduse.com/2019/06/26/lessons-from-six-years-as-a-solo-consultant/)
 * [The Learning Strategies Center - note taking system](http://lsc.cornell.edu/study-skills/cornell-note-taking-system/)
 * [TensorFlow Face Recognition: Three Quick Tutorials](https://missinglink.ai/guides/tensorflow/tensorflow-face-recognition-three-quick-tutorials/)
