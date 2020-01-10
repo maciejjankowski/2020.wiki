@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Managing my personal knowledge base](https://tkainrad.dev/posts/managing-my-personal-knowledge-base/)
 * [bread HOWTO hendricius
 /
 the-bread-code](https://github.com/hendricius/the-bread-code/blob/master/basics/sourdough.md)
