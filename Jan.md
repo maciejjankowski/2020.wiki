@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [boiling-react-down-to-few-lines-in-jquery Hackflow](http://hackflow.com/blog/2015/03/08/boiling-react-down-to-few-lines-in-jquery/)
 * [Managing my personal knowledge base](https://tkainrad.dev/posts/managing-my-personal-knowledge-base/)
 * [bread HOWTO hendricius
 /
