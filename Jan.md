@@ -1,5 +1,8 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [bread HOWTO hendricius
+/
+the-bread-code](https://github.com/hendricius/the-bread-code/blob/master/basics/sourdough.md)
 * [Non Violent Communication workshop](https://www.youtube.com/playlist?list=PLr4ekRTWekfCumxOcwhOVZqZeu9OM3Goz)
 * [Work on these things](https://marginalrevolution.com/marginalrevolution/2019/12/work-on-these-things.html)
 * [Embedded Use](https://www.embeddeduse.com/2019/06/26/lessons-from-six-years-as-a-solo-consultant/)
