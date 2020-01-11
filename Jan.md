@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [How to promote a book when you’re not Tim Ferriss: book marketing for regular people.](https://www.creativindie.com/how-to-promote-a-book-when-youre-not-tim-ferriss-book-marketing-for-regular-people/)
 * [Milvus -- the world's fastest vector search engine milvus-io
 /
 milvus](https://github.com/milvus-io/milvus/)
