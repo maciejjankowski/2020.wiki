@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Reasons not to scoff at ghosts, visions and near-death experiences](https://aeon.co/ideas/ghosts-visions-and-near-death-experiences-can-be-therapeutic)
 * [Understanding Machine Learning: From Theory to Algorithms](https://www.cse.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html)
 * [the medications that change who we are ](https://www.bbc.com/future/article/20200108-the-medications-that-change-who-we-are)
 * [brief guide to startup pivots Elad Blog](http://blog.eladgil.com/2019/05/a-brief-guide-to-startup-pivots-4-types.html)
