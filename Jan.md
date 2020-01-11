@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [the medications that change who we are ](https://www.bbc.com/future/article/20200108-the-medications-that-change-who-we-are)
 * [brief guide to startup pivots Elad Blog](http://blog.eladgil.com/2019/05/a-brief-guide-to-startup-pivots-4-types.html)
 * [HACKADAY](https://hackaday.com/2020/01/09/beos-the-alternate-universes-mac-os-x/)
 * [The Hacker Classics](http://jsomers.net/hn/)
