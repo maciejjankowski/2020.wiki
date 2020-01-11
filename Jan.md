@@ -1,5 +1,8 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Milvus -- the world's fastest vector search engine milvus-io
+/
+milvus](https://github.com/milvus-io/milvus/)
 * [T.S. Eliot letters show love for muse but poet downplays it](https://www.washingtonpost.com/national/ts-eliot-letters-show-love-for-muse-but-poet-downplays-it/2020/01/04/280f1698-2f63-11ea-bffe-020c88b3f120_story.html)
 * [Reasons not to scoff at ghosts, visions and near-death experiences](https://aeon.co/ideas/ghosts-visions-and-near-death-experiences-can-be-therapeutic)
 * [Understanding Machine Learning: From Theory to Algorithms](https://www.cse.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html)
