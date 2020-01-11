@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [brief guide to startup pivots Elad Blog](http://blog.eladgil.com/2019/05/a-brief-guide-to-startup-pivots-4-types.html)
 * [HACKADAY](https://hackaday.com/2020/01/09/beos-the-alternate-universes-mac-os-x/)
 * [The Hacker Classics](http://jsomers.net/hn/)
 * [An Idea From Physics Helps AI See in Higher Dimensions](https://www.quantamagazine.org/an-idea-from-physics-helps-ai-see-in-higher-dimensions-20200109/)
