@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Online speech recognition with wav2letter@anywhere](https://ai.facebook.com/blog/online-speech-recognition-with-wav2letteranywhere/)
 * [These Are the Most Frequently Checked-Out Books in the History of the New York Public Library](https://www.wsj.com/articles/these-are-the-most-frequently-checked-out-books-in-the-history-of-the-new-york-public-library-11578891661)
 * [CleverCSV is a Python package for handling messy CSV files alan-turing-institute
 /
