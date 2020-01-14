@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [How To Invest In Startups Sam Altman](https://blog.samaltman.com/how-to-invest-in-startups)
 * [Why the foundations of physics have not progressed for 40 years](https://iai.tv/articles/why-physics-has-made-no-progress-in-50-years-auid-1292)
 * [Online speech recognition with wav2letter@anywhere](https://ai.facebook.com/blog/online-speech-recognition-with-wav2letteranywhere/)
 * [These Are the Most Frequently Checked-Out Books in the History of the New York Public Library](https://www.wsj.com/articles/these-are-the-most-frequently-checked-out-books-in-the-history-of-the-new-york-public-library-11578891661)
