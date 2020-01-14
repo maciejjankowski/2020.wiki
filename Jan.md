@@ -1,5 +1,8 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [CleverCSV is a Python package for handling messy CSV files alan-turing-institute
+/
+CleverCSV](https://github.com/alan-turing-institute/CleverCSV)
 * [Computer-Designed Organisms](https://cdorgs.github.io/)
 * [A Unified Theory Of Music And Dreaming](https://whatismusic.info/blog/AUnifiedTheoryOfMusicAndDreaming.html) #casual_read
 * [How to promote a book when you’re not Tim Ferriss: book marketing for regular people.](https://www.creativindie.com/how-to-promote-a-book-when-youre-not-tim-ferriss-book-marketing-for-regular-people/)
