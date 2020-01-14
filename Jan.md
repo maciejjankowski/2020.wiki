@@ -1,5 +1,8 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [A low power backscatter camera platform cjosephson
+/
+backcam](https://github.com/cjosephson/backcam)
 * [How To Invest In Startups Sam Altman](https://blog.samaltman.com/how-to-invest-in-startups)
 * [Why the foundations of physics have not progressed for 40 years](https://iai.tv/articles/why-physics-has-made-no-progress-in-50-years-auid-1292)
 * [Online speech recognition with wav2letter@anywhere](https://ai.facebook.com/blog/online-speech-recognition-with-wav2letteranywhere/)
