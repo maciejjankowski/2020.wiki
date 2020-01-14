@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Computer-Designed Organisms](https://cdorgs.github.io/)
 * [A Unified Theory Of Music And Dreaming](https://whatismusic.info/blog/AUnifiedTheoryOfMusicAndDreaming.html) #casual_read
 * [How to promote a book when you’re not Tim Ferriss: book marketing for regular people.](https://www.creativindie.com/how-to-promote-a-book-when-youre-not-tim-ferriss-book-marketing-for-regular-people/)
 * [Milvus -- the world's fastest vector search engine milvus-io
