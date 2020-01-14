@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Three Theories for Why You Have No Time](https://www.theatlantic.com/ideas/archive/2019/12/why-you-never-have-time/603937/)
 * [Show HN: I wrote a book for engineers that want to become Engineering Managers | Hacker News](https://news.ycombinator.com/item?id=22033129)
 * [Ask HN: What has your work taught you that other people don't realize? | Hacker News](https://news.ycombinator.com/item?id=22018946)
 * [A low power backscatter camera platform cjosephson
