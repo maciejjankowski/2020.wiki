@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Ask HN: What has your work taught you that other people don't realize? | Hacker News](https://news.ycombinator.com/item?id=22018946)
 * [A low power backscatter camera platform cjosephson
 /
 backcam](https://github.com/cjosephson/backcam)
