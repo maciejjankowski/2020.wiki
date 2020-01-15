@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [The fundraising CRM for startup founders](https://signal.nfx.com/login)
 * [Working for someone vs. doing your own thing](https://tik.dev/dilemma)
 * [How To Read an Unlabeled Sales Chart](https://www.evanmiller.org/how-to-read-an-unlabeled-sales-chart.html)
 * [Notes on algorithms](https://dev.to/hexangel616/notes-on-algorithms-36pi)
