@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Working for someone vs. doing your own thing](https://tik.dev/dilemma)
 * [How To Read an Unlabeled Sales Chart](https://www.evanmiller.org/how-to-read-an-unlabeled-sales-chart.html)
 * [Notes on algorithms](https://dev.to/hexangel616/notes-on-algorithms-36pi)
 * [Three Theories for Why You Have No Time](https://www.theatlantic.com/ideas/archive/2019/12/why-you-never-have-time/603937/)
