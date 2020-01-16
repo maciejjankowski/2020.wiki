@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [10.3inch E-paper Monitor, HDMI Display Interface, Eye Care](https://www.waveshare.com/eink-disp-103.htm?sku=17660)
 * [Why Japan is so successful at returning lost property](https://www.bbc.com/future/article/20200114-why-japan-is-so-successful-at-returning-lost-property)
 * [The Tokyo Job: Inside Carlos Ghosn’s Escape to Beirut](https://www.bloomberg.com/news/features/2020-01-14/how-nissan-s-carlos-ghosn-was-smuggled-out-of-japan)
 * [DDSP: Differentiable Digital Signal Processing  magenta/ddsp](https://github.com/magenta/ddsp)
