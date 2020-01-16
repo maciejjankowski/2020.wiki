@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Why Japan is so successful at returning lost property](https://www.bbc.com/future/article/20200114-why-japan-is-so-successful-at-returning-lost-property)
 * [The Tokyo Job: Inside Carlos Ghosn’s Escape to Beirut](https://www.bloomberg.com/news/features/2020-01-14/how-nissan-s-carlos-ghosn-was-smuggled-out-of-japan)
 * [DDSP: Differentiable Digital Signal Processing  magenta/ddsp](https://github.com/magenta/ddsp)
 * [ Reverse engineering course by Z0F 0xZ0F/Z0FCourse_ReverseEngineering](https://github.com/0xZ0F/Z0FCourse_ReverseEngineering)
