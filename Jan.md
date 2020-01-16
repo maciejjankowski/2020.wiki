@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [DDSP: Differentiable Digital Signal Processing  magenta/ddsp](https://github.com/magenta/ddsp)
 * [ Reverse engineering course by Z0F 0xZ0F/Z0FCourse_ReverseEngineering](https://github.com/0xZ0F/Z0FCourse_ReverseEngineering)
 * [The fundraising CRM for startup founders](https://signal.nfx.com/login)
 * [Working for someone vs. doing your own thing](https://tik.dev/dilemma)
