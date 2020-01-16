@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [ Reverse engineering course by Z0F 0xZ0F/Z0FCourse_ReverseEngineering](https://github.com/0xZ0F/Z0FCourse_ReverseEngineering)
 * [The fundraising CRM for startup founders](https://signal.nfx.com/login)
 * [Working for someone vs. doing your own thing](https://tik.dev/dilemma)
 * [How To Read an Unlabeled Sales Chart](https://www.evanmiller.org/how-to-read-an-unlabeled-sales-chart.html)
