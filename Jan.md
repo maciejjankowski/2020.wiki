@@ -1,5 +1,8 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [ecommerce python shuup
+/
+shuup](https://github.com/shuup/shuup)
 * [Professors Create Free Research-Backed Games to Train Your Brain](http://www.nyu.edu/about/news-publications/news/2020/january/train-your-brain.html)
 * [Ask HN: Make something of the free time at work | Hacker News](https://news.ycombinator.com/item?id=22074948)
 * [tools that make decisions make me more productive Jack Franklin](https://www.jackfranklin.co.uk/blog/letting-tools-make-choices/)
