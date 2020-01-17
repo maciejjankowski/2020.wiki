@@ -1,11 +1,21 @@
 ## [[Feb]] | 
 ## Worth checking:
+
+### python store fronts
+* [ecommerce for python - Satchless](http://satchless.com/)
+* [A modular, high performance, headless e-commerce storefront mirumee
+/
+saleor](https://github.com/mirumee/saleor)
 * [Modern open source
 online store](https://www.odoo.com/page/open-source-ecommerce)
 * [Django-SHOP documentation](https://django-shop.readthedocs.io/en/latest/)
 * [ecommerce python shuup
 /
 shuup](https://github.com/shuup/shuup)
+
+***
+
+
 * [Professors Create Free Research-Backed Games to Train Your Brain](http://www.nyu.edu/about/news-publications/news/2020/january/train-your-brain.html)
 * [Ask HN: Make something of the free time at work | Hacker News](https://news.ycombinator.com/item?id=22074948)
 * [tools that make decisions make me more productive Jack Franklin](https://www.jackfranklin.co.uk/blog/letting-tools-make-choices/)
