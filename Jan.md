@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [tools that make decisions make me more productive Jack Franklin](https://www.jackfranklin.co.uk/blog/letting-tools-make-choices/)
 * [An ant colony has memories that its individual members don’t have](https://aeon.co/ideas/an-ant-colony-has-memories-that-its-individual-members-dont-have)
 * [10.3inch E-paper Monitor, HDMI Display Interface, Eye Care](https://www.waveshare.com/eink-disp-103.htm?sku=17660)
 * [Why Japan is so successful at returning lost property](https://www.bbc.com/future/article/20200114-why-japan-is-so-successful-at-returning-lost-property)
