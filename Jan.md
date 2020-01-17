@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Professors Create Free Research-Backed Games to Train Your Brain](http://www.nyu.edu/about/news-publications/news/2020/january/train-your-brain.html)
 * [Ask HN: Make something of the free time at work | Hacker News](https://news.ycombinator.com/item?id=22074948)
 * [tools that make decisions make me more productive Jack Franklin](https://www.jackfranklin.co.uk/blog/letting-tools-make-choices/)
 * [An ant colony has memories that its individual members don’t have](https://aeon.co/ideas/an-ant-colony-has-memories-that-its-individual-members-dont-have)
