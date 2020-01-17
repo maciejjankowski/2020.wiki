@@ -1,5 +1,7 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Modern open source
+online store](https://www.odoo.com/page/open-source-ecommerce)
 * [Django-SHOP documentation](https://django-shop.readthedocs.io/en/latest/)
 * [ecommerce python shuup
 /
