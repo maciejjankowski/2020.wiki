@@ -1,3 +1,4 @@
+# [Project Map](https://github.com/maciejjankowski/2019/wiki/Project-Map)
 ## [[Feb]] | 
 ## Worth checking:
 
