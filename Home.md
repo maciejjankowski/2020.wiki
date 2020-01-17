@@ -1,4 +1,5 @@
 Welcome to the 2020 wiki!
+# [Project Map](https://github.com/maciejjankowski/2019/wiki/Project-Map)
 ### [[Jan]] 
 ### [[Feb]]
 ### [[Mar]]
