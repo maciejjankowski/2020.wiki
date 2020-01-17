@@ -1,5 +1,6 @@
 ## [[Feb]] | 
 ## Worth checking:
+* [Django-SHOP documentation](https://django-shop.readthedocs.io/en/latest/)
 * [ecommerce python shuup
 /
 shuup](https://github.com/shuup/shuup)
