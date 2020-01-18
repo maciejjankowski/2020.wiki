@@ -1,6 +1,7 @@
 # [Project Map](https://github.com/maciejjankowski/2019/wiki/Project-Map)
 ## [[Feb]] | 
 ## Worth checking:
+* [The Ultimate Guide to Remote Work](https://zapier.com/learn/remote-work/)
 
 ### python store fronts
 * [ecommerce for python - Satchless](http://satchless.com/)
