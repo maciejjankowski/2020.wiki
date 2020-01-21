@@ -1,6 +1,7 @@
 # [Project Map](https://github.com/maciejjankowski/2019/wiki/Project-Map)
 ## [[Feb]] | 
 ## Worth checking:
+* [Emil’s Story as a Self-Taught AI Researcher](https://blog.floydhub.com/emils-story-as-a-self-taught-ai-researcher/)
 * [1,000 Free Audio Books: Download Great Books for Free](http://www.openculture.com/freeaudiobooks)
 * [Roam: Why I Love It and How I Use It](https://www.nateliason.com/blog/roam)
 * [A small DIY air purifier using off-the-shelf components for under $100  Kels316/DIY-Air-Purifier](https://github.com/Kels316/DIY-Air-Purifier)
