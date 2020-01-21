@@ -1,6 +1,7 @@
 # [Project Map](https://github.com/maciejjankowski/2019/wiki/Project-Map)
 ## [[Feb]] | 
 ## Worth checking:
+* [My story as a self-taught AI researcher | Hacker News](https://news.ycombinator.com/item?id=22101066)
 * [Emil’s Story as a Self-Taught AI Researcher](https://blog.floydhub.com/emils-story-as-a-self-taught-ai-researcher/)
 * [1,000 Free Audio Books: Download Great Books for Free](http://www.openculture.com/freeaudiobooks)
 * [Roam: Why I Love It and How I Use It](https://www.nateliason.com/blog/roam)
