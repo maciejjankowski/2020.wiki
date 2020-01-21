@@ -1,6 +1,7 @@
 # [Project Map](https://github.com/maciejjankowski/2019/wiki/Project-Map)
 ## [[Feb]] | 
 ## Worth checking:
+* [3 tricks to start working despite not feeling like it](https://www.deprocrastination.co/blog/3-tricks-to-start-working-despite-not-feeling-like-it)
 * [The Ultimate Guide to Remote Work](https://zapier.com/learn/remote-work/)
 
 ### python store fronts
