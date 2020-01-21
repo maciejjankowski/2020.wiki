@@ -1,6 +1,7 @@
 # [Project Map](https://github.com/maciejjankowski/2019/wiki/Project-Map)
 ## [[Feb]] | 
 ## Worth checking:
+* [A list of awesome web animation libraries, books, apps etc.  sergey-pimenov/awesome-web-animation](https://github.com/sergey-pimenov/awesome-web-animation)
 * [My story as a self-taught AI researcher | Hacker News](https://news.ycombinator.com/item?id=22101066)
 * [Emil’s Story as a Self-Taught AI Researcher](https://blog.floydhub.com/emils-story-as-a-self-taught-ai-researcher/)
 * [1,000 Free Audio Books: Download Great Books for Free](http://www.openculture.com/freeaudiobooks)
