@@ -1,6 +1,7 @@
 # [Project Map](https://github.com/maciejjankowski/2019/wiki/Project-Map)
 ## [[Feb]] | 
 ## Worth checking:
+* [A small DIY air purifier using off-the-shelf components for under $100  Kels316/DIY-Air-Purifier](https://github.com/Kels316/DIY-Air-Purifier)
 * [3 tricks to start working despite not feeling like it](https://www.deprocrastination.co/blog/3-tricks-to-start-working-despite-not-feeling-like-it)
 * [The Ultimate Guide to Remote Work](https://zapier.com/learn/remote-work/)
 
