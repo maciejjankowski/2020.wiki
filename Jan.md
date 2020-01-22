@@ -1,6 +1,6 @@
 # [Project Map](https://github.com/maciejjankowski/2019/wiki/Project-Map)
 # [[Learning materials]]
-## [[Feb]] | 
+## [[Home]] | [[Feb]] | 
 ## Worth checking:
 * [Dark Horse Discord](https://mule.substack.com/p/dark-horse-discord)
 * [How I write backends  fpereiro/backendlore](https://github.com/fpereiro/backendlore)
