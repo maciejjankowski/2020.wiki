@@ -2,6 +2,7 @@
 # [[Learning materials]]
 ## [[Home]] | [[Feb]] | 
 ## Worth checking:
+* [Show HN: Neon – Generative art piece made using 2D vector field | Hacker News](https://news.ycombinator.com/item?id=22106412)
 * [Show HN: Train a language model to talk like you | Hacker News](https://news.ycombinator.com/item?id=22107144)
 * [Dark Horse Discord](https://mule.substack.com/p/dark-horse-discord)
 * [How I write backends  fpereiro/backendlore](https://github.com/fpereiro/backendlore)
