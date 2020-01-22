@@ -2,6 +2,7 @@
 # [[Learning materials]]
 ## [[Home]] | [[Feb]] | 
 ## Worth checking:
+* [Show HN: Train a language model to talk like you | Hacker News](https://news.ycombinator.com/item?id=22107144)
 * [Dark Horse Discord](https://mule.substack.com/p/dark-horse-discord)
 * [How I write backends  fpereiro/backendlore](https://github.com/fpereiro/backendlore)
 * [A list of awesome web animation libraries, books, apps etc.  sergey-pimenov/awesome-web-animation](https://github.com/sergey-pimenov/awesome-web-animation)
