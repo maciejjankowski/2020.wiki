@@ -2,6 +2,7 @@
 # [[Learning materials]]
 ## [[Home]] | [[Feb]] | 
 ## Worth checking:
+* [Meet your Artificial Self](https://colab.research.google.com/drive/1iHcQ8_K0cfRE3v8QX6FMKAzdSSGtf5IX)
 * [Analogous Colors: Definition, Examples and Schemes](https://www.colorpsychology.org/analogous-colors/)
 * [Show HN: Neon – Generative art piece made using 2D vector field | Hacker News](https://news.ycombinator.com/item?id=22106412)
 * [Show HN: Train a language model to talk like you | Hacker News](https://news.ycombinator.com/item?id=22107144)
