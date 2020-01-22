@@ -2,6 +2,7 @@
 # [[Learning materials]]
 ## [[Home]] | [[Feb]] | 
 ## Worth checking:
+* [PSL Studio Kill: Xylo](https://www.psl.com/feed-posts/psl-studio-kill-xylo)
 * [Why Learn AWK?](https://blog.jpalardy.com/posts/why-learn-awk/)
 * [60 GHz phased array](https://www.hscott.net/a-60-ghz-phased-array-for-10/)
 * [Meet your Artificial Self](https://colab.research.google.com/drive/1iHcQ8_K0cfRE3v8QX6FMKAzdSSGtf5IX)
