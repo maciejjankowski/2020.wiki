@@ -2,6 +2,7 @@
 # [[Learning materials]]
 ## [[Home]] | [[Feb]] | 
 ## Worth checking:
+* [Table Detection, Information Extraction and Structuring using Deep Learning](https://nanonets.com/blog/table-extraction-deep-learning/)
 * [PSL Studio Kill: Xylo](https://www.psl.com/feed-posts/psl-studio-kill-xylo)
 * [Why Learn AWK?](https://blog.jpalardy.com/posts/why-learn-awk/)
 * [60 GHz phased array](https://www.hscott.net/a-60-ghz-phased-array-for-10/)
