@@ -2,6 +2,7 @@
 # [[Learning materials]]
 ## [[Feb]] | 
 ## Worth checking:
+* [How I write backends  fpereiro/backendlore](https://github.com/fpereiro/backendlore)
 * [A list of awesome web animation libraries, books, apps etc.  sergey-pimenov/awesome-web-animation](https://github.com/sergey-pimenov/awesome-web-animation)
 * [My story as a self-taught AI researcher | Hacker News](https://news.ycombinator.com/item?id=22101066)
 * [Emil’s Story as a Self-Taught AI Researcher](https://blog.floydhub.com/emils-story-as-a-self-taught-ai-researcher/)
