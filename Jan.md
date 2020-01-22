@@ -2,6 +2,7 @@
 # [[Learning materials]]
 ## [[Feb]] | 
 ## Worth checking:
+* [Dark Horse Discord](https://mule.substack.com/p/dark-horse-discord)
 * [How I write backends  fpereiro/backendlore](https://github.com/fpereiro/backendlore)
 * [A list of awesome web animation libraries, books, apps etc.  sergey-pimenov/awesome-web-animation](https://github.com/sergey-pimenov/awesome-web-animation)
 * [My story as a self-taught AI researcher | Hacker News](https://news.ycombinator.com/item?id=22101066)
