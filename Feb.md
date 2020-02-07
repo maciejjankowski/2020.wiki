@@ -1,5 +1,7 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Tips from Poland on
+Old-School Zero Waste](https://culture.pl/en/article/tips-from-poland-on-old-school-zero-waste)
 * [mgschwan
 /
 VRWorkout](https://github.com/mgschwan/VRWorkout/)
