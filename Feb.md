@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Seneca on The Shortness of Time](https://fs.blog/2017/03/seneca-on-the-shortness-of-time/)
 * [fuzzy notepad](https://eev.ee/blog/2017/10/07/javascript-got-better-while-i-wasnt-looking/)
 * [5-MeO-DMT: The 20-Minute Psychoactive Toad Experience That’s Transforming Lives](https://www.forbes.com/sites/davidcarpenter/2020/02/02/5-meo-dmt-the-20-minute-psychoactive-toad-experience-thats-transforming-lives/#5e890ffd38a1)
 * [Hard Negotiations: Why a Softer Approach Yields Better Outcomes](https://knowledge.wharton.upenn.edu/article/hard-negotiations-why-a-softer-approach-yields-better-outcomes/)
