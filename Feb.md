@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [5-MeO-DMT: The 20-Minute Psychoactive Toad Experience That’s Transforming Lives](https://www.forbes.com/sites/davidcarpenter/2020/02/02/5-meo-dmt-the-20-minute-psychoactive-toad-experience-thats-transforming-lives/#5e890ffd38a1)
 * [Hard Negotiations: Why a Softer Approach Yields Better Outcomes](https://knowledge.wharton.upenn.edu/article/hard-negotiations-why-a-softer-approach-yields-better-outcomes/)
 * [Tips from Poland on
 Old-School Zero Waste](https://culture.pl/en/article/tips-from-poland-on-old-school-zero-waste)
