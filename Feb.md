@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Hard Negotiations: Why a Softer Approach Yields Better Outcomes](https://knowledge.wharton.upenn.edu/article/hard-negotiations-why-a-softer-approach-yields-better-outcomes/)
 * [Tips from Poland on
 Old-School Zero Waste](https://culture.pl/en/article/tips-from-poland-on-old-school-zero-waste)
 * [mgschwan
