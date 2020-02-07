@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [‘McMillions’: How ex-cop orchestrated $24 million McDonald’s Monopoly scam](https://nypost.com/2020/02/01/mcmillions-how-ex-cop-orchestrated-24-million-mcdonalds-monopoly-scam/)
 * [GAME AI Welcome! It's all free!](http://www.gameaipro.com/)
 * [Seneca on The Shortness of Time](https://fs.blog/2017/03/seneca-on-the-shortness-of-time/)
 * [fuzzy notepad](https://eev.ee/blog/2017/10/07/javascript-got-better-while-i-wasnt-looking/)
