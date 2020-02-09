@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [How do you have deep, written discussions with your teams? | Hacker News](https://news.ycombinator.com/item?id=22081399)
 * [3 tricks to start working despite not feeling like it](https://www.deprocrastination.co/blog/3-tricks-to-start-working-despite-not-feeling-like-it)
 * [Kids do program - Experiences from the course](https://sar3.ch/en/blog/kinder-programmieren-erfahrungen)
 * **[ideas list](https://samsquire.github.io/ideas/)**
