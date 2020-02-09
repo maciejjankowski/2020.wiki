@@ -1,5 +1,8 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [ageitgey
+/
+face_recognition](https://github.com/ageitgey/face_recognition)
 * [Setting Up Your Webcam, Lights, and Audio for Remote Work, Podcasting, Videos, and Streaming](https://mattstauffer.com/blog/setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming/)
 * [Why procrastination is about managing emotions not time](https://www.bbc.com/worklife/article/20200121-why-procrastination-is-about-managing-emotions-not-time)
 * [Barons of Crap](https://thebaffler.com/latest/barons-of-crap-kaiser-schatzlein)
