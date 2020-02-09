@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [3 tricks to start working despite not feeling like it](https://www.deprocrastination.co/blog/3-tricks-to-start-working-despite-not-feeling-like-it)
 * [Kids do program - Experiences from the course](https://sar3.ch/en/blog/kinder-programmieren-erfahrungen)
 * **[ideas list](https://samsquire.github.io/ideas/)**
 * [ageitgey
