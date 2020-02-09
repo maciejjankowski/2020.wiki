@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Kids do program - Experiences from the course](https://sar3.ch/en/blog/kinder-programmieren-erfahrungen)
 * **[ideas list](https://samsquire.github.io/ideas/)**
 * [ageitgey
 /
