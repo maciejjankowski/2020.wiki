@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* **[ideas list](https://samsquire.github.io/ideas/)**
 * [ageitgey
 /
 face_recognition](https://github.com/ageitgey/face_recognition)
