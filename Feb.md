@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* **https://tonejs.github.io/docs/13.8.25/AMOscillator**
 * [School
 for The Work](https://thework.com/school-for-the-work-byron-katie/)
 * [How do you have deep, written discussions with your teams? | Hacker News](https://news.ycombinator.com/item?id=22081399)
