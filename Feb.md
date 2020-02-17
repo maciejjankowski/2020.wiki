@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Bot detection 101: How to detect web bots?](https://antoinevastel.com/javascript/2020/02/09/detecting-web-bots.html)
 * [Rollerball Pens That Use Fountain Pen Ink](https://unsharpen.com/rollerball-pen-fountain-pen-ink/)
 * [VGraupera
 /
