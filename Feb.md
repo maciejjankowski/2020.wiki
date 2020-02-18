@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [productivity in one text file - One file to rule them all](https://jeffhuang.com/productivity_text_file/)
 * [How To Grip A Pen???](https://mlu.red/muse/52609266310.html)
 * [Ask HN: What automation tools have you used to replace mundane activities? | Hacker News](https://news.ycombinator.com/item?id=22345150)
 * [Sherbet: an ergonomic gaming keypad](https://www.billiam.org/2019/05/29/sherbet-an-ergonomic-keypad)
