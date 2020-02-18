@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Building a static serverless website using S3 and CloudFront](https://sanderknape.com/2020/02/building-a-static-serverless-website-using-s3-cloudfront/)
 * [on design thinking - Spectacle of Participation](https://nplusonemag.com/issue-35/reviews/on-design-thinking/)
 null
 * [How I Learned French in 12 Months](http://www.runwes.com/2020/02/11/howilearnedfrench.html)
