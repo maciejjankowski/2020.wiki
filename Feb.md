@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [What 8 years of side projects has taught me](https://www.junglecoder.com/blog/idea-chain-themes)
 * [How To Take Smart Notes: 10 Principles to Revolutionize Your Note-Taking and Writing](https://praxis.fortelabs.co/how-to-take-smart-notes/)
 * [23 rules to run a software startup with minimum hassle](https://www.joisig.com/rules-software-startup-minimum-hassle)
 * [productivity in one text file - One file to rule them all](https://jeffhuang.com/productivity_text_file/)
