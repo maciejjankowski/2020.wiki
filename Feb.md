@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [on design thinking - Spectacle of Participation](https://nplusonemag.com/issue-35/reviews/on-design-thinking/)
 null
 * [How I Learned French in 12 Months](http://www.runwes.com/2020/02/11/howilearnedfrench.html)
 * [sweat equity ventures - VALUE IS EARNED](https://www.sweatequity.vc/)
