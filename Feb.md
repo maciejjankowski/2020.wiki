@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Ask HN: What automation tools have you used to replace mundane activities? | Hacker News](https://news.ycombinator.com/item?id=22345150)
 * [Sherbet: an ergonomic gaming keypad](https://www.billiam.org/2019/05/29/sherbet-an-ergonomic-keypad)
 * [The New Business of AI (and How It’s Different From Traditional Software)](https://a16z.com/2020/02/16/the-new-business-of-ai-and-how-its-different-from-traditional-software/)
 * [Building a static serverless website using S3 and CloudFront](https://sanderknape.com/2020/02/building-a-static-serverless-website-using-s3-cloudfront/)
