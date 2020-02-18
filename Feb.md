@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [angular starter kit - ngx-rocket/starter-kit](https://github.com/ngx-rocket/starter-kit)
 * [Dopamine and temporal difference learning: A fruitful relationship between neuroscience and AI](https://deepmind.com/blog/article/Dopamine-and-temporal-difference-learning-A-fruitful-relationship-between-neuroscience-and-AI)
 * [HOW TO TALK TO YOUR CUSTOMERS](http://howtomarketagame.com/2020/02/17/how-to-talk-to-your-customers/)
 * [What 8 years of side projects has taught me](https://www.junglecoder.com/blog/idea-chain-themes)
