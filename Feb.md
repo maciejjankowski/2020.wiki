@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [sweat equity ventures - VALUE IS EARNED](https://www.sweatequity.vc/)
 * [static site hosting Clodui](https://www.clodui.com/)
 * [jasonmayes/Real-Time-Person-Removal](https://github.com/jasonmayes/Real-Time-Person-Removal)
 * [google
