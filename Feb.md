@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Dopamine and temporal difference learning: A fruitful relationship between neuroscience and AI](https://deepmind.com/blog/article/Dopamine-and-temporal-difference-learning-A-fruitful-relationship-between-neuroscience-and-AI)
 * [HOW TO TALK TO YOUR CUSTOMERS](http://howtomarketagame.com/2020/02/17/how-to-talk-to-your-customers/)
 * [What 8 years of side projects has taught me](https://www.junglecoder.com/blog/idea-chain-themes)
 * [How To Take Smart Notes: 10 Principles to Revolutionize Your Note-Taking and Writing](https://praxis.fortelabs.co/how-to-take-smart-notes/)
