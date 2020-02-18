@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [How I Learned French in 12 Months](http://www.runwes.com/2020/02/11/howilearnedfrench.html)
 * [sweat equity ventures - VALUE IS EARNED](https://www.sweatequity.vc/)
 * [static site hosting Clodui](https://www.clodui.com/)
 * [jasonmayes/Real-Time-Person-Removal](https://github.com/jasonmayes/Real-Time-Person-Removal)
