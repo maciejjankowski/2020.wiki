@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [CV junior java developera](https://4programmers.net/Forum/Kariera/310158-cv_junior_java_developera)
 * [Recenzja CV młodego programisty](https://devstyle.pl/2016/05/16/recenzja-cv-mlodego-programisty/)
 * [CV programisty - Jak napisać dobre CV do IT?](https://kodilla.com/pl/blog/cv-programisty)
 * [Wyzwanie Junior Developer: Jak napisać CV i przygotować się do rozmowy rekrutacyjnej](https://www.wakeupandcode.pl/jak-napisac-cv-junior-developer/)
