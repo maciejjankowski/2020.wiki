@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [How to Collaborate with People You Don’t Like](https://hbr.org/2018/12/how-to-collaborate-with-people-you-dont-like)
 * [Jak junior developer powinien przygotować się do szukania pracy](https://geek.justjoin.it/junior-developer-przygotowac-sie-szukania-pracy/)
 * [GIRL INTO THE CODE](http://www.girlintothecode.pl/praca/cv-junior-front-end-developera/)
 * [CV programisty. Jak powinno wyglądać?](https://bulldogjob.pl/news/56-cv-programisty-jak-powinno-wygladac)
