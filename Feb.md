@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Recenzja CV młodego programisty](https://devstyle.pl/2016/05/16/recenzja-cv-mlodego-programisty/)
 * [CV programisty - Jak napisać dobre CV do IT?](https://kodilla.com/pl/blog/cv-programisty)
 * [Wyzwanie Junior Developer: Jak napisać CV i przygotować się do rozmowy rekrutacyjnej](https://www.wakeupandcode.pl/jak-napisac-cv-junior-developer/)
 * [angular starter kit - ngx-rocket/starter-kit](https://github.com/ngx-rocket/starter-kit)
