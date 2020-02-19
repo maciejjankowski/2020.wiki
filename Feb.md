@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [CV programisty - Jak napisać dobre CV do IT?](https://kodilla.com/pl/blog/cv-programisty)
 * [Wyzwanie Junior Developer: Jak napisać CV i przygotować się do rozmowy rekrutacyjnej](https://www.wakeupandcode.pl/jak-napisac-cv-junior-developer/)
 * [angular starter kit - ngx-rocket/starter-kit](https://github.com/ngx-rocket/starter-kit)
 * [Dopamine and temporal difference learning: A fruitful relationship between neuroscience and AI](https://deepmind.com/blog/article/Dopamine-and-temporal-difference-learning-A-fruitful-relationship-between-neuroscience-and-AI)
