@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Jak junior developer powinien przygotować się do szukania pracy](https://geek.justjoin.it/junior-developer-przygotowac-sie-szukania-pracy/)
 * [GIRL INTO THE CODE](http://www.girlintothecode.pl/praca/cv-junior-front-end-developera/)
 * [CV programisty. Jak powinno wyglądać?](https://bulldogjob.pl/news/56-cv-programisty-jak-powinno-wygladac)
 * [CV junior java developera](https://4programmers.net/Forum/Kariera/310158-cv_junior_java_developera)
