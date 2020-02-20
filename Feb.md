@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Create a First-Person Shooter In Godot – Part 1](https://godottutorials.pro/fps-godot-tutorial/)
 * [remote work - Asynchronous Meetings](https://www.yac.chat/blog/the-shifting-state-of-remote-work)
 * [ An interactive demo walk-through tagspace/trevor-demo](https://github.com/tagspace/trevor-demo)
 * [How to Collaborate with People You Don’t Like](https://hbr.org/2018/12/how-to-collaborate-with-people-you-dont-like)
