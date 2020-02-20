@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [remote work - Asynchronous Meetings](https://www.yac.chat/blog/the-shifting-state-of-remote-work)
 * [ An interactive demo walk-through tagspace/trevor-demo](https://github.com/tagspace/trevor-demo)
 * [How to Collaborate with People You Don’t Like](https://hbr.org/2018/12/how-to-collaborate-with-people-you-dont-like)
 * [Jak junior developer powinien przygotować się do szukania pracy](https://geek.justjoin.it/junior-developer-przygotowac-sie-szukania-pracy/)
