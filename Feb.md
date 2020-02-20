@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Learn Authentication The Hard Way: Part Three](https://www.andrew-best.com/posts/learn-auth-the-hard-way-part-three/)
 * [Explorable Explanations](https://explorabl.es/)
 * [Create a First-Person Shooter In Godot – Part 1](https://godottutorials.pro/fps-godot-tutorial/)
 * [remote work - Asynchronous Meetings](https://www.yac.chat/blog/the-shifting-state-of-remote-work)
