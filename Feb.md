@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [How to Write Usefully](http://paulgraham.com/useful.html)
 * [wysiwyg scripting language scraper syscolabs/kasaya](https://github.com/syscolabs/kasaya)
 * [Learn Authentication The Hard Way: Part Three](https://www.andrew-best.com/posts/learn-auth-the-hard-way-part-three/)
 * [Explorable Explanations](https://explorabl.es/)
