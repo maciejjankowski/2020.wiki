@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Sign up for my personal mailing list](https://www.behaviormodel.org/)
 * [MEVN ecommerce solution](https://github.com/Viveckh/Veniqa)
 * [UNIVERSALHARMONY.INFO](https://universalharmony.info/?fbclid=IwAR3-voryxWh6BfXt2-h2T0pReHpIpZHXDLpFhbIWqbIr0LCpaKq_m1GTZW0)
 * [Unix Toolbox](http://cb.vu/unixtoolbox.xhtml)
