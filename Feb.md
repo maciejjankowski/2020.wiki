@@ -1,6 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
-* [Maxime Louis-Courcier](https://maximelouis.com/paper-clay-air-humidifier)
+* [paper-clay-air-humidifier](https://maximelouis.com/paper-clay-air-humidifier)
 * [THE HOLLOWAY GUIDE TO
 Equity Compensation](https://www.holloway.com/g/equity-compensation)
 * [Sign up for my personal mailing list](https://www.behaviormodel.org/)
