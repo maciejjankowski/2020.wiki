@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [google NLP T5](https://ai.googleblog.com/2020/02/exploring-transfer-learning-with-t5.html)
 * [How To Design Mobile Apps For One-Hand Usage](https://www.smashingmagazine.com/2020/02/design-mobile-apps-one-hand-usage/)
 * [paper-clay-air-humidifier](https://maximelouis.com/paper-clay-air-humidifier)
 * [THE HOLLOWAY GUIDE TO
