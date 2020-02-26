@@ -1,5 +1,8 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [selenium alternative mherrmann
+/
+helium](https://github.com/mherrmann/helium)
 * [Spout](https://spout.zeal.co/)
 * [REALTIME MUSIC VISUALIZER](http://nestimmersion.ca/nestdrop.html)
 * [short intro to NODE maxogden/art-of-node](https://github.com/maxogden/art-of-node#callbacks)
