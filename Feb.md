@@ -1,5 +1,6 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
+* [Beginner’s Guide to Retrain GPT-2 (117M) to Generate Custom Text Content](https://medium.com/@ngwaifoong92/beginners-guide-to-retrain-gpt-2-117m-to-generate-custom-text-content-8bb5363d8b7f) [[AI]]
 * [Better Language Models
 and Their Implications](https://openai.com/blog/better-language-models/) [[AI]]
 * [A beginner’s guide to training and generating text using GPT2](https://medium.com/@stasinopoulos.dimitrios/a-beginners-guide-to-training-and-generating-text-using-gpt2-c2f2e1fbd10a) [[AI]]
