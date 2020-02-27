@@ -1,7 +1,7 @@
 ## [[Mar]] | [[Jan]]
 ## Worth checking:
 * [Better Language Models
-and Their Implications](https://openai.com/blog/better-language-models/)
+and Their Implications](https://openai.com/blog/better-language-models/) [[AI]]
 * [A beginner’s guide to training and generating text using GPT2](https://medium.com/@stasinopoulos.dimitrios/a-beginners-guide-to-training-and-generating-text-using-gpt2-c2f2e1fbd10a) [[AI]]
 * [How to deal with nested callbacks and avoid “callback hell”](https://www.freecodecamp.org/news/how-to-deal-with-nested-callbacks-and-avoid-callback-hell-1bc8dc4a2012/)
 * [Callback Hell](http://callbackhell.com/)
