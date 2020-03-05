@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [aforensics/HiddenVM](https://github.com/aforensics/HiddenVM)
 * [TONE.JS CORE](https://tonejs.github.io/docs/13.8.25/AMOscillator) [[JS]] [[AUDIO]]
 * [The Illustrated Self-Supervised Learning](https://amitness.com/2020/02/illustrated-self-supervised-learning/)
 * [Little known features of iTerm2](https://banga.github.io/blog/2020/03/02/little-known-features-of-iterm2.html)
