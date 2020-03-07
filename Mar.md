@@ -1,5 +1,8 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [akinomyoga
+/
+cxxmatrix](https://github.com/akinomyoga/cxxmatrix)
 * [aforensics/HiddenVM](https://github.com/aforensics/HiddenVM)
 * [TONE.JS CORE](https://tonejs.github.io/docs/13.8.25/AMOscillator) [[JS]] [[AUDIO]]
 * [The Illustrated Self-Supervised Learning](https://amitness.com/2020/02/illustrated-self-supervised-learning/)
