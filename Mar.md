@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [how to sell to 20m software developers with amazing onboarding experience](https://blog.garrytan.com/masterclass-with-algolia-how-to-capture-the-heart-of-20m-software-developers)
 * [akinomyoga
 /
 cxxmatrix](https://github.com/akinomyoga/cxxmatrix)
