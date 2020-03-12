@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [RedwoodJS](https://redwoodjs.com/)
 * [EvgenyKashin
 /
 stylegan2-distillation](https://github.com/EvgenyKashin/stylegan2-distillation) [[AI]]
