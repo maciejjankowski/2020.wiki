@@ -1,5 +1,8 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [EvgenyKashin
+/
+stylegan2-distillation](https://github.com/EvgenyKashin/stylegan2-distillation) [[AI]]
 * [GitLab's Guide to All-Remote](https://about.gitlab.com/company/culture/all-remote/guide/)
 * [how to sell to 20m software developers with amazing onboarding experience](https://blog.garrytan.com/masterclass-with-algolia-how-to-capture-the-heart-of-20m-software-developers)
 * [akinomyoga
