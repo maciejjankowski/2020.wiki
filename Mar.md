@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [GitLab's Guide to All-Remote](https://about.gitlab.com/company/culture/all-remote/guide/)
 * [how to sell to 20m software developers with amazing onboarding experience](https://blog.garrytan.com/masterclass-with-algolia-how-to-capture-the-heart-of-20m-software-developers)
 * [akinomyoga
 /
