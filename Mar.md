@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Chart Mage – Fast drawing of UML sequence diagrams with textual autocomplete](https://modeling-languages.com/chart-mage-uml-sequence-diagrams-textual-autocomplete/)
 * [MessagePack like json, but fast and small](https://msgpack.org/)
 * [THE CORE TEAM
 THE ECONOMY BOOK](https://core-econ.org/the-economy/index.html)
