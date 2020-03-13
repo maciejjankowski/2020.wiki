@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [PlantText Video Tutorial](https://www.planttext.com/)
 * [Text to UML tools – Fastest way to create your models](https://modeling-languages.com/text-uml-tools-complete-list/)
 * [Curated list of UML tools – 2019 edition](https://modeling-languages.com/uml-tools/#textual)
 * [Chart Mage – Fast drawing of UML sequence diagrams with textual autocomplete](https://modeling-languages.com/chart-mage-uml-sequence-diagrams-textual-autocomplete/)
