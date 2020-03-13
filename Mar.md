@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Curated list of UML tools – 2019 edition](https://modeling-languages.com/uml-tools/#textual)
 * [Chart Mage – Fast drawing of UML sequence diagrams with textual autocomplete](https://modeling-languages.com/chart-mage-uml-sequence-diagrams-textual-autocomplete/)
 * [MessagePack like json, but fast and small](https://msgpack.org/)
 * [THE CORE TEAM
