@@ -1,5 +1,7 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [THE CORE TEAM
+THE ECONOMY BOOK](https://core-econ.org/the-economy/index.html)
 * [Superimposer — combine presentation videos with slides jonhoo
 /
 superimposer](https://github.com/jonhoo/superimposer)
