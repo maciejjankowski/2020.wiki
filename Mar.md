@@ -1,5 +1,8 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Superimposer — combine presentation videos with slides jonhoo
+/
+superimposer](https://github.com/jonhoo/superimposer)
 * [Equipping a home office for your new remote job](https://medium.com/@colindean/equipping-a-home-office-for-your-new-remote-job-f5ef25c34f8d)
 * [Lagrangian Neural Networks](https://greydanus.github.io/2020/03/10/lagrangian-nns/)
 * [Accessibility links](https://www.bbc.com/worklife/article/20200306-the-surprising-truth-about-finding-your-passion-at-work)
