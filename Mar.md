@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [EventBuilder's webinar and events strategies, skills, and tools](https://www.eventbuilder.rocks/blog/10-tactics-for-better-interaction-when-the-webinar-audience-is-listen-only)
 * [The future of work requires a return to apprenticeships](https://www.weforum.org/agenda/2019/12/apprenticeships-future-work-4ir-training-reskilling)
 * [RedwoodJS](https://redwoodjs.com/)
 * [EvgenyKashin
