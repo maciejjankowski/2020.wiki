@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [norns shield](https://market.monome.org/collections/primary/products/norns-shield)
 * [Category: Aquaponics](https://www.arwenvaughan.com/category/aquaponics/)
 * [PlantText Video Tutorial](https://www.planttext.com/)
 * [Text to UML tools – Fastest way to create your models](https://modeling-languages.com/text-uml-tools-complete-list/)
