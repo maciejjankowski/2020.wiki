@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [MessagePack like json, but fast and small](https://msgpack.org/)
 * [THE CORE TEAM
 THE ECONOMY BOOK](https://core-econ.org/the-economy/index.html)
 * [Superimposer — combine presentation videos with slides jonhoo
