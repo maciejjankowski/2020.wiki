@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Accessibility links](https://www.bbc.com/worklife/article/20200306-the-surprising-truth-about-finding-your-passion-at-work)
 * [Peacetime CEO/Wartime CEO](https://a16z.com/2011/04/14/peacetime-ceowartime-ceo-2/)
 * [EventBuilder's webinar and events strategies, skills, and tools](https://www.eventbuilder.rocks/blog/10-tactics-for-better-interaction-when-the-webinar-audience-is-listen-only)
 * [The future of work requires a return to apprenticeships](https://www.weforum.org/agenda/2019/12/apprenticeships-future-work-4ir-training-reskilling)
