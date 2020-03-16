@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Face Recognition Attendance System https://whoiscomingto.party natsu90/whoiscomingto.party](https://github.com/natsu90/whoiscomingto.party)
 * [norns shield](https://market.monome.org/collections/primary/products/norns-shield)
 * [Category: Aquaponics](https://www.arwenvaughan.com/category/aquaponics/)
 * [PlantText Video Tutorial](https://www.planttext.com/)
