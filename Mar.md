@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Open Impulse](http://www.openimpulse.com/blog/products-page/product-category/hb100-microwave-sensor-module/) [[electronics]]
 * [Frequency to voltage converter](http://www.circuitstoday.com/frequency-to-voltage-converter) [[electronics]]
 * [Route. Schedule. Plan. Assign. Pack. Solve. OR-Tools](https://developers.google.com/optimization)
 * [Face Recognition Attendance System https://whoiscomingto.party natsu90/whoiscomingto.party](https://github.com/natsu90/whoiscomingto.party)
