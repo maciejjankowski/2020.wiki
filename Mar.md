@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [How I recorded an album on my own, in my room](https://medium.com/@rodrigo.m.mesquita/what-i-learned-recording-an-alternative-album-on-my-own-in-my-room-c440b8201c9)[[cool stuff]] [[music making]]
 * [the-future-of-design-tools Motion Blog](https://www.getmotion.io/blog/the-future-of-design-tools/)
 * [Series: Vive La Vida Bluetooth			](https://littlegreenviper.com/series/bluetooth/)
 * [CVBoard: new way to play with modular synths](https://www.element14.com/community/community/project14/backtoanalog/blog/2018/12/03/cvboard-new-way-to-play-with-modular-synths)[[electronics]]
