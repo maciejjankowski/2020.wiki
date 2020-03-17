@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Arduino Control Voltage: CVBoard](https://www.artislab.it/en/arduino-control-voltage-cvboard/)[[electronics]]
 * [Sharp GP2Y0A02YK0F Analog Distance Sensor 20-150cm](https://www.pololu.com/product/1137) [[electronics]]
 * [Open Impulse](http://www.openimpulse.com/blog/products-page/product-category/hb100-microwave-sensor-module/) [[electronics]]
 * [Frequency to voltage converter](http://www.circuitstoday.com/frequency-to-voltage-converter) [[electronics]]
