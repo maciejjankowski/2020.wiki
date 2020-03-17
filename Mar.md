@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Series: Vive La Vida Bluetooth			](https://littlegreenviper.com/series/bluetooth/)
 * [CVBoard: new way to play with modular synths](https://www.element14.com/community/community/project14/backtoanalog/blog/2018/12/03/cvboard-new-way-to-play-with-modular-synths)[[electronics]]
 * [Arduino Control Voltage: CVBoard](https://www.artislab.it/en/arduino-control-voltage-cvboard/)[[electronics]]
 * [Sharp GP2Y0A02YK0F Analog Distance Sensor 20-150cm](https://www.pololu.com/product/1137) [[electronics]]
