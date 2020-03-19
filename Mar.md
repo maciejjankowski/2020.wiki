@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Helm is an app that gamifies stress/anxiety/depression management in an actionable manner to provide relief chuabingquan/helm](https://github.com/chuabingquan/helm)
 * [multi protocol IR library arduino](http://www.righto.com/2009/08/multi-protocol-infrared-remote-library.html)
 * [How I recorded an album on my own, in my room](https://medium.com/@rodrigo.m.mesquita/what-i-learned-recording-an-alternative-album-on-my-own-in-my-room-c440b8201c9)[[cool stuff]] [[music making]]
 * [the-future-of-design-tools Motion Blog](https://www.getmotion.io/blog/the-future-of-design-tools/)
