@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [10x more seamless than Zoom](https://remotehour.co/)
 * [A set of over 300 free MIT-licensed high-quality SVG icons for you to use in your web projects.  tabler/tabler-icons](https://github.com/tabler/tabler-icons)
 * [Helm is an app that gamifies stress/anxiety/depression management in an actionable manner to provide relief chuabingquan/helm](https://github.com/chuabingquan/helm)
 * [multi protocol IR library arduino](http://www.righto.com/2009/08/multi-protocol-infrared-remote-library.html)
