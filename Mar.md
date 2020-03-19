@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [A set of over 300 free MIT-licensed high-quality SVG icons for you to use in your web projects.  tabler/tabler-icons](https://github.com/tabler/tabler-icons)
 * [Helm is an app that gamifies stress/anxiety/depression management in an actionable manner to provide relief chuabingquan/helm](https://github.com/chuabingquan/helm)
 * [multi protocol IR library arduino](http://www.righto.com/2009/08/multi-protocol-infrared-remote-library.html)
 * [How I recorded an album on my own, in my room](https://medium.com/@rodrigo.m.mesquita/what-i-learned-recording-an-alternative-album-on-my-own-in-my-room-c440b8201c9)[[cool stuff]] [[music making]]
