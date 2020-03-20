@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [The Tyk Side Project Fund](https://tyk.io/fund/)
 * [Illustrated jq tutorial](https://mosermichael.github.io/jq-illustrated/dir/content.html)
 * [Announcing GraphQLize Alpha](https://www.graphqlize.org/blog/announcing-graphqlize-alpha/)
 * [When to Copy Ideas, When to Steal Ideas](https://davnicwil.com/when-to-copy-ideas-when-to-steal-ideas/)
