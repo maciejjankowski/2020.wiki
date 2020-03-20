@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Build stuff!](https://why.degree/motivation/)
 * [CQRS](https://martinfowler.com/bliki/CQRS.html)
 * **[things you can do with a browser luruke
 /
