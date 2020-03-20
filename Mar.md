@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [CQRS](https://martinfowler.com/bliki/CQRS.html)
 * **[things you can do with a browser luruke
 /
 browser-2020](https://github.com/luruke/browser-2020)**
