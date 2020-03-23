@@ -1,5 +1,8 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [A directory of verified programs that offer grants sakofchit
+/
+fund-my-project](https://github.com/sakofchit/fund-my-project)
 * [Breathing and Exercise: Strength Training for Your Diaphragm](https://www.pennmedicine.org/updates/blogs/musculoskeletal-and-rheumatology/2018/october/breathing-exercises)
 * [A boilerplate for emergency information websites maxboeck
 /
