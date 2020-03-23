@@ -1,5 +1,8 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [A boilerplate for emergency information websites maxboeck
+/
+emergency-site](https://github.com/maxboeck/emergency-site)
 * [The Top Idea in Your Mind](http://www.paulgraham.com/top.html)
 * [Build stuff!](https://why.degree/motivation/)
 * [CQRS](https://martinfowler.com/bliki/CQRS.html)
