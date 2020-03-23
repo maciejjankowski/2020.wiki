@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Breathing and Exercise: Strength Training for Your Diaphragm](https://www.pennmedicine.org/updates/blogs/musculoskeletal-and-rheumatology/2018/october/breathing-exercises)
 * [A boilerplate for emergency information websites maxboeck
 /
 emergency-site](https://github.com/maxboeck/emergency-site)
