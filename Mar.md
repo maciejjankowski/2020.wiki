@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [The Top Idea in Your Mind](http://www.paulgraham.com/top.html)
 * [Build stuff!](https://why.degree/motivation/)
 * [CQRS](https://martinfowler.com/bliki/CQRS.html)
 * **[things you can do with a browser luruke
