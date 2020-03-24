@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [cool markdown docs platform MkDocs](https://www.mkdocs.org/)
 
 * [A directory of verified programs that offer grants + funding towards side projects/startups sakofchit
 /
