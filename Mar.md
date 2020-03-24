@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+
 * [A directory of verified programs that offer grants + funding towards side projects/startups sakofchit
 /
 fund-my-project](https://github.com/sakofchit/fund-my-project)
