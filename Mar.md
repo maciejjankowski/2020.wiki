@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [3 steps to add tests on existing code when you have short deadlines](https://understandlegacycode.com/blog/3-steps-to-add-tests-on-existing-code-when-you-have-short-deadlines/)
 * [ANDROID IN A BOX](https://anbox.io/)
 * [run macOS appps on linux Darling](http://darlinghq.org/)
 * [Web Skills Map](https://andreasbm.github.io/web-skills/)
