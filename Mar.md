@@ -31,7 +31,7 @@ browser-2020](https://github.com/luruke/browser-2020)**
 * [Illustrated jq tutorial](https://mosermichael.github.io/jq-illustrated/dir/content.html)
 * [Announcing GraphQLize Alpha](https://www.graphqlize.org/blog/announcing-graphqlize-alpha/)
 * **[When to Copy Ideas, When to Steal Ideas](https://davnicwil.com/when-to-copy-ideas-when-to-steal-ideas/)**
-* [10x more seamless than Zoom](https://remotehour.co/)
+### * **[10x more seamless than Zoom](https://remotehour.co/)**
 * [A set of over 300 free MIT-licensed high-quality SVG icons for you to use in your web projects.  tabler/tabler-icons](https://github.com/tabler/tabler-icons)
 * [Helm is an app that gamifies stress/anxiety/depression management in an actionable manner to provide relief chuabingquan/helm](https://github.com/chuabingquan/helm)
 * [multi protocol IR library arduino](http://www.righto.com/2009/08/multi-protocol-infrared-remote-library.html)
