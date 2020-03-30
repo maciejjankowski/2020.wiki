@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Making Agile a Reality®](https://agileforall.com/agile-homeschool-update/)
 * [Business Name Generator](https://aidomainsearch.com/business-name-generator)
 * [The Science Behind Making Software Engineering Interviews Truly Predictive of Job Performance](https://www.qualified.io/blog/posts/truly-predictive-software-engineering-interviews)
 * [Tough Call: Handling “Difficult” Remote Conversations Like a Pro](https://www.youtube.com/watch?v=XyM8FRIO0b0)
