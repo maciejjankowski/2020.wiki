@@ -1,5 +1,6 @@
 ## [[Apr]] | [[Feb]] | [[Jan]]
 ## Worth checking:
+* [Tough Call: Handling “Difficult” Remote Conversations Like a Pro](https://www.youtube.com/watch?v=XyM8FRIO0b0)
 * [WiFiPixelController](http://chromatron.io/)
 * [Ask HN: How to self-study physics? | Hacker News](https://news.ycombinator.com/item?id=22682837)
 * [Our Essential List of Free Software for Remote Work](https://puri.sm/posts/our-essential-list-of-free-software-for-remote-work/)
