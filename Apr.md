@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Lessons Learned the Hard Way in Grad School (so far)](https://www.andreykurenkov.com/writing/life/lessons-learned-from-failures/#)
 * [ethical javascript obsessive facts blog](https://www.obsessivefacts.com/blog/2020-04-04-the-javascript-black-hole.html)
 * [Share your desktop from OBS as a webcam in Hangouts, Skype, Zoom etc. for educational and social purposes](https://lukespear.co.uk/blog/share-desktop-as-webcam-in-obs-loopback/)
 * [A Cold Outreach Strategy That Actually Works](https://www.patrickrivera.co/posts/cold-outreach)
