@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Share your desktop from OBS as a webcam in Hangouts, Skype, Zoom etc. for educational and social purposes](https://lukespear.co.uk/blog/share-desktop-as-webcam-in-obs-loopback/)
 * [A Cold Outreach Strategy That Actually Works](https://www.patrickrivera.co/posts/cold-outreach)
 * [neural network audio restoration Blog](https://ai.googleblog.com/2020/04/improving-audio-quality-in-duo-with.html)
 * [WOrk from Home GoWFHTM](https://gowfh.com/)
