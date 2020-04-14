@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Ask HN: How to rediscover the joy of programming? | Hacker News](https://news.ycombinator.com/item?id=22860682)
 * [People with low psychological well-being more likely to report positive outcomes after psychedelic use](https://www.psypost.org/2020/03/people-with-low-psychological-well-being-more-likely-to-report-positive-outcomes-after-psychedelic-use-56296)
 * [A humble guide to database schema design](https://www.mikealche.com/software-development/a-humble-guide-to-database-schema-design)
 * [Lessons Learned the Hard Way in Grad School (so far)](https://www.andreykurenkov.com/writing/life/lessons-learned-from-failures/#)
