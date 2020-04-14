@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [How Conflict can become Nonflict | Amir Kfir | TEDxMünchen](https://www.youtube.com/watch?time_continue=1&v=naHL3PVHYy4)
 * [Ask HN: How to rediscover the joy of programming? | Hacker News](https://news.ycombinator.com/item?id=22860682)
 * [People with low psychological well-being more likely to report positive outcomes after psychedelic use](https://www.psypost.org/2020/03/people-with-low-psychological-well-being-more-likely-to-report-positive-outcomes-after-psychedelic-use-56296)
 * [A humble guide to database schema design](https://www.mikealche.com/software-development/a-humble-guide-to-database-schema-design)
