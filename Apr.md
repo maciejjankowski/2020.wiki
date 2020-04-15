@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Towards an ImageNet Moment for Speech-to-Text](https://thegradient.pub/towards-an-imagenet-moment-for-speech-to-text/)
 * [Uncommon Sense: Moving from a Problem-Focused to Solution-Focused Mindset | Mel Gill | TEDxVarna](https://www.youtube.com/watch?v=9jv4hIsNR1k)
 * [How Conflict can become Nonflict | Amir Kfir | TEDxMünchen](https://www.youtube.com/watch?time_continue=1&v=naHL3PVHYy4)
 * [Ask HN: How to rediscover the joy of programming? | Hacker News](https://news.ycombinator.com/item?id=22860682)
