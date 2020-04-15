@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [make PCB at home with 3d printer STAVROS' STUFF](https://www.stavros.io/posts/make-pcbs-at-home/)
 * [Towards an ImageNet Moment for Speech-to-Text](https://thegradient.pub/towards-an-imagenet-moment-for-speech-to-text/)
 * [Uncommon Sense: Moving from a Problem-Focused to Solution-Focused Mindset | Mel Gill | TEDxVarna](https://www.youtube.com/watch?v=9jv4hIsNR1k)
 * [How Conflict can become Nonflict | Amir Kfir | TEDxMünchen](https://www.youtube.com/watch?time_continue=1&v=naHL3PVHYy4)
