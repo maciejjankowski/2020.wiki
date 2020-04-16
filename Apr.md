@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Free, open-source SQL client for Windows and Mac plotly/falcon](https://github.com/plotly/falcon)
 * [ Open-Source kanban](https://wekan.github.io/)
 * [Using VueJS alongside Django](https://tkainrad.dev/posts/use-vuejs-with-django/)
 * [hasura
