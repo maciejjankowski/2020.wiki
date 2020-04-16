@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [ Open-Source kanban](https://wekan.github.io/)
 * [Using VueJS alongside Django](https://tkainrad.dev/posts/use-vuejs-with-django/)
 * [hasura
 /
