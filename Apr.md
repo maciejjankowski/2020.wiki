@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Using VueJS alongside Django](https://tkainrad.dev/posts/use-vuejs-with-django/)
 * [hasura
 /
 automatic graphql-engine](https://github.com/hasura/graphql-engine/)
