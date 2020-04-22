@@ -1,5 +1,8 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Demystify and debug your sed scripts, from comfort of your terminal. SoptikHa2
+/
+desed](https://github.com/SoptikHa2/desed/)
 * [peer to peer database orbitdb
 /
 orbit-db](https://github.com/orbitdb/orbit-db)
