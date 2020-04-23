@@ -1,5 +1,7 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Learn to Program by
+Creating Working Applications](https://www.jetbrains.com/academy/)
 * [Funding models and progress](https://rootsofprogress.org/funding-models-and-progress)
 * [Demystify and debug your sed scripts, from comfort of your terminal. SoptikHa2
 /
