@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Kurs Online - Python](https://elearning.akademiakodu.pl/product/kurs-python-od-podstaw/)
 * [Learn to Program by
 Creating Working Applications](https://www.jetbrains.com/academy/)
 * [Funding models and progress](https://rootsofprogress.org/funding-models-and-progress)
