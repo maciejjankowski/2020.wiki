@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [textual uml - Use Case Diagram](https://plantuml.com/use-case-diagram)
 * [Kurs Online - Python](https://elearning.akademiakodu.pl/product/kurs-python-od-podstaw/)
 * [Learn to Program by
 Creating Working Applications](https://www.jetbrains.com/academy/)
