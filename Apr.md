@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [](https://www.phoenixframework.org/blog/build-a-real-time-twitter-clone-in-15-minutes-with-live-view-and-phoenix-1-5)
 * [Computer Sciencewithout a computer](https://csunplugged.org/en/)
 * [textual uml - Use Case Diagram](https://plantuml.com/use-case-diagram)
 * [Kurs Online - Python](https://elearning.akademiakodu.pl/product/kurs-python-od-podstaw/)
