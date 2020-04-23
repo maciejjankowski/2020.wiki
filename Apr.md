@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Philip Roth’s Terrible Gift of Intimacy](https://www.theatlantic.com/magazine/archive/2020/05/being-friends-with-philip-roth/609106/)
 * [twitter ckone phoenix](https://www.phoenixframework.org/blog/build-a-real-time-twitter-clone-in-15-minutes-with-live-view-and-phoenix-1-5)
 * [Computer Sciencewithout a computer](https://csunplugged.org/en/)
 * [textual uml - Use Case Diagram](https://plantuml.com/use-case-diagram)
