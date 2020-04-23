@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Computer Sciencewithout a computer](https://csunplugged.org/en/)
 * [textual uml - Use Case Diagram](https://plantuml.com/use-case-diagram)
 * [Kurs Online - Python](https://elearning.akademiakodu.pl/product/kurs-python-od-podstaw/)
 * [Learn to Program by
