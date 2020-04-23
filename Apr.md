@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Funding models and progress](https://rootsofprogress.org/funding-models-and-progress)
 * [Demystify and debug your sed scripts, from comfort of your terminal. SoptikHa2
 /
 desed](https://github.com/SoptikHa2/desed/)
