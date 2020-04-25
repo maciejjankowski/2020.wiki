@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* https://github.com/swiatchmury/aws-egzaminy
 * [ahkscript/awesome-AutoHotkey](https://github.com/ahkscript/awesome-AutoHotkey)
 * [The Day the Genius Died](https://www.theatlantic.com/entertainment/archive/2018/05/the-day-the-genius-died/561029/)
 * [Philip Roth’s Terrible Gift of Intimacy](https://www.theatlantic.com/magazine/archive/2020/05/being-friends-with-philip-roth/609106/)
