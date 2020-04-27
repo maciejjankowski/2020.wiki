@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Ask HN: Not smart enough to a programmer, where to take my life from here? | Hacker News](https://news.ycombinator.com/item?id=22988809)
 * [An introduction to Python and programming for wanna-be data scientists  webartifex/intro-to-python](https://github.com/webartifex/intro-to-python)
 * [Ask HN: Optimal cloud service to run tiny website with back end Python + SQLite? | Hacker News](https://news.ycombinator.com/item?id=22955260)
 * https://github.com/swiatchmury/aws-egzaminy
