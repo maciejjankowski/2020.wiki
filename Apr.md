@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [When writing too much code kills your business](https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975)
 * [Why Did Slack Win Out Over IRC, Anyway?](https://www.vice.com/en_us/article/xw5wvj/why-did-slack-win-out-over-irc-anyway)
 * [Liero online - Player Setup](https://www.webliero.com/)
 * [My Love And Hate Relationship With Hackathons](https://www.devsurvival.com/my-love-and-hate-relationship-with-hackathons/)
