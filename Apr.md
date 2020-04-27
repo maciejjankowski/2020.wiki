@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [My Love And Hate Relationship With Hackathons](https://www.devsurvival.com/my-love-and-hate-relationship-with-hackathons/)
 * [Eloquent JavaScript
 3rd edition](https://eloquentjavascript.net/)
 * [William Braxton Irvine, A Guide to the Good Life](https://hoanhan101.github.io/2020/04/26/guide-to-the-good-life)
