@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [An introduction to Python and programming for wanna-be data scientists  webartifex/intro-to-python](https://github.com/webartifex/intro-to-python)
 * [Ask HN: Optimal cloud service to run tiny website with back end Python + SQLite? | Hacker News](https://news.ycombinator.com/item?id=22955260)
 * https://github.com/swiatchmury/aws-egzaminy
 * [ahkscript/awesome-AutoHotkey](https://github.com/ahkscript/awesome-AutoHotkey)
