@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Ask HN: Optimal cloud service to run tiny website with back end Python + SQLite? | Hacker News](https://news.ycombinator.com/item?id=22955260)
 * https://github.com/swiatchmury/aws-egzaminy
 * [ahkscript/awesome-AutoHotkey](https://github.com/ahkscript/awesome-AutoHotkey)
 * [The Day the Genius Died](https://www.theatlantic.com/entertainment/archive/2018/05/the-day-the-genius-died/561029/)
