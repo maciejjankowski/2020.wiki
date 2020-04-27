@@ -1,5 +1,7 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Eloquent JavaScript
+3rd edition](https://eloquentjavascript.net/)
 * [William Braxton Irvine, A Guide to the Good Life](https://hoanhan101.github.io/2020/04/26/guide-to-the-good-life)
 * [Ask HN: Not smart enough to a programmer, where to take my life from here? | Hacker News](https://news.ycombinator.com/item?id=22988809)
 * [An introduction to Python and programming for wanna-be data scientists  webartifex/intro-to-python](https://github.com/webartifex/intro-to-python)
