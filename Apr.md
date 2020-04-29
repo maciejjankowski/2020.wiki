@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [TMUX FOR MERE MORTALS](https://zserge.com/posts/tmux/)
 * [weird bugs - Software Folklore](http://beza1e1.tuxen.de/lore/index.html)
 * [good writing is a business advantage - Ad Aged](https://adaged.blogspot.com/2020/04/good-writing-is-business-advantage.html)
 * [Programming-Idioms](https://www.programming-idioms.org/about#about-block-all-idioms)
