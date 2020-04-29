@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [68 Bits of Unsolicited Advice](https://kk.org/thetechnium/68-bits-of-unsolicited-advice/)
 * [WHY STARTUPS SHOULD GENERATE ABSOLUTELY CRAZY IDEAS EVERY SINGLE DAY](https://builtin.com/product-management/startups-crazy-ideas)
 * [TMUX FOR MERE MORTALS](https://zserge.com/posts/tmux/)
 * [weird bugs - Software Folklore](http://beza1e1.tuxen.de/lore/index.html)
