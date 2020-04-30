@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [keuristics for effective management  sindi/managers-playbook](https://github.com/ksindi/managers-playbook)
 * [I could do that in a weekend!](https://danluu.com/sounds-easy/)
 * [A state-of-the-art open source chatbot](https://ai.facebook.com/blog/state-of-the-art-open-source-chatbot)
 * [Brian Eno’s 15 Essential Ambient Works](https://www.nytimes.com/2020/04/29/arts/music/brian-eno-ambient-songs.html)
