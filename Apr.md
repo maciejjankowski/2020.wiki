@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [Brian Eno’s 15 Essential Ambient Works](https://www.nytimes.com/2020/04/29/arts/music/brian-eno-ambient-songs.html)
 * [IPFS](https://blog.ipfs.io/2020-04-28-go-ipfs-0-5-0/)
 * [68 Bits of Unsolicited Advice](https://kk.org/thetechnium/68-bits-of-unsolicited-advice/)
 * [WHY STARTUPS SHOULD GENERATE ABSOLUTELY CRAZY IDEAS EVERY SINGLE DAY](https://builtin.com/product-management/startups-crazy-ideas)
