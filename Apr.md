@@ -1,5 +1,6 @@
 ## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
 ## Worth checking:
+* [I could do that in a weekend!](https://danluu.com/sounds-easy/)
 * [A state-of-the-art open source chatbot](https://ai.facebook.com/blog/state-of-the-art-open-source-chatbot)
 * [Brian Eno’s 15 Essential Ambient Works](https://www.nytimes.com/2020/04/29/arts/music/brian-eno-ambient-songs.html)
 * [IPFS](https://blog.ipfs.io/2020-04-28-go-ipfs-0-5-0/)
