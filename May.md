@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [Notion encourages busy-work and I’m tired of it](https://medium.com/diesdas-direct/notion-encourages-busy-work-and-im-tired-of-it-b1e049edb663)
 * [Curated Products from AliExpress](https://discoverali.com/?ref=HN0)
 * [ksindi
 /
