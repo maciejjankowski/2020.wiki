@@ -1,5 +1,8 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [ksindi
+/
+managers-playbook](https://github.com/ksindi/managers-playbook)
 * [Rules of thumb for a 1x developer](https://muldoon.cloud/programming/2020/04/17/programming-rules-thumb.html)
 * [Surprisingly Simple Anti-Dark-Patterns that Build Trust in Ecommerce and Saas](https://capitalandgrowth.org/answers/Article/3202235/Surprisingly-Simple-Anti-Dark-Patterns-that-Build-Trust-in-Ecommerce-and-Saas)
 * https://stackoverflow.com/questions/12978846/python-get-screen-pixel-value-in-os-x
