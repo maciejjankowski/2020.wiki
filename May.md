@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [Curated Products from AliExpress](https://discoverali.com/?ref=HN0)
 * [ksindi
 /
 managers-playbook](https://github.com/ksindi/managers-playbook)
