@@ -1,6 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
-* [The ultimate Flutter Tutorial for beginners](https://milapneupane.com.np/2020/05/01/the-ultimate-flutter-tutorial-for-beginners)
+* [Deep Learning for Guitar Effect Emulation](https://teddykoker.com/2020/05/deep-learning-for-guitar-effect-emulation/)* [The ultimate Flutter Tutorial for beginners](https://milapneupane.com.np/2020/05/01/the-ultimate-flutter-tutorial-for-beginners)
 * [Richard Stallman's personal site.](https://stallman.org/discord.html)
 * [Notion encourages busy-work and I’m tired of it](https://medium.com/diesdas-direct/notion-encourages-busy-work-and-im-tired-of-it-b1e049edb663)
 * [Curated Products from AliExpress](https://discoverali.com/?ref=HN0)
