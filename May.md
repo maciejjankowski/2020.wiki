@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [#47 - Max/MSP & Pure Data: Miller Puckette](https://futureofcoding.org/episodes/047.html)
 * [Building for Flexibility Using Finite State Machines in Django](https://medium.com/@distillerytech/building-for-flexibility-using-finite-state-machines-in-django-2e36ddbd7708)
 * [MCLS encouraging culture of written communication](https://www.mcls.io/blog/encouraging-a-culture-of-written-communication)
 * [Deep Learning for Guitar Effect Emulation](https://teddykoker.com/2020/05/deep-learning-for-guitar-effect-emulation/)
