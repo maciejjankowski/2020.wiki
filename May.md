@@ -1,7 +1,7 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
 * [Building for Flexibility Using Finite State Machines in Django](https://medium.com/@distillerytech/building-for-flexibility-using-finite-state-machines-in-django-2e36ddbd7708)
-* [MCLS](https://www.mcls.io/blog/encouraging-a-culture-of-written-communication)
+* [MCLS encouraging culture of written communication](https://www.mcls.io/blog/encouraging-a-culture-of-written-communication)
 * [Deep Learning for Guitar Effect Emulation](https://teddykoker.com/2020/05/deep-learning-for-guitar-effect-emulation/)
 * [The ultimate Flutter Tutorial for beginners](https://milapneupane.com.np/2020/05/01/the-ultimate-flutter-tutorial-for-beginners)
 * [Richard Stallman's personal site.](https://stallman.org/discord.html)
