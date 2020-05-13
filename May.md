@@ -1,6 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
-
+* [Diagrams as code tool](https://diagrams.mingrammer.com/)
 * [Upload any PDF to make it look like it was scanned!](https://www.scanyourpdf.com/)
 * [#47 - Max/MSP & Pure Data: Miller Puckette](https://futureofcoding.org/episodes/047.html)
 * [Building for Flexibility Using Finite State Machines in Django](https://medium.com/@distillerytech/building-for-flexibility-using-finite-state-machines-in-django-2e36ddbd7708)
