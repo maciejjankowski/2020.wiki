@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [django-viewflow 1.6.1](https://pypi.org/project/django-viewflow/)
 * [Diagrams as code tool](https://diagrams.mingrammer.com/)
 * [Upload any PDF to make it look like it was scanned!](https://www.scanyourpdf.com/)
 * [#47 - Max/MSP & Pure Data: Miller Puckette](https://futureofcoding.org/episodes/047.html)
