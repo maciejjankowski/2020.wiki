@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [How to improve your walking technique](https://www.suunto.com/pl-pl/sports/News-Articles-container-page/how-to-improve-your-walking-technique/)
 * [This Word Does Not Exist](https://www.thisworddoesnotexist.com/)
 * [django-viewflow 1.6.1](https://pypi.org/project/django-viewflow/)
 * [Diagrams as code tool](https://diagrams.mingrammer.com/)
