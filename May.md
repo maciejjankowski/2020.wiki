@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [driving engineers to particular date is harming - The honeymoon](https://iism.org/article/driving-engineers-to-an-arbitrary-date-is-a-value-destroying-mistake-49)
 * [20 Lessons I've Learned As A 15 Year Old Web Developer](https://joshternyak.com/lessons-learned/index.html)
 * [Two lessons on reducing sign-up friction](https://bbirnbaum.com/two-lessons-on-reducing-sign-up-friction/)
 * [White hat social engineering: How to become an admin of a system](https://ramon.dev/business/2020/05/11/become-an-admin.html)
