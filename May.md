@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [TS scripting - Deno 1.0](https://deno.land/v1)
 * [driving engineers to particular date is harming - The honeymoon](https://iism.org/article/driving-engineers-to-an-arbitrary-date-is-a-value-destroying-mistake-49)
 * [20 Lessons I've Learned As A 15 Year Old Web Developer](https://joshternyak.com/lessons-learned/index.html)
 * [Two lessons on reducing sign-up friction](https://bbirnbaum.com/two-lessons-on-reducing-sign-up-friction/)
