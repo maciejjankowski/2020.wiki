@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [White hat social engineering: How to become an admin of a system](https://ramon.dev/business/2020/05/11/become-an-admin.html)
 * [How to improve your walking technique](https://www.suunto.com/pl-pl/sports/News-Articles-container-page/how-to-improve-your-walking-technique/)
 * [This Word Does Not Exist](https://www.thisworddoesnotexist.com/)
 * [django-viewflow 1.6.1](https://pypi.org/project/django-viewflow/)
