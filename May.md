@@ -1,5 +1,7 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [Side Projects
+SHOW OFF, GIVE FEEDBACK, AND GROW](https://sideprojects.net/posts/ugZ55GHCBimcC5jAD/todorant-smart-todo-app-that-tricks-brain-into-completing)
 * [TS scripting - Deno 1.0](https://deno.land/v1)
 * [driving engineers to particular date is harming - The honeymoon](https://iism.org/article/driving-engineers-to-an-arbitrary-date-is-a-value-destroying-mistake-49)
 * [20 Lessons I've Learned As A 15 Year Old Web Developer](https://joshternyak.com/lessons-learned/index.html)
