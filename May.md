@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [LaTeX Coffee Stains](http://hanno-rein.de/archives/349)
 * [Ask HN: What interesting stuff are you browsing? | Hacker News](https://news.ycombinator.com/item?id=23213268)
 * [Gaming and movies on the cloud](https://kta.io/posts/cloud_desktop)
 * [VisuAlgo.net/en](https://visualgo.net/en)
