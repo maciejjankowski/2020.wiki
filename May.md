@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [Discrete Mathematics](http://discrete.openmathbooks.org/dmoi3.html)
 * [Side Projects
 SHOW OFF, GIVE FEEDBACK, AND GROW](https://sideprojects.net/posts/ugZ55GHCBimcC5jAD/todorant-smart-todo-app-that-tricks-brain-into-completing)
 * [TS scripting - Deno 1.0](https://deno.land/v1)
