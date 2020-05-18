@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [Could a Randomness Machine Help You Fight Procrastination?](https://excelerity.com/blog/arne/randomness-jar)
 * [Collections: The Siege of Gondor, Part I: Professionals Talk Logistics](https://acoup.blog/2019/05/10/collections-the-siege-of-gondor/)
 * [LaTeX Coffee Stains](http://hanno-rein.de/archives/349)
 * [Ask HN: What interesting stuff are you browsing? | Hacker News](https://news.ycombinator.com/item?id=23213268)
