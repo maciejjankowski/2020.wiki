@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [Ask HN: Do kids drag your career down? | Hacker News](https://news.ycombinator.com/item?id=23217221)
 * [Discrete Mathematics](http://discrete.openmathbooks.org/dmoi3.html)
 * [Side Projects
 SHOW OFF, GIVE FEEDBACK, AND GROW](https://sideprojects.net/posts/ugZ55GHCBimcC5jAD/todorant-smart-todo-app-that-tricks-brain-into-completing)
