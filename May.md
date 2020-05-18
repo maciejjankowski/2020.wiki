@@ -1,5 +1,6 @@
 ## [[Jun]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]]
 ## Worth checking:
+* [Gaming and movies on the cloud](https://kta.io/posts/cloud_desktop)
 * [VisuAlgo.net/en](https://visualgo.net/en)
 * [Ask HN: Do kids drag your career down? | Hacker News](https://news.ycombinator.com/item?id=23217221)
 * [Discrete Mathematics](http://discrete.openmathbooks.org/dmoi3.html)
