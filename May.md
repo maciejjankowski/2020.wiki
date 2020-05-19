@@ -2,6 +2,8 @@
 ### Django audit trail, history, transaction log:
 * [Django Packages](https://djangopackages.org/grids/g/model-audit/)
 * [django-logdb 1.1](https://pypi.org/project/django-logdb/)
+* [Documentation](https://docs.djangoproject.com/en/3.0/topics/logging/)
+
 
 ## Worth checking:
 * [Retry failed HTTP requests in Angular](https://medium.com/angular-in-depth/retry-failed-http-requests-in-angular-f5959d486294)
