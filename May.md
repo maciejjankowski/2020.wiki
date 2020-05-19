@@ -6,6 +6,7 @@
 
 
 ## Worth checking:
+## * [OPEN COLLECTIVE WorldBrain.io](https://opencollective.com/worldbrain)
 * [What is a control system anyway?](https://feltrac.co/control/2020/01/12/simple-control-systems.html)
 * [§ The Unreasonable Effectiveness Of Declarative Programming](https://bollu.github.io/mathemagic/declarative/index.html)
 * [the technology that changed air travel ](https://retool.com/blog/air-travel-software/)
