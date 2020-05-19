@@ -6,6 +6,7 @@
 
 
 ## Worth checking:
+* [HOW I TRICK MY WELL DEVELOPED PROCRASTINATION SKILLS](https://wolfgang.gassler.org/trick-my-procrastination-skills/)
 * [Retry failed HTTP requests in Angular](https://medium.com/angular-in-depth/retry-failed-http-requests-in-angular-f5959d486294)
 * [Could a Randomness Machine Help You Fight Procrastination?](https://excelerity.com/blog/arne/randomness-jar)
 * [Collections: The Siege of Gondor, Part I: Professionals Talk Logistics](https://acoup.blog/2019/05/10/collections-the-siege-of-gondor/)
