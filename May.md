@@ -6,6 +6,7 @@
 
 
 ## Worth checking:
+* [the technology that changed air travel ](https://retool.com/blog/air-travel-software/)
 * [OP1 patch format /blog](https://schollz.com/blog/op1/)
 * [How Distortion Works in Music](https://benmosheron.gitlab.io/blog/2020/04/26/distortion.html)
 * [HOW I TRICK MY WELL DEVELOPED PROCRASTINATION SKILLS](https://wolfgang.gassler.org/trick-my-procrastination-skills/)
