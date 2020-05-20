@@ -6,6 +6,7 @@
 
 
 ## Worth checking:
+* [4 ways to quiet imposter syndrome and start believing in yourself](https://ideas.ted.com/4-ways-to-quiet-imposter-syndrome-and-start-believing-in-yourself/?utm_campaign=social&utm_medium=referral&utm_source=linkedin.com&utm_content=ideas-blog&utm_term=humanities)
 * [why-singing-can-make-you-feel-better-in-lockdown](https://www.bbc.com/future/article/20200518-why-singing-can-make-you-feel-better-in-lockdown)
 * [Mental Models: The Best Way to Make Intelligent Decisions (109 Models Explained)](https://fs.blog/mental-models/)
 ## * [OPEN COLLECTIVE WorldBrain.io](https://opencollective.com/worldbrain)
