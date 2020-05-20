@@ -6,6 +6,7 @@
 
 
 ## Worth checking:
+* [We've updated our Privacy and Cookies Policy](https://www.bbc.com/future/article/20200518-why-singing-can-make-you-feel-better-in-lockdown)
 * [Mental Models: The Best Way to Make Intelligent Decisions (109 Models Explained)](https://fs.blog/mental-models/)
 ## * [OPEN COLLECTIVE WorldBrain.io](https://opencollective.com/worldbrain)
 * [What is a control system anyway?](https://feltrac.co/control/2020/01/12/simple-control-systems.html)
