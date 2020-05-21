@@ -6,6 +6,7 @@
 
 
 ## Worth checking:
+* [using utm to track action sources - analytics](https://smashnotes.com/updates/how-to-use-utm-parameters-to-grow-your-audience)
 * [Adventures in Data Science with Bash](https://gumroad.com/l/datascience)
 * [Jukebox AI](https://openai.com/blog/jukebox/)
 * [Publish an Angular, React, Svelte, or Vue JavaScript app and API with Azure Static Web Apps](https://docs.microsoft.com/en-us/learn/modules/publish-app-service-static-web-app-api/)
