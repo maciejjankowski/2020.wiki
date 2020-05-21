@@ -6,6 +6,7 @@
 
 
 ## Worth checking:
+* [Adventures in Data Science with Bash](https://gumroad.com/l/datascience)
 * [Jukebox AI](https://openai.com/blog/jukebox/)
 * [Publish an Angular, React, Svelte, or Vue JavaScript app and API with Azure Static Web Apps](https://docs.microsoft.com/en-us/learn/modules/publish-app-service-static-web-app-api/)
 * [The human skills we need in an unpredictable world](https://www.ted.com/talks/margaret_heffernan_the_human_skills_we_need_in_an_unpredictable_world?utm_campaign=social&utm_medium=referral&utm_source=linkedin.com&utm_content=talk&utm_term=business)
