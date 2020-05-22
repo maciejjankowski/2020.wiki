@@ -6,6 +6,7 @@
 
 
 ## Worth checking:
+* [Why the Cessna Is Such a Badass Plane](https://www.popularmechanics.com/flight/a29417998/cessna-badass-plane/)
 * [Stealing Secrets from Developers using Websockets](https://medium.com/@stestagg/stealing-secrets-from-developers-using-websockets-254f98d577a0)
 * [using utm to track action sources - analytics](https://smashnotes.com/updates/how-to-use-utm-parameters-to-grow-your-audience)
 * [Adventures in Data Science with Bash](https://gumroad.com/l/datascience)
