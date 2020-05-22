@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [The GitHub Blog](https://github.blog/2020-05-21-github-protips-tips-tricks-hacks-and-secrets-from-sarah-vessels/)
 * [How do I prevent scrum from turning great developers into average developers?](https://softwareengineering.stackexchange.com/questions/410482/how-do-i-prevent-scrum-from-turning-great-developers-into-average-developers)
 * [Good coders borrow, great coders steal](https://stackoverflow.blog/2020/05/20/good-coders-borrow-great-coders-steal/?cb=1)
 * [Out-of-Sync ‘Loners’ May Secretly Protect Orderly Swarms](https://www.quantamagazine.org/out-of-sync-loners-may-secretly-protect-orderly-swarms-20200521/)
