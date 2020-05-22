@@ -8,7 +8,7 @@
 
 
 ## Worth checking:
-* [Amie Chen - UI Designer/Developer](https://www.amie-chen.com/blog/making-paid-extension/)
+* [Making paid browser extension Amie Chen - UI Designer/Developer](https://www.amie-chen.com/blog/making-paid-extension/)
 * [The Healing Power of Proper Breathing](https://www.wsj.com/articles/the-healing-power-of-proper-breathing-11590098696)
 * [The Market Gardener : A Successful Grower's Handbook for Small-scale Organic Farming](https://www.bookdepository.com/Market-Gardener-Jean-Martin-Fortier/9780865717657/?a_aid=themarketgardener&data1=BOOKPAGE)
 * [Why the Cessna Is Such a Badass Plane](https://www.popularmechanics.com/flight/a29417998/cessna-badass-plane/)
