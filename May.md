@@ -3,6 +3,8 @@
 * [Django Packages](https://djangopackages.org/grids/g/model-audit/)
 * [django-logdb 1.1](https://pypi.org/project/django-logdb/)
 * [Documentation](https://docs.djangoproject.com/en/3.0/topics/logging/)
+* [Developing a billing system with Django](https://dzone.com/articles/development-own-billing-system-0)
+
 
 
 ## Worth checking:
