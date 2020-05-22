@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [The Market Gardener : A Successful Grower's Handbook for Small-scale Organic Farming](https://www.bookdepository.com/Market-Gardener-Jean-Martin-Fortier/9780865717657/?a_aid=themarketgardener&data1=BOOKPAGE)
 * [Why the Cessna Is Such a Badass Plane](https://www.popularmechanics.com/flight/a29417998/cessna-badass-plane/)
 * [Stealing Secrets from Developers using Websockets](https://medium.com/@stestagg/stealing-secrets-from-developers-using-websockets-254f98d577a0)
 * [using utm to track action sources - analytics](https://smashnotes.com/updates/how-to-use-utm-parameters-to-grow-your-audience)
