@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [How do I prevent scrum from turning great developers into average developers?](https://softwareengineering.stackexchange.com/questions/410482/how-do-i-prevent-scrum-from-turning-great-developers-into-average-developers)
 * [Good coders borrow, great coders steal](https://stackoverflow.blog/2020/05/20/good-coders-borrow-great-coders-steal/?cb=1)
 * [Out-of-Sync ‘Loners’ May Secretly Protect Orderly Swarms](https://www.quantamagazine.org/out-of-sync-loners-may-secretly-protect-orderly-swarms-20200521/)
 * [Making paid browser extension Amie Chen - UI Designer/Developer](https://www.amie-chen.com/blog/making-paid-extension/)
