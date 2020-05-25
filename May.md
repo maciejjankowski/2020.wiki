@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Habits of High-Functioning Teams](https://deniseyu.io/2020/05/23/habits-of-high-performing-teams.html)
 * [Self Supervised Representation Learning in NLP](https://amitness.com/2020/05/self-supervised-learning-nlp/)
 * [@adlrocha - Immutable databases](https://adlrocha.substack.com/p/adlrocha-immutable-databases)
 * [Scaling SQLite to 4M QPS on a Single Server (EC2 vs Bare Metal)](https://blog.expensify.com/2018/01/08/scaling-sqlite-to-4m-qps-on-a-single-server/)
