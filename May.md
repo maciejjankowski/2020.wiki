@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Software will eat software in a remote-first world](https://themargins.substack.com/p/software-will-eat-software-in-a-remote)
 * [MINICONF
 CONFERENCE
 MANAGEMENT](https://mini-conf.github.io/index.html)
