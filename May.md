@@ -8,6 +8,9 @@
 
 
 ## Worth checking:
+* [minimaxir
+/
+big-list-of-naughty-strings](https://github.com/minimaxir/big-list-of-naughty-strings)
 * [Habits of High-Functioning Teams](https://deniseyu.io/2020/05/23/habits-of-high-performing-teams.html)
 * [Self Supervised Representation Learning in NLP](https://amitness.com/2020/05/self-supervised-learning-nlp/)
 * [@adlrocha - Immutable databases](https://adlrocha.substack.com/p/adlrocha-immutable-databases)
