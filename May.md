@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [How the biggest consumer apps got their first 1,000 users - Issue 25](https://www.lennyrachitsky.com/p/how-the-biggest-consumer-apps-got)
 * [why-singing-can-make-you-feel-better-in-lockdown](https://www.bbc.com/future/article/20200518-why-singing-can-make-you-feel-better-in-lockdown)
 * [The GitHub Blog](https://github.blog/2020-05-21-github-protips-tips-tricks-hacks-and-secrets-from-sarah-vessels/)
 * [How do I prevent scrum from turning great developers into average developers?](https://softwareengineering.stackexchange.com/questions/410482/how-do-i-prevent-scrum-from-turning-great-developers-into-average-developers)
