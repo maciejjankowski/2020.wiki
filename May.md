@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Running Lisp in Production](https://www.grammarly.com/blog/engineering/running-lisp-in-production/)
 * [Ask HN: If you could work remote where would you live? | Hacker News](https://news.ycombinator.com/item?id=23294799)
 * [How the biggest consumer apps got their first 1,000 users - Issue 25](https://www.lennyrachitsky.com/p/how-the-biggest-consumer-apps-got)
 * [why-singing-can-make-you-feel-better-in-lockdown](https://www.bbc.com/future/article/20200518-why-singing-can-make-you-feel-better-in-lockdown)
