@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Scaling SQLite to 4M QPS on a Single Server (EC2 vs Bare Metal)](https://blog.expensify.com/2018/01/08/scaling-sqlite-to-4m-qps-on-a-single-server/)
 * [Software will eat software in a remote-first world](https://themargins.substack.com/p/software-will-eat-software-in-a-remote)
 * [MINICONF
 CONFERENCE
