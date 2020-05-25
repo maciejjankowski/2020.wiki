@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Room 101](https://gbracha.blogspot.com/2020/05/bits-of-history-words-of-advice.html)
 * [Ask HN: Mental barrier preventing earning more $$$ | Hacker News](https://news.ycombinator.com/item?id=23299315)
 * [minimaxir
 /
