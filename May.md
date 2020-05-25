@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Stop Trying to Make Hard Work Easy](https://superorganizers.substack.com/p/stop-trying-to-make-hard-work-easy)
 * [Librem 15](https://puri.sm/products/librem-15/)
 * [Running Lisp in Production](https://www.grammarly.com/blog/engineering/running-lisp-in-production/)
 * [Ask HN: If you could work remote where would you live? | Hacker News](https://news.ycombinator.com/item?id=23294799)
