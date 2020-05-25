@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Ask HN: Mental barrier preventing earning more $$$ | Hacker News](https://news.ycombinator.com/item?id=23299315)
 * [minimaxir
 /
 big-list-of-naughty-strings](https://github.com/minimaxir/big-list-of-naughty-strings)
@@ -71,16 +72,4 @@ SHOW OFF, GIVE FEEDBACK, AND GROW](https://sideprojects.net/posts/ugZ55GHCBimcC5
 * [Diagrams as code tool](https://diagrams.mingrammer.com/)
 * [Upload any PDF to make it look like it was scanned!](https://www.scanyourpdf.com/)
 * [#47 - Max/MSP & Pure Data: Miller Puckette](https://futureofcoding.org/episodes/047.html)
-* [Building for Flexibility Using Finite State Machines in Django](https://medium.com/@distillerytech/building-for-flexibility-using-finite-state-machines-in-django-2e36ddbd7708)
-* [MCLS encouraging culture of written communication](https://www.mcls.io/blog/encouraging-a-culture-of-written-communication)
-* [Deep Learning for Guitar Effect Emulation](https://teddykoker.com/2020/05/deep-learning-for-guitar-effect-emulation/)
-* [The ultimate Flutter Tutorial for beginners](https://milapneupane.com.np/2020/05/01/the-ultimate-flutter-tutorial-for-beginners)
-* [Richard Stallman's personal site.](https://stallman.org/discord.html)
-* [Notion encourages busy-work and I’m tired of it](https://medium.com/diesdas-direct/notion-encourages-busy-work-and-im-tired-of-it-b1e049edb663)
-* [Curated Products from AliExpress](https://discoverali.com/?ref=HN0)
-* [ksindi
-/
-managers-playbook](https://github.com/ksindi/managers-playbook)
-* [Rules of thumb for a 1x developer](https://muldoon.cloud/programming/2020/04/17/programming-rules-thumb.html)
-* [Surprisingly Simple Anti-Dark-Patterns that Build Trust in Ecommerce and Saas](https://capitalandgrowth.org/answers/Article/3202235/Surprisingly-Simple-Anti-Dark-Patterns-that-Build-Trust-in-Ecommerce-and-Saas)
-* https://stackoverflow.com/questions/12978846/python-get-screen-pixel-value-in-os-x
+* [Buil
