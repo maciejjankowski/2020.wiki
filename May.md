@@ -8,7 +8,7 @@
 
 
 ## Worth checking:
-* [Aquiles Carattino](https://www.aquicarattino.com/blog/how-write-programming-book/)
+* [how to write programming book - Aquiles Carattino](https://www.aquicarattino.com/blog/how-write-programming-book/)
 * [SN74HC14N Single Square Wave Oscillator, Version 2](https://hackaday.io/project/171824-sn74hc14n-single-square-wave-oscillator-version-2)
 * [Becoming Addiction-Free](https://www.stevepavlina.com/blog/2017/02/becoming-addiction-free/)
 * [Room 101](https://gbracha.blogspot.com/2020/05/bits-of-history-words-of-advice.html)
