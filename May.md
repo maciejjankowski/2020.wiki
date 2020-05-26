@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [There's a Massive Antarctic Exploration Vehicle Lost Somewhere at the Bottom of the World](https://www.thedrive.com/news/33433/theres-a-massive-antarctic-exploration-vehicle-lost-somewhere-at-the-bottom-of-the-world)
 * [The Incredible Story of the US Army's Earth-Shaking, Off-Road Land Trains](https://www.thedrive.com/news/33645/the-incredible-story-of-the-us-armys-earth-shaking-off-road-land-trains)
 * [how to write programming book - Aquiles Carattino](https://www.aquicarattino.com/blog/how-write-programming-book/)
 * [SN74HC14N Single Square Wave Oscillator, Version 2](https://hackaday.io/project/171824-sn74hc14n-single-square-wave-oscillator-version-2)
