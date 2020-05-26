@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Two capacitor paradox](https://en.wikipedia.org/wiki/Two_capacitor_paradox)
 * [Ask HN: Examples of great ‘productized consulting’ landing pages? | Hacker News](https://news.ycombinator.com/item?id=23303562)
 * [Underwater basket weaving](https://en.wikipedia.org/wiki/Underwater_basket_weaving)
 * [A No. 1 Hit Vanished From Poland’s Charts. It’s Not Going Quietly.](https://www.nytimes.com/2020/05/22/arts/music/poland-chart-song-removed.html)
