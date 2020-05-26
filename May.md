@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [The ideal tech stack for a personal dev blog in 2020](https://vriad.com/blog/devii/)
 * [Two capacitor paradox](https://en.wikipedia.org/wiki/Two_capacitor_paradox)
 * [Two capacitor paradox](https://en.wikipedia.org/wiki/Two_capacitor_paradox)
 * [Ask HN: Examples of great ‘productized consulting’ landing pages? | Hacker News](https://news.ycombinator.com/item?id=23303562)
