@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Underwater basket weaving](https://en.wikipedia.org/wiki/Underwater_basket_weaving)
 * [A No. 1 Hit Vanished From Poland’s Charts. It’s Not Going Quietly.](https://www.nytimes.com/2020/05/22/arts/music/poland-chart-song-removed.html)
 * [Intelligent disobedience](https://en.wikipedia.org/wiki/Intelligent_disobedience)
 * [Counterfactual Regret Minimization with Kuhn Poker](http://blog.varunajayasiri.com/ml/kuhn_poker.html)
