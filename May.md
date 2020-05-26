@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [A Forgotten Twentieth-Century Photographer’s Wild Portraits of Women in Nature](https://www.newyorker.com/culture/photo-booth/a-forgotten-twentieth-century-photographers-wild-portraits-of-women-in-nature)
 * [The largest collection of startup pitch decks.](https://starthouse.xyz/?ref=hn)
 * [There's a Massive Antarctic Exploration Vehicle Lost Somewhere at the Bottom of the World](https://www.thedrive.com/news/33433/theres-a-massive-antarctic-exploration-vehicle-lost-somewhere-at-the-bottom-of-the-world)
 * [The Incredible Story of the US Army's Earth-Shaking, Off-Road Land Trains](https://www.thedrive.com/news/33645/the-incredible-story-of-the-us-armys-earth-shaking-off-road-land-trains)
