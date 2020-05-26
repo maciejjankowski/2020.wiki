@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Why Marketing Flywheels Work](https://sparktoro.com/blog/why-marketing-flywheels-work/)
 * [The ideal tech stack for a personal dev blog in 2020](https://vriad.com/blog/devii/)
 * [Two capacitor paradox](https://en.wikipedia.org/wiki/Two_capacitor_paradox)
 * [Two capacitor paradox](https://en.wikipedia.org/wiki/Two_capacitor_paradox)
