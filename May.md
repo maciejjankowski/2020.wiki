@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Intelligent disobedience](https://en.wikipedia.org/wiki/Intelligent_disobedience)
 * [Counterfactual Regret Minimization with Kuhn Poker](http://blog.varunajayasiri.com/ml/kuhn_poker.html)
 * [SOD - An Embedded Computer Vision & Machine Learning Library](https://sod.pixlab.io/)
 * [A Forgotten Twentieth-Century Photographer’s Wild Portraits of Women in Nature](https://www.newyorker.com/culture/photo-booth/a-forgotten-twentieth-century-photographers-wild-portraits-of-women-in-nature)
