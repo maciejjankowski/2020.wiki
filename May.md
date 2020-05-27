@@ -8,6 +8,9 @@
 
 
 ## Worth checking:
+* [All Terrain Autonomous Quadruped chinmaynehate
+/
+Venom](https://github.com/chinmaynehate/Venom)
 * [The opensource Firebase alternative.](https://supabase.io/)
 * [Why Marketing Flywheels Work](https://sparktoro.com/blog/why-marketing-flywheels-work/)
 * [The ideal tech stack for a personal dev blog in 2020](https://vriad.com/blog/devii/)
