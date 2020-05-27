@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [A beginners step by step guide to Alloy](https://msitko.pl/blog/2020/05/24/guide-to-alloy.html)
 * [Flipper Zero — Multi-tool Device for Hackers. Lite version based on STM32](https://flipperzero.one/zero#rec180195793)
 * [How a Lazy Bitch like me learned to be Productive](https://www.madisontaskett.com/lazy-bastard-productivity/)
 * [Symbolic Mathematics Finally Yields to Neural Networks](https://www.quantamagazine.org/symbolic-mathematics-finally-yields-to-neural-networks-20200520/)
