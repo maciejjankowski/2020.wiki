@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Symbolic Mathematics Finally Yields to Neural Networks](https://www.quantamagazine.org/symbolic-mathematics-finally-yields-to-neural-networks-20200520/)
 * [All Terrain Autonomous Quadruped chinmaynehate
 /
 Venom](https://github.com/chinmaynehate/Venom)
