@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [modern intuitive terminal text editor](https://micro-editor.github.io/)
 * [Automate data extraction with Web Scraper Cloud](https://webscraper.io/pricing)
 * [introduction htmx HTML markup actions](https://htmx.org/)
 * [Free, no-nonsense, super fast blogging. HermanMartinus
