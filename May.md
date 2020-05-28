@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [psychedelics](https://www.nature.com/articles/s41386-020-0718-8)
 null
 * [AudioMass - Audio Editor](https://audiomass.co/)
 * [modern intuitive terminal text editor](https://micro-editor.github.io/)
