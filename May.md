@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [introduction htmx HTML markup actions](https://htmx.org/)
 * [Free, no-nonsense, super fast blogging. HermanMartinus
 /
 bearblog](https://github.com/HermanMartinus/bearblog/)
