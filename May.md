@@ -8,7 +8,7 @@
 
 
 ## Worth checking:
-null
+* [Rough Notation](https://roughnotation.com/)
 * [psychedelics](https://www.nature.com/articles/s41386-020-0718-8)
 null
 * [AudioMass - Audio Editor](https://audiomass.co/)
