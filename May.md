@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Why Remote Work Is So Hard—and How It Can Be Fixed](https://www.newyorker.com/culture/annals-of-inquiry/can-remote-work-be-fixed)
 * [idea generation - Sam Altman](https://blog.samaltman.com/idea-generation)
 * [Rough Notation](https://roughnotation.com/)
 * [psychedelics](https://www.nature.com/articles/s41386-020-0718-8)
