@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Tools for better thinking](https://untools.co/)
 * [Why Remote Work Is So Hard—and How It Can Be Fixed](https://www.newyorker.com/culture/annals-of-inquiry/can-remote-work-be-fixed)
 * [idea generation - Sam Altman](https://blog.samaltman.com/idea-generation)
 * [Rough Notation](https://roughnotation.com/)
