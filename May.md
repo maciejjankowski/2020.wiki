@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [idea generation - Sam Altman](https://blog.samaltman.com/idea-generation)
 * [Rough Notation](https://roughnotation.com/)
 * [psychedelics](https://www.nature.com/articles/s41386-020-0718-8)
 null
