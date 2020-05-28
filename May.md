@@ -8,6 +8,9 @@
 
 
 ## Worth checking:
+* [Free, no-nonsense, super fast blogging. HermanMartinus
+/
+bearblog](https://github.com/HermanMartinus/bearblog/)
 * [flash games -> HTML5 Play Games at Nitrome.com](http://www.nitrome.com/blog/articles/1427/)
 * [Help, I can’t learn/do something because it is boring!](https://letterstoanewdeveloper.com/2019/09/23/help-i-cant-learn-do-something-because-it-is-boring/)
 * [A beginners step by step guide to Alloy](https://msitko.pl/blog/2020/05/24/guide-to-alloy.html)
