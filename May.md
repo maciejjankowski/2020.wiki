@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [🍕 Slice - how they got their first 1000 users](https://first1000.substack.com/p/-slice?r=1u7h1&utm_campaign=post&utm_medium=web&utm_source=copy)
 * [I wrote a SaaS product because the internet made me believe it'd make me rich | Hacker News](https://news.ycombinator.com/item?id=23343794)
 * [Tools for better thinking](https://untools.co/)
 * [Why Remote Work Is So Hard—and How It Can Be Fixed](https://www.newyorker.com/culture/annals-of-inquiry/can-remote-work-be-fixed)
