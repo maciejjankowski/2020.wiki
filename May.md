@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [I wrote a SaaS product because the internet made me believe it'd make me rich | Hacker News](https://news.ycombinator.com/item?id=23343794)
 * [Tools for better thinking](https://untools.co/)
 * [Why Remote Work Is So Hard—and How It Can Be Fixed](https://www.newyorker.com/culture/annals-of-inquiry/can-remote-work-be-fixed)
 * [idea generation - Sam Altman](https://blog.samaltman.com/idea-generation)
