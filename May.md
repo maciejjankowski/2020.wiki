@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [A simple way to get more value from metrics](https://danluu.com/metrics-analytics/)
 * [THE HARD PART OF LEARNING A LANGUAGE](https://www.hillelwayne.com/post/learning-a-language/)
 * [Meander is a procedural system for generating historical maps of rivers that never existed.](http://roberthodgin.com/project/meander)
 * [Riot Medicine](https://riotmedicine.net/)
