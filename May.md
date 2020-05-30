@@ -8,6 +8,7 @@
 
 
 ## Worth checking:
+* [Meander is a procedural system for generating historical maps of rivers that never existed.](http://roberthodgin.com/project/meander)
 * [Riot Medicine](https://riotmedicine.net/)
 * [Mental models for designers](https://dropbox.design/article/mental-models-for-designers)
 * [🍕 Slice - how they got their first 1000 users](https://first1000.substack.com/p/-slice?r=1u7h1&utm_campaign=post&utm_medium=web&utm_source=copy)
