@@ -3,4 +3,4 @@
 * [video inference for human body pose mkocabas
 /
 VIBE](https://github.com/mkocabas/VIBE)
-https://www.thisdx7cartdoesnotexist.com/
+* https://www.thisdx7cartdoesnotexist.com/
