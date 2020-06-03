@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* https://github.com/johnboiles/obs-mac-virtualcam
 * [Easy P2P file transfer powered by WebRTC cowbell
 /
 sharedrop](https://github.com/cowbell/sharedrop)
