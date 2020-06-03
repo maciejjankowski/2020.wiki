@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [GANs in computer vision - semantic image synthesis and learning a generative model from a single image](https://theaisummer.com/)
 * **[managers playbook ksindi/managers-playbook](https://github.com/ksindi/managers-playbook)**
 * [10 Essential One-To-One Meeting Agendas For Managers](https://www.saberr.com/blog-posts/10-essential-one-to-one-meeting-agendas-for-managers)
 * [A Visual Guide To React Mental Models, Part 2: UseState, UseEffect And Lifecycles](https://obedparla.com/code/a-visual-guide-to-react-mental-models-part-2-use-state-use-effect-and-lifecycles/)
