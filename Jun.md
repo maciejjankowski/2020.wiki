@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Introducing P2P Matrix mesh communicator](https://matrix.org/blog/2020/06/02/introducing-p-2-p-matrix)
 * [GANs in computer vision - semantic image synthesis and learning a generative model from a single image](https://theaisummer.com/)
 * **[managers playbook ksindi/managers-playbook](https://github.com/ksindi/managers-playbook)**
 * [10 Essential One-To-One Meeting Agendas For Managers](https://www.saberr.com/blog-posts/10-essential-one-to-one-meeting-agendas-for-managers)
