@@ -1,5 +1,8 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Easy P2P file transfer powered by WebRTC cowbell
+/
+sharedrop](https://github.com/cowbell/sharedrop)
 * [zero knowledge proof applied to auctions](https://courses.csail.mit.edu/6.857/2019/project/18-doNascimento-Kumari-Ganesan.pdf)
 * [Introducing P2P Matrix mesh communicator](https://matrix.org/blog/2020/06/02/introducing-p-2-p-matrix)
 * [GANs in computer vision - semantic image synthesis and learning a generative model from a single image](https://theaisummer.com/)
