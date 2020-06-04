@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Here’s what I didn’t know about “content”](https://www.matuzo.at/blog/heres-what-i-didnt-know-about-content/)
 * [P2: WordPress for Groups](https://p2theme.com/)
 * [Mute background noise
 in any communication app](https://krisp.ai/)
