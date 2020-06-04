@@ -1,6 +1,7 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
 Django profiling:
+* [gc — Garbage Collector interface](https://docs.python.org/3.8/library/gc.html#gc.DEBUG_LEAK)
 * [memory leaks](https://adamj.eu/tech/2019/09/19/working-around-memory-leaks-in-your-django-app/)
 * [RkBlog](https://rk.edu.pl/en/profiling-django-object-size-and-memory-usage-pympler/)
 * [django profiling hotshot](https://rk.edu.pl/en/django-profiling-hotshot-and-kcachegrind/)
