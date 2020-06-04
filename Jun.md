@@ -1,6 +1,7 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
 Django profiling:
+* [django profiling hotshot](https://rk.edu.pl/en/django-profiling-hotshot-and-kcachegrind/)
 * [Issues](https://code.djangoproject.com/wiki/ProfilingDjango)
 * [How to Profile Memory Usage in Python](https://www.pluralsight.com/blog/tutorials/how-to-profile-memory-usage-in-python)
 * [Hunting for Memory Leaks in Python applications](https://medium.com/zendesk-engineering/hunting-for-memory-leaks-in-python-applications-6824d0518774)
