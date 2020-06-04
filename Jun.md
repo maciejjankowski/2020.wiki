@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Better Writing, Better Communication; 10 Years, 300 Posts, 200,000 Words – 4 Steps to Success](https://fredlybrand.com/2020/05/28/better-writing-better-communication-10-years-300-posts-200000-words-4-steps-to-success/)
 * [Why you will never become rich and famous like Silicon Valley Entrepreneurs](https://allagora.wordpress.com/2020/05/28/why-you-will-never-become-rich-and-famous-like-silicon-valley-entrepreneurs/)
 * [Caleb Ontiveros](https://www.calebontiveros.com/on-disproving-your-own-ideas/)
 * [Misc](https://jborichevskiy.com/ideas/)
