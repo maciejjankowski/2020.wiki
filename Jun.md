@@ -1,5 +1,7 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Mute background noise
+in any communication app](https://krisp.ai/)
 * **[grow your podcast](https://colinkeeley.com/blog/how-to-actually-grow-your-podcast)**
 Django profiling:
 * [gc — Garbage Collector interface](https://docs.python.org/3.8/library/gc.html#gc.DEBUG_LEAK)
