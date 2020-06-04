@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Dear freelancer, protect yourself.](https://cyberomin.github.io/tech/2020/05/30/dear-freelancer-protect-yourself.html)
 * [Do not negotiate with yourself](https://blogofjake.com/2020/05/19/do-not-negotiate-with-yourself/)
 * [Proving Yourself Wrong Will Prove You Right Every Time](https://joebalcom.blog/2020/06/01/be-wrong/)
 * [Caleb Ontiveros](https://www.calebontiveros.com/against-the-ontological-relevance-of-meditation/)
