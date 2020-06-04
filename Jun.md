@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Is a trillion-dollars worth of programming lying on the ground ?](https://blog.cerebralab.com/Is_a_trillion-dollar_worth_of_programming_lying_on_the_ground)
 * **[keyboard layout analyzer Configuration](http://patorjk.com/keyboard-layout-analyzer/#/config)**
 * https://github.com/johnboiles/obs-mac-virtualcam
 * [Easy P2P file transfer powered by WebRTC cowbell
