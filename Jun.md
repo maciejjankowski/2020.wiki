@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Caleb Ontiveros](https://www.calebontiveros.com/against-the-ontological-relevance-of-meditation/)
 * [How to make sure to fail your startup](https://blog.luap.info/how-to-make-sure-to-fail-your-startup.html)
 * [one thing at a time](https://thenuka.io/doing-one-thing-at-a-time/)
 * [Why do you forget most of what you read?](https://blog.viktomas.com/posts/reading-is-hard/)
