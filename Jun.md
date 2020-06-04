@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [How to make sure to fail your startup](https://blog.luap.info/how-to-make-sure-to-fail-your-startup.html)
 * [one thing at a time](https://thenuka.io/doing-one-thing-at-a-time/)
 * [Why do you forget most of what you read?](https://blog.viktomas.com/posts/reading-is-hard/)
 * [Why a CSS Kit made $500K in 3 days!](https://jay.kanakiya.in/blog/why-a-css-kit-made-500k-in-3-days/)
