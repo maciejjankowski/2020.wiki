@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [one thing at a time](https://thenuka.io/doing-one-thing-at-a-time/)
 * [Why do you forget most of what you read?](https://blog.viktomas.com/posts/reading-is-hard/)
 * [Why a CSS Kit made $500K in 3 days!](https://jay.kanakiya.in/blog/why-a-css-kit-made-500k-in-3-days/)
 * [Here’s what I didn’t know about “content”](https://www.matuzo.at/blog/heres-what-i-didnt-know-about-content/)
@@ -7,7 +8,8 @@
 * [Mute background noise
 in any communication app](https://krisp.ai/)
 * **[grow your podcast](https://colinkeeley.com/blog/how-to-actually-grow-your-podcast)**
-Django profiling:
+
+## Django profiling
 * [gc — Garbage Collector interface](https://docs.python.org/3.8/library/gc.html#gc.DEBUG_LEAK)
 * [memory leaks](https://adamj.eu/tech/2019/09/19/working-around-memory-leaks-in-your-django-app/)
 * [RkBlog](https://rk.edu.pl/en/profiling-django-object-size-and-memory-usage-pympler/)
