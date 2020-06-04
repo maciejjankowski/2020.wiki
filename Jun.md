@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Caleb Ontiveros](https://www.calebontiveros.com/on-disproving-your-own-ideas/)
 * [Misc](https://jborichevskiy.com/ideas/)
 * [How not to spend half of my life on my screens](https://blogofjake.com/2020/05/21/how-not-to-spend-half-of-my-life-on-my-screens/)
 * [Dear freelancer, protect yourself.](https://cyberomin.github.io/tech/2020/05/30/dear-freelancer-protect-yourself.html)
