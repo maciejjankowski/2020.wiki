@@ -1,6 +1,7 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
 Django profiling:
+* [RkBlog](https://rk.edu.pl/en/profiling-django-object-size-and-memory-usage-pympler/)
 * [django profiling hotshot](https://rk.edu.pl/en/django-profiling-hotshot-and-kcachegrind/)
 * [Issues](https://code.djangoproject.com/wiki/ProfilingDjango)
 * [How to Profile Memory Usage in Python](https://www.pluralsight.com/blog/tutorials/how-to-profile-memory-usage-in-python)
