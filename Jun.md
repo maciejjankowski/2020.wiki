@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [P2: WordPress for Groups](https://p2theme.com/)
 * [Mute background noise
 in any communication app](https://krisp.ai/)
 * **[grow your podcast](https://colinkeeley.com/blog/how-to-actually-grow-your-podcast)**
