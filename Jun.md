@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Proving Yourself Wrong Will Prove You Right Every Time](https://joebalcom.blog/2020/06/01/be-wrong/)
 * [Caleb Ontiveros](https://www.calebontiveros.com/against-the-ontological-relevance-of-meditation/)
 * [How to make sure to fail your startup](https://blog.luap.info/how-to-make-sure-to-fail-your-startup.html)
 * [one thing at a time](https://thenuka.io/doing-one-thing-at-a-time/)
