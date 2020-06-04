@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Hunting for Memory Leaks in Python applications](https://medium.com/zendesk-engineering/hunting-for-memory-leaks-in-python-applications-6824d0518774)
 * [Is a trillion-dollars worth of programming lying on the ground ?](https://blog.cerebralab.com/Is_a_trillion-dollar_worth_of_programming_lying_on_the_ground)
 * **[keyboard layout analyzer Configuration](http://patorjk.com/keyboard-layout-analyzer/#/config)**
 * https://github.com/johnboiles/obs-mac-virtualcam
