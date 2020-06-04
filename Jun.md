@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Why do you forget most of what you read?](https://blog.viktomas.com/posts/reading-is-hard/)
 * [Why a CSS Kit made $500K in 3 days!](https://jay.kanakiya.in/blog/why-a-css-kit-made-500k-in-3-days/)
 * [Here’s what I didn’t know about “content”](https://www.matuzo.at/blog/heres-what-i-didnt-know-about-content/)
 * [P2: WordPress for Groups](https://p2theme.com/)
