@@ -25,6 +25,7 @@ in any communication app](https://krisp.ai/)
 * **[grow your podcast](https://colinkeeley.com/blog/how-to-actually-grow-your-podcast)**
 
 ## Django profiling
+* [Identifying memory leaks](https://pympler.readthedocs.io/en/latest/muppy.html#muppy)
 * [gc — Garbage Collector interface](https://docs.python.org/3.8/library/gc.html#gc.DEBUG_LEAK)
 * [memory leaks](https://adamj.eu/tech/2019/09/19/working-around-memory-leaks-in-your-django-app/)
 * [RkBlog](https://rk.edu.pl/en/profiling-django-object-size-and-memory-usage-pympler/)
