@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [#12 - In Defense of Bad Ideas](https://surjan.substack.com/p/12-in-defense-of-bad-ideas)
 * [Ask HN: Is it too late to start creating content on YouTube? | Hacker News](https://news.ycombinator.com/item?id=23444750)
 * [Deep Fake Videos](https://myvoiceyourface.com/?1)
 * [DeepFaceDrawing Generates Photorealistic Portraits from Freehand Sketches](https://syncedreview.com/2020/06/04/deepfacedrawing-generates-photorealistic-portraits-from-freehand-sketches/)
