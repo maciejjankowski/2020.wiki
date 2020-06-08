@@ -1,6 +1,5 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
-null
 * [Zettelkasten note-taking in 10 minutes](https://blog.viktomas.com/posts/slip-box/)
 * [#12 - In Defense of Bad Ideas](https://surjan.substack.com/p/12-in-defense-of-bad-ideas)
 * [Ask HN: Is it too late to start creating content on YouTube? | Hacker News](https://news.ycombinator.com/item?id=23444750)
@@ -27,6 +26,12 @@ null
 * [Mute background noise
 in any communication app](https://krisp.ai/)
 * **[grow your podcast](https://colinkeeley.com/blog/how-to-actually-grow-your-podcast)**
+## Django code smells and inefficiencies
+* [Worst practices in Django you have ever seen [closed]](https://stackoverflow.com/questions/2058532/worst-practices-in-django-you-have-ever-seen)
+* [Issues](https://code.djangoproject.com/wiki/NewbieMistakes)
+* [Top 10 Mistakes that Django Developers Make](https://www.toptal.com/django/django-top-10-mistakes)
+* [Documentation](https://docs.djangoproject.com/en/3.0/topics/performance/)
+* [Documentation](https://docs.djangoproject.com/en/3.0/misc/design-philosophies/)
 
 ## Django profiling
 * [Tracking Down a Freaky Python Memory Leak](https://benbernardblog.com/tracking-down-a-freaky-python-memory-leak/#monitoringmemoryusingperformancemonitor)
