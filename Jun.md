@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [No Design Development](https://nodesign.dev/)
 * [Zettelkasten note-taking in 10 minutes](https://blog.viktomas.com/posts/slip-box/)
 * [#12 - In Defense of Bad Ideas](https://surjan.substack.com/p/12-in-defense-of-bad-ideas)
 * [Ask HN: Is it too late to start creating content on YouTube? | Hacker News](https://news.ycombinator.com/item?id=23444750)
