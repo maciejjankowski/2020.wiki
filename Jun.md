@@ -1,5 +1,7 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Grid.js 
+Advanced Table Plugin](https://gridjs.io/?hn)
 * [We can no longer ignore the potential of psychedelic drugs to treat depression](https://www.theguardian.com/commentisfree/2020/jun/08/psychedelic-drugs-treat-depression)
 * [The path to mastery - guild system](https://iuliangulea.com/blog/the-path-toward-mastery-how-to-become-an-expert/)
 * [No Design Development](https://nodesign.dev/)
