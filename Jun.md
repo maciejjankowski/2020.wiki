@@ -1,5 +1,7 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [We can no longer ignore the potential of psychedelic drugs to treat depression](https://www.theguardian.com/commentisfree/2020/jun/08/psychedelic-drugs-treat-depression)
+* [The path to mastery - guild system](https://iuliangulea.com/blog/the-path-toward-mastery-how-to-become-an-expert/)
 * [No Design Development](https://nodesign.dev/)
 * [Zettelkasten note-taking in 10 minutes](https://blog.viktomas.com/posts/slip-box/)
 * [#12 - In Defense of Bad Ideas](https://surjan.substack.com/p/12-in-defense-of-bad-ideas)
