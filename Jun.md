@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Ask HN: Is there a whole universe of Chinese software that we don't see? | Hacker News](https://news.ycombinator.com/item?id=23472692)
 * [Grid.js 
 Advanced Table Plugin](https://gridjs.io/?hn)
 * [We can no longer ignore the potential of psychedelic drugs to treat depression](https://www.theguardian.com/commentisfree/2020/jun/08/psychedelic-drugs-treat-depression)
