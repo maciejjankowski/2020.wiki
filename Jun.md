@@ -1,5 +1,7 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Group video is better when
+people aren't talking over each other.](https://mixaba.com/)
 * [AI NEWS Synced](https://syncedreview.com/)
 * [CS 330: Deep Multi-Task and Meta Learning](https://cs330.stanford.edu/)
 * [never ending niches Stratechery by Ben Thompson](https://stratechery.com/2020/never-ending-niches/)
