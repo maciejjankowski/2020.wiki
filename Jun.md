@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [never ending niches Stratechery by Ben Thompson](https://stratechery.com/2020/never-ending-niches/)
 * [Ask HN: Is there a whole universe of Chinese software that we don't see? | Hacker News](https://news.ycombinator.com/item?id=23472692)
 * [Grid.js 
 Advanced Table Plugin](https://gridjs.io/?hn)
