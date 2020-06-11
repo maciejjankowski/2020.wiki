@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [hub75 led driver display](https://hackaday.com/tag/hub75/)
 * [A state-of-the-art open source chatbot](https://ai.facebook.com/blog/state-of-the-art-open-source-chatbot)
 * [Group video is better when
 people aren't talking over each other.](https://mixaba.com/)
