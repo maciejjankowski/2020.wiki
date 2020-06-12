@@ -1,5 +1,8 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Driver for a LED Matrix of 9 32x16 RGB HUB75 Frans-Willem
+/
+LEDMatrixHUB75](https://github.com/Frans-Willem/LEDMatrixHUB75)
 * [hub75 led driver display](https://hackaday.com/tag/hub75/)
 * [A state-of-the-art open source chatbot](https://ai.facebook.com/blog/state-of-the-art-open-source-chatbot)
 * [Group video is better when
