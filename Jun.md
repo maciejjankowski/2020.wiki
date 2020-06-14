@@ -1,5 +1,7 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [building a second brain
+I’m not an entrepreneur, freelancer, or executive – is this course right for me?](https://www.buildingasecondbrain.com/)
 * [SmartMatrix Library for Teensy 3 pixelmatix
 /
 SmartMatrix](https://github.com/pixelmatix/SmartMatrix)
