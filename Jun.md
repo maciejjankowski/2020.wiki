@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Storytelling tips for technical interviews](https://stanete.com/storytelling-tips-technical-interviews)
 * [The files from the United States government on 9/11, released by wiki leaks. gadsden0
 /
 wikileaks-9-11-files](https://github.com/gadsden0/wikileaks-9-11-files)
