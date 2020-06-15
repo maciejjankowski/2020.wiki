@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Love life. Love challenges. Love basketball. Always hungry to learn.](https://blog.phuaxueyong.com/post/2020-06-15-how-to-make-a-video-chat-app/)
 * [building a second brain
 I’m not an entrepreneur, freelancer, or executive – is this course right for me?](https://www.buildingasecondbrain.com/)
 * [SmartMatrix Library for Teensy 3 pixelmatix
