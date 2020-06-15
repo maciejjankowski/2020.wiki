@@ -67,6 +67,16 @@ in any communication app](https://krisp.ai/)
 * [Documentation](https://docs.djangoproject.com/en/3.0/misc/design-philosophies/)
 
 ## Django profiling
+* [django profiling jazzband
+/
+django-silk](https://github.com/jazzband/django-silk)
+* [Profiling Django](https://stackoverflow.com/questions/2361985/profiling-django)
+* [Django profiler: My journey to code optimization](https://medium.com/@hggoyal06/django-profiler-my-journey-to-code-optimization-5c66fbdf8c75)
+* [django-profiler 2.0.0](https://pypi.org/project/django-profiler/)
+* **[Profiling & Optimizing Bottlenecks In Django](https://avilpage.com/2019/08/django-profile-optimize-views.html)**
+* **[Faster Django Profiling](https://www.gun.io/blog/fast-as-fuck-django-part-1-using-a-profiler)**
+
+
 * [Tracking Down a Freaky Python Memory Leak](https://benbernardblog.com/tracking-down-a-freaky-python-memory-leak/#monitoringmemoryusingperformancemonitor)
 * [Identifying memory leaks](https://pympler.readthedocs.io/en/latest/muppy.html#muppy)
 * [gc — Garbage Collector interface](https://docs.python.org/3.8/library/gc.html#gc.DEBUG_LEAK)
