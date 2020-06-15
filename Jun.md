@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Introducing Piranha: An Open Source Tool to Automatically Delete Stale Code](https://eng.uber.com/piranha/)
 * [@adlrocha - How I built an IPFS crawler with libp2p](https://adlrocha.substack.com/p/adlrocha-how-i-built-an-ipfs-crawler)
 * [Love life. Love challenges. Love basketball. Always hungry to learn.](https://blog.phuaxueyong.com/post/2020-06-15-how-to-make-a-video-chat-app/)
 * [building a second brain
