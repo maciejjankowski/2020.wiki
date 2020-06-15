@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [online drawing tool Excalidraw](https://excalidraw.com/)
 * [front end testing - cypress](https://www.cypress.io/?ref=producthunt)
 * [Alternative products to Galen Framework](https://www.producthunt.com/alternatives/galen-framework)
 * [Protractor JS testing](https://www.protractortest.org/#/)
