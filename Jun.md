@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Feynman Lectures on the Strong Interactions](https://www.math.columbia.edu/~woit/wordpress/?p=11782)
 * [databases on the radar - cool new databases TileDB](https://lucperkins.dev/blog/new-db-tech-1/)
 * [online drawing tool Excalidraw](https://excalidraw.com/)
 * [front end testing - cypress](https://www.cypress.io/?ref=producthunt)
