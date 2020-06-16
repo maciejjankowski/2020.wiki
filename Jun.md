@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [The Online Books Page](http://onlinebooks.library.upenn.edu/)
 * [Indie.vc: Unicorns Are Out, Profits Are In](https://marker.medium.com/indie-vc-unicorns-are-out-profits-are-in-648d2576319)
 * [Feynman Lectures on the Strong Interactions](https://www.math.columbia.edu/~woit/wordpress/?p=11782)
 * [databases on the radar - cool new databases TileDB](https://lucperkins.dev/blog/new-db-tech-1/)
