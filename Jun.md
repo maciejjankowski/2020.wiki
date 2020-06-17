@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Time to upgrade your monitor](https://tonsky.me/blog/monitors/)
 * [making yogurt Robert Mosolgo](https://rmosolgo.github.io/blog/2019/03/28/how-i-make-yogurt/)
 * [A gentle introduction to pointers using the C programming language](https://www.brainstobytes.com/a-gentle-introduction-to-pointers-in-c/)
 * [Random Search Wired Into Animals May Help Them Hunt](https://www.quantamagazine.org/random-search-wired-into-animals-may-help-them-hunt-20200611/)
