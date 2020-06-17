@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [A gentle introduction to pointers using the C programming language](https://www.brainstobytes.com/a-gentle-introduction-to-pointers-in-c/)
 * [Random Search Wired Into Animals May Help Them Hunt](https://www.quantamagazine.org/random-search-wired-into-animals-may-help-them-hunt-20200611/)
 * [The Online Books Page](http://onlinebooks.library.upenn.edu/)
 * [Indie.vc: Unicorns Are Out, Profits Are In](https://marker.medium.com/indie-vc-unicorns-are-out-profits-are-in-648d2576319)
