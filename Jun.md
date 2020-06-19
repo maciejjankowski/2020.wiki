@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [simple one page sites - Carrd](https://carrd.co/)
 * [Time to upgrade your monitor](https://tonsky.me/blog/monitors/)
 * [making yogurt Robert Mosolgo](https://rmosolgo.github.io/blog/2019/03/28/how-i-make-yogurt/)
 * [A gentle introduction to pointers using the C programming language](https://www.brainstobytes.com/a-gentle-introduction-to-pointers-in-c/)
