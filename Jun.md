@@ -1,5 +1,8 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [dabeaz-course
+/
+practical-python](https://github.com/dabeaz-course/practical-python)
 * [simple one page sites - Carrd](https://carrd.co/)
 * [Time to upgrade your monitor](https://tonsky.me/blog/monitors/)
 * [making yogurt Robert Mosolgo](https://rmosolgo.github.io/blog/2019/03/28/how-i-make-yogurt/)
