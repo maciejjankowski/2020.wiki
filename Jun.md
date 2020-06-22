@@ -1,5 +1,8 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [cookie recipes using tensorflow and lstm trekhleb
+/
+machine-learning-experiments](https://github.com/trekhleb/machine-learning-experiments/blob/master/assets/recipes_generation.en.md)
 * [tensorflow raspberry camera Christian Hollinger](https://chollinger.com/blog/2019/12/tensorflow-on-edge-or-building-a-smart-security-camera-with-a-raspberry-pi/)
 * [dabeaz-course
 /
