@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Surgical Reading: How to Read 12 Books at Once](https://superorganizers.substack.com/p/surgical-reading-how-to-read-12-books)
 * [being glue NO IDEA BLOG](https://noidea.dog/glue)
 * [What Silicon Valley Doesn’t Understand About Agriculture](http://thinkingagriculture.io/what-silicon-valley-doesnt-understand-about-agriculture/)
 * [Introducing App Clips](https://developer.apple.com/app-clips/)
