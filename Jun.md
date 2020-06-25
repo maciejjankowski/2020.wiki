@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [being glue NO IDEA BLOG](https://noidea.dog/glue)
 * [What Silicon Valley Doesn’t Understand About Agriculture](http://thinkingagriculture.io/what-silicon-valley-doesnt-understand-about-agriculture/)
 * [Introducing App Clips](https://developer.apple.com/app-clips/)
 * [How to sell open source software | Opensource.com](https://opensource.com/article/20/6/sell-open-source-software)
