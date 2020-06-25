@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [ez audio nativescript](https://market.nativescript.org/plugins/nativescript-ezaudio)
 * [audio streaming tumtumtum
 /
 StreamingKit](https://github.com/tumtumtum/StreamingKit)
