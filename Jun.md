@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Introducing App Clips](https://developer.apple.com/app-clips/)
 * [How to sell open source software | Opensource.com](https://opensource.com/article/20/6/sell-open-source-software)
 * [One simple yet crucial thing I learned from YC's StartupSchool](https://codarium.substack.com/p/one-simple-yet-crucial-thing-i-learned)
 * [GPT-3 May 2020 news](https://www.gwern.net/newsletter/2020/05#gpt-3)
