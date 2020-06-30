@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* [Curve Detectors](https://distill.pub/2020/circuits/curve-detectors/)
 * [purely functional, declarative web apps in javascript](https://hyperapp.dev/)
 * https://github.com/FigrHed/Norns-on-Raspberry-pi/blob/master/README.md
 * [ez audio nativescript](https://market.nativescript.org/plugins/nativescript-ezaudio)
