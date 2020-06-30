@@ -1,5 +1,6 @@
 ##  [[Jul]] | [[Feb]] | [[Jan]] | [[Mar]] | [[Apr]] | [[May]]
 ## Worth checking:
+* https://github.com/FigrHed/Norns-on-Raspberry-pi/blob/master/README.md
 * [ez audio nativescript](https://market.nativescript.org/plugins/nativescript-ezaudio)
 * [audio streaming tumtumtum
 /
