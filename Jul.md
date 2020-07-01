@@ -1,5 +1,6 @@
 worth checking:
 
+* [JavaScript for impatient programmers (ES2020 edition)](https://exploringjs.com/impatient-js/index.html)
 * [The Coding will always be
 the easiest part
 of a Coding Career](https://www.learninpublic.org/?from=Hacker%20News)
