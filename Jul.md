@@ -1,5 +1,6 @@
 worth checking:
 
+* [slither.io](http://slither.io/)
 * [hexar game](http://www.hexar.io/)
 * [no brakes game](https://nobrakesio.totebo.com/)
 * [Pochodne funkcji wykładniczych | Rozdział 5, Istota rachunku różniczkowego](https://www.youtube.com/watch?v=m2MIpDrF7Es)
