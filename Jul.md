@@ -1,5 +1,6 @@
 worth checking:
 
+* [Advice for new developers, or Things I wish I had known when I started programming, Part 4](https://www.brainstobytes.com/advice-for-new-developers-or-things-i-wish-i-had-known-when-i-started-programming-part-4/)
 * [game powerline.io!](http://powerline.io/)
 * [slither.io](http://slither.io/)
 * [hexar game](http://www.hexar.io/)
