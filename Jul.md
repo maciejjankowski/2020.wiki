@@ -1,5 +1,6 @@
 worth checking:
 
+* [no brakes game](https://nobrakesio.totebo.com/)
 * [Pochodne funkcji wykładniczych | Rozdział 5, Istota rachunku różniczkowego](https://www.youtube.com/watch?v=m2MIpDrF7Es)
 * [JavaScript for impatient programmers (ES2020 edition)](https://exploringjs.com/impatient-js/index.html)
 * [The Coding will always be
