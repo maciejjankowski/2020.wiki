@@ -1,5 +1,6 @@
 worth checking:
 
+* [GPT-3 Creative Fiction](https://www.gwern.net/GPT-3)
 * [What is a Convolutional Neural Network?](https://poloclub.github.io/cnn-explainer/)
 * [lessons I wish I was taught](https://www.ams.org/notices/199701/comm-rota.pdf)
 * [Advice for new developers, or Things I wish I had known when I started programming, Part 4](https://www.brainstobytes.com/advice-for-new-developers-or-things-i-wish-i-had-known-when-i-started-programming-part-4/)
