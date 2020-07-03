@@ -1,5 +1,6 @@
 worth checking:
 
+* [Anti-Algorithmic Music: How Bandcamp Is Helping Artists Beat The Odds](https://www.residentadvisor.net/features/3703)
 * [GPT-3 Creative Fiction](https://www.gwern.net/GPT-3)
 * [What is a Convolutional Neural Network?](https://poloclub.github.io/cnn-explainer/)
 * [lessons I wish I was taught](https://www.ams.org/notices/199701/comm-rota.pdf)
