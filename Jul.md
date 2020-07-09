@@ -1,5 +1,6 @@
 worth checking:
 
+* [interactions designer - Flowkit](https://useflowkit.com/?ref=producthunt)
 * [Doing Business in France: 8 Cultural Cues That Make (or Break) a Deal](https://www.ibtimes.com/doing-business-france-8-cultural-cues-make-or-break-deal-368258)
 * [Here’s The Trick To Negotiating With The French](https://www.businessinsider.com/negotiating-with-the-french-2014-6?IR=T)
 * [10 tips on French business etiquette](https://www.expatica.com/fr/working/employment-basics/french-business-etiquette-108353/)
@@ -13,7 +14,7 @@ EasyOCR](https://github.com/JaidedAI/EasyOCR)
 * [500kbytes face detection dog-qiuqiu
 /
 MobileNetv2-YOLOV3](https://github.com/dog-qiuqiu/MobileNetv2-YOLOV3#500kb%E7%9A%84yolo-face-detection)
-* [Nowhere Plans](https://www.arvarik.com/the-stable-marriage-problem-and-modern-dating)
+* [Nowhere Plans - marriage plan and modern dating](https://www.arvarik.com/the-stable-marriage-problem-and-modern-dating)
 * [What Predicts Software Developers’ Productivity?](https://research.google/pubs/pub47853/)
 * [Commanding your terminal with natural language](http://kirin.cs.washington.edu:8000/)
 * [Anti-Algorithmic Music: How Bandcamp Is Helping Artists Beat The Odds](https://www.residentadvisor.net/features/3703)
