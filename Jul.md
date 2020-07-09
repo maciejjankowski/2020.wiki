@@ -1,5 +1,6 @@
 worth checking:
 
+* [how to launch even whenapp store rejects you Direct Memo](https://directmemo.io/blog/how-to-launch-when-the-app-store-rejects-you?ref=HackerNews)
 * [interviewing programmers The Cobra Effect](https://thecobraeffect.blogspot.com/2020/07/interviewing-programmers.html)
 * [Where to put business logic in Django (tech talk)](https://sunscrapers.com/blog/where-to-put-business-logic-django/)
 * [Against service layers in Django](https://www.b-list.org/weblog/2020/mar/16/no-service/)
