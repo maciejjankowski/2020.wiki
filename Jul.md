@@ -1,5 +1,6 @@
 worth checking:
 
+* [Show HN: I built a service to help companies save 35%+ on their AWS bills | Hacker News](https://news.ycombinator.com/item?id=23776894)
 * [EASY OCR JaidedAI
 /
 EasyOCR](https://github.com/JaidedAI/EasyOCR)
