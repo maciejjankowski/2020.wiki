@@ -1,5 +1,8 @@
 worth checking:
 
+* [500kbytes face detection dog-qiuqiu
+/
+MobileNetv2-YOLOV3](https://github.com/dog-qiuqiu/MobileNetv2-YOLOV3#500kb%E7%9A%84yolo-face-detection)
 * [Nowhere Plans](https://www.arvarik.com/the-stable-marriage-problem-and-modern-dating)
 * [What Predicts Software Developers’ Productivity?](https://research.google/pubs/pub47853/)
 * [Commanding your terminal with natural language](http://kirin.cs.washington.edu:8000/)
