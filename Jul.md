@@ -1,5 +1,6 @@
 worth checking:
 
+* [Nowhere Plans](https://www.arvarik.com/the-stable-marriage-problem-and-modern-dating)
 * [What Predicts Software Developers’ Productivity?](https://research.google/pubs/pub47853/)
 * [Commanding your terminal with natural language](http://kirin.cs.washington.edu:8000/)
 * [Anti-Algorithmic Music: How Bandcamp Is Helping Artists Beat The Odds](https://www.residentadvisor.net/features/3703)
