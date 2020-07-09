@@ -1,5 +1,6 @@
 worth checking:
 
+* [Here’s The Trick To Negotiating With The French](https://www.businessinsider.com/negotiating-with-the-french-2014-6?IR=T)
 * [10 tips on French business etiquette](https://www.expatica.com/fr/working/employment-basics/french-business-etiquette-108353/)
 * [Ten tips on French business etiquette](https://www.thelocal.fr/20130304/top-ten---french-business-etiquette)
 * [Ask HN: What is your favorite low-end setup you've ever done? | Hacker News](https://news.ycombinator.com/item?id=23777459)
