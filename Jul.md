@@ -1,5 +1,6 @@
 worth checking:
 
+* [10 tips on French business etiquette](https://www.expatica.com/fr/working/employment-basics/french-business-etiquette-108353/)
 * [Ten tips on French business etiquette](https://www.thelocal.fr/20130304/top-ten---french-business-etiquette)
 * [Ask HN: What is your favorite low-end setup you've ever done? | Hacker News](https://news.ycombinator.com/item?id=23777459)
 * [Show HN: I built a service to help companies save 35%+ on their AWS bills | Hacker News](https://news.ycombinator.com/item?id=23776894)
