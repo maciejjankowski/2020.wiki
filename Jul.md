@@ -1,5 +1,6 @@
 worth checking:
 
+* [Doing Business in France: 8 Cultural Cues That Make (or Break) a Deal](https://www.ibtimes.com/doing-business-france-8-cultural-cues-make-or-break-deal-368258)
 * [Here’s The Trick To Negotiating With The French](https://www.businessinsider.com/negotiating-with-the-french-2014-6?IR=T)
 * [10 tips on French business etiquette](https://www.expatica.com/fr/working/employment-basics/french-business-etiquette-108353/)
 * [Ten tips on French business etiquette](https://www.thelocal.fr/20130304/top-ten---french-business-etiquette)
