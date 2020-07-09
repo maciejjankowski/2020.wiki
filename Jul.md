@@ -1,5 +1,6 @@
 worth checking:
 
+* [The saddest "Just Ship It" story ever](https://kitze.io/posts/saddest-just-ship-it-story-ever)
 * [Vienna, city of paradox](https://aeon.co/essays/vienna-schoenberg-and-the-advent-of-musical-modernism)
 * [interactions designer - Flowkit](https://useflowkit.com/?ref=producthunt)
 * [Doing Business in France: 8 Cultural Cues That Make (or Break) a Deal](https://www.ibtimes.com/doing-business-france-8-cultural-cues-make-or-break-deal-368258)
