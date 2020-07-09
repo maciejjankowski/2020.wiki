@@ -1,5 +1,6 @@
 worth checking:
 
+* [What Predicts Software Developers’ Productivity?](https://research.google/pubs/pub47853/)
 * [Commanding your terminal with natural language](http://kirin.cs.washington.edu:8000/)
 * [Anti-Algorithmic Music: How Bandcamp Is Helping Artists Beat The Odds](https://www.residentadvisor.net/features/3703)
 * [GPT-3 Creative Fiction](https://www.gwern.net/GPT-3)
