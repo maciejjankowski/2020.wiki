@@ -1,5 +1,6 @@
 worth checking:
 
+* [Against service layers in Django](https://www.b-list.org/weblog/2020/mar/16/no-service/)
 * [The saddest "Just Ship It" story ever](https://kitze.io/posts/saddest-just-ship-it-story-ever)
 * [Vienna, city of paradox](https://aeon.co/essays/vienna-schoenberg-and-the-advent-of-musical-modernism)
 * [interactions designer - Flowkit](https://useflowkit.com/?ref=producthunt)
