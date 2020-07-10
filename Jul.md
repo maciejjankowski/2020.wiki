@@ -1,5 +1,6 @@
 worth checking:
 
+* [evidence based engineering The Shape of Code](http://shape-of-code.coding-guidelines.com/2020/06/30/beta-evidence-based-software-engineering-book/)
 * [solopreneurs read !! Ideas for Small Business](http://content.time.com/time/specials/packages/article/0,28804,2094921_2094923_2094924-2,00.html)
 * [The Rise of the Solo Capitalists](https://nbt.substack.com/p/the-rise-of-the-solo-capitalists)
 * [how to launch even whenapp store rejects you Direct Memo](https://directmemo.io/blog/how-to-launch-when-the-app-store-rejects-you?ref=HackerNews)
