@@ -1,5 +1,6 @@
 worth checking:
 
+* [Dayton Audio DAEX25FHE-4 Framed High Efficiency 25mm Exciter 24W 4 Ohm](https://www.soundimports.eu/en/dayton-audio-daex25fhe-4.html)
 * [Evidence-based Software Engineering](http://knosof.co.uk/ESEUR/)
 * [xMEMS Announces World's First Monolithic MEMS Speaker](https://www.anandtech.com/show/15894/xmems-announces-worlds-first-monolithic-mems-speaker)
 * [Behind the dead-water phenomenon](https://phys.org/news/2020-07-dead-water-phenomenon.html)
