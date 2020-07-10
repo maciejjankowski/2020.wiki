@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Primary Purpose of a Cover - on hats](https://medium.com/s/pulling-at-threads/how-cars-and-hygiene-killed-the-middle-class-hat-2f382b4a35ec)
 * [evidence based engineering The Shape of Code](http://shape-of-code.coding-guidelines.com/2020/06/30/beta-evidence-based-software-engineering-book/)
 * [solopreneurs read !! Ideas for Small Business](http://content.time.com/time/specials/packages/article/0,28804,2094921_2094923_2094924-2,00.html)
 * [The Rise of the Solo Capitalists](https://nbt.substack.com/p/the-rise-of-the-solo-capitalists)
