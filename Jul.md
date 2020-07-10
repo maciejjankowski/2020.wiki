@@ -1,5 +1,6 @@
 worth checking:
 
+* [Evidence-based Software Engineering](http://knosof.co.uk/ESEUR/)
 * [xMEMS Announces World's First Monolithic MEMS Speaker](https://www.anandtech.com/show/15894/xmems-announces-worlds-first-monolithic-mems-speaker)
 * [Behind the dead-water phenomenon](https://phys.org/news/2020-07-dead-water-phenomenon.html)
 * [The Primary Purpose of a Cover - on hats](https://medium.com/s/pulling-at-threads/how-cars-and-hygiene-killed-the-middle-class-hat-2f382b4a35ec)
