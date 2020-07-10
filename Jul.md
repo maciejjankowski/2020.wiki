@@ -1,5 +1,6 @@
 worth checking:
 
+* [2 Years To Make $10 in Software Revenue](https://www.beamjobs.com/startups/2-years-to-make-10-dollars-in-software-revenue)
 * [online python coding - Introduction](https://colab.research.google.com/drive/1KVZZTpdunB8XBoPBnVKaCUa5UF9Fol3V?usp=sharing)
 * [DML speakers](http://projectgallery.parts-express.com/speaker-projects/dml-flat-pannel/)
 * [Dayton Audio DAEX25FHE-4 Framed High Efficiency 25mm Exciter 24W 4 Ohm](https://www.soundimports.eu/en/dayton-audio-daex25fhe-4.html)
