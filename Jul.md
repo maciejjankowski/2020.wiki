@@ -1,5 +1,6 @@
 worth checking:
 
+* [Pod­ręcz­ni­ki prze­gry­wa­ją z in­flu­en­ce­ra­mi. Pol­skie na­sto­lat­ki wolą uczyć się z fil­mi­ków na YouTu­be](https://natemat.pl/246741,najlepsze-kanaly-naukowe-na-youtube-polscy-uczniowie-chlona-wiedze-z-sieci)
 * **[good read!!! Dude, you broke the future!](http://www.antipope.org/charlie/blog-static/2018/01/dude-you-broke-the-future.html)**
 * [Write your next Blockbuster with Scrite](https://www.scrite.io/)
 * [Show HN: Learnawesome.org – Open-source learning map for humanity | Hacker News](https://news.ycombinator.com/item?id=23795779)
