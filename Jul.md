@@ -1,5 +1,6 @@
 worth checking:
 
+* [You can write a software book and make over 100k $](https://twitter.com/vlad_mihalcea/status/1282199525562753025)
 * [8 mądrych kanałów edukacyjnych na Youtube](https://socjomatka.pl/8-madrych-kanalow-edukacyjnych-youtube/)
 * [Tajemnice roju](https://www.youtube.com/watch?v=0HEnEIVbNiU)
 * [Edu-roz­ryw­ka — te ka­na­ły na YouTu­be mu­sisz po­ka­zać dziec­ku. Dzię­ki nim ucznio­wie zdają eg­za­mi­ny](https://mamadu.pl/144645,kanaly-popularnonaukowe-na-youtube-co-powinno-ogladac-twoje-dziecko)
