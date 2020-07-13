@@ -1,5 +1,6 @@
 worth checking:
 
+* [Show HN: Learnawesome.org – Open-source learning map for humanity | Hacker News](https://news.ycombinator.com/item?id=23795779)
 * [Hi polymath playbook ](https://salman.io/posts/polymath-playbook/)
 * [Discover unclaimed baggage](https://www.unclaimedbaggage.com/collections/all)
 * [2 Years To Make $10 in Software Revenue](https://www.beamjobs.com/startups/2-years-to-make-10-dollars-in-software-revenue)
