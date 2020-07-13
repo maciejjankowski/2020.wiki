@@ -1,5 +1,6 @@
 worth checking:
 
+* **[good read!!! Dude, you broke the future!](http://www.antipope.org/charlie/blog-static/2018/01/dude-you-broke-the-future.html)**
 * [Write your next Blockbuster with Scrite](https://www.scrite.io/)
 * [Show HN: Learnawesome.org – Open-source learning map for humanity | Hacker News](https://news.ycombinator.com/item?id=23795779)
 * [Hi polymath playbook ](https://salman.io/posts/polymath-playbook/)
