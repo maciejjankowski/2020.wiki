@@ -1,5 +1,6 @@
 worth checking:
 
+* [Write your next Blockbuster with Scrite](https://www.scrite.io/)
 * [Show HN: Learnawesome.org – Open-source learning map for humanity | Hacker News](https://news.ycombinator.com/item?id=23795779)
 * [Hi polymath playbook ](https://salman.io/posts/polymath-playbook/)
 * [Discover unclaimed baggage](https://www.unclaimedbaggage.com/collections/all)
