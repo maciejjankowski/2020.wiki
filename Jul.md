@@ -1,5 +1,6 @@
 worth checking:
 
+* [Tajemnice roju](https://www.youtube.com/watch?v=0HEnEIVbNiU)
 * [Edu-roz­ryw­ka — te ka­na­ły na YouTu­be mu­sisz po­ka­zać dziec­ku. Dzię­ki nim ucznio­wie zdają eg­za­mi­ny](https://mamadu.pl/144645,kanaly-popularnonaukowe-na-youtube-co-powinno-ogladac-twoje-dziecko)
 * [15 kanałów edukacyjnych i naukowych, które przydadzą się w szkole](https://otwartezasoby.pl/15-kanalow-edukacyjnych-i-naukowych-ktore-przydadza-sie-w-szkole/)
 * [Pod­ręcz­ni­ki prze­gry­wa­ją z in­flu­en­ce­ra­mi. Pol­skie na­sto­lat­ki wolą uczyć się z fil­mi­ków na YouTu­be](https://natemat.pl/246741,najlepsze-kanaly-naukowe-na-youtube-polscy-uczniowie-chlona-wiedze-z-sieci)
