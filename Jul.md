@@ -1,11 +1,11 @@
 worth checking:
 
-* [Is it worth the cost?](https://isitworththecost.com/)
+* [Is it worth the cost? - service calculator](https://isitworththecost.com/)
 * [Homemade liquid nitrogen generator using Joule Thomson Throttling](http://homemadeliquidnitrogen.com/)
-* [skypack - package deliver network for javascript](https://www.skypack.dev/)
+* [skypack - package delivery network for javascript](https://www.skypack.dev/)
 * [Beautiful typography CSS Tufte CSS](https://edwardtufte.github.io/tufte-css/)
 * [Sound from ultrasound](https://en.wikipedia.org/wiki/Sound_from_ultrasound)
-* [phasedarray sound](https://hackaday.com/2014/04/14/steering-sound-with-phased-array/)
+* [phased array sound](https://hackaday.com/2014/04/14/steering-sound-with-phased-array/)
 * [You can write a software book and make over 100k $](https://twitter.com/vlad_mihalcea/status/1282199525562753025)
 * [8 mądrych kanałów edukacyjnych na Youtube](https://socjomatka.pl/8-madrych-kanalow-edukacyjnych-youtube/)
 * [Tajemnice roju](https://www.youtube.com/watch?v=0HEnEIVbNiU)
