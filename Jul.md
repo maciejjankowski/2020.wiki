@@ -1,5 +1,6 @@
 worth checking:
 
+* [Is it worth the cost?](https://isitworththecost.com/)
 * [Homemade liquid nitrogen generator using Joule Thomson Throttling](http://homemadeliquidnitrogen.com/)
 * [skypack - package deliver network for javascript](https://www.skypack.dev/)
 * [Beautiful typography CSS Tufte CSS](https://edwardtufte.github.io/tufte-css/)
