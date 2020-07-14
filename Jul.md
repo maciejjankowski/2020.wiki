@@ -1,5 +1,6 @@
 worth checking:
 
+* [skypack - package deliver network for javascript](https://www.skypack.dev/)
 * [Beautiful typography CSS Tufte CSS](https://edwardtufte.github.io/tufte-css/)
 * [Sound from ultrasound](https://en.wikipedia.org/wiki/Sound_from_ultrasound)
 * [phasedarray sound](https://hackaday.com/2014/04/14/steering-sound-with-phased-array/)
