@@ -1,5 +1,6 @@
 worth checking:
 
+* [deploy scikit and keras](https://inferrd.com/)
 * [DIMIT marketing write up - sponsored article example -> Blue Flashing Light](https://tedium.co/2020/07/10/led-indicator-light-history/)
 * [Is it worth the cost? - service calculator](https://isitworththecost.com/)
 * [Homemade liquid nitrogen generator using Joule Thomson Throttling](http://homemadeliquidnitrogen.com/)
