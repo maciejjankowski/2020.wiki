@@ -1,5 +1,6 @@
 worth checking:
 
+* [Homemade liquid nitrogen generator using Joule Thomson Throttling](http://homemadeliquidnitrogen.com/)
 * [skypack - package deliver network for javascript](https://www.skypack.dev/)
 * [Beautiful typography CSS Tufte CSS](https://edwardtufte.github.io/tufte-css/)
 * [Sound from ultrasound](https://en.wikipedia.org/wiki/Sound_from_ultrasound)
