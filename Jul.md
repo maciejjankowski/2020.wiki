@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to Run a Live Coding Stream on Twitch using OBS](https://jordanlewis.org/posts/twitch-live-coding/)
 * [14 Habits of Highly 
 Productive Developers](https://14habits.com/)
 * [deploy scikit and keras](https://inferrd.com/)
