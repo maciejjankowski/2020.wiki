@@ -1,5 +1,6 @@
 worth checking:
 
+* [Music, MIDI, envelopes, exotic controllers - Machine Love: Jon Hopkins](https://www.residentadvisor.net/features/3210)
 * [How to Run a Live Coding Stream on Twitch using OBS](https://jordanlewis.org/posts/twitch-live-coding/)
 * [14 Habits of Highly 
 Productive Developers](https://14habits.com/)
