@@ -1,5 +1,6 @@
 worth checking:
 
+* [mistakes writing components in react](https://www.lorenzweiss.de/common_mistakes_react_hooks/)
 * [ROBERT HEATON system degin for beginner ](https://robertheaton.com/2020/04/06/systems-design-for-advanced-beginners/)
 * [Being a founder
 just got riskier](https://founderpools.com/)
