@@ -1,5 +1,6 @@
 worth checking:
 
+* [ah, the memories](https://hackaday.com/2020/07/14/soviet-core-memory-experiments/#more-422084)
 * [ms cognitive services bot service](https://azure.microsoft.com/en-us/pricing/details/bot-service/)
 * [eye tracking in browser WebGazer.js](https://webgazer.cs.brown.edu/)
 * [Introduction to Simple Workflow Service (SWF)](https://ncona.com/2020/07/introduction-to-aws-simple-workflow-service/)
