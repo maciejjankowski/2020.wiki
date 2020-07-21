@@ -1,5 +1,6 @@
 worth checking:
 
+* [DIY opto-compressor ? Craig Anderton has a design for an opto compressor / limiter. - It is in his book "Electronic Projects for Musicians", Amsco Publications, 1980, p.94.](https://www.soundonsound.com/forum/viewtopic.php?f=15&t=10544)
 * [10.3inch E-paper Monitor, HDMI Display Interface, Eye Care](https://www.waveshare.com/product/displays/e-paper/epaper-1/eink-disp-103.htm?sku=17660)
 * [mistakes writing components in react](https://www.lorenzweiss.de/common_mistakes_react_hooks/)
 * [ROBERT HEATON system degin for beginner ](https://robertheaton.com/2020/04/06/systems-design-for-advanced-beginners/)
