@@ -1,5 +1,6 @@
 worth checking:
 
+* [ms cognitive services bot service](https://azure.microsoft.com/en-us/pricing/details/bot-service/)
 * [eye tracking in browser WebGazer.js](https://webgazer.cs.brown.edu/)
 * [Introduction to Simple Workflow Service (SWF)](https://ncona.com/2020/07/introduction-to-aws-simple-workflow-service/)
 * [Ask HN: How to take notes? | Hacker News](https://news.ycombinator.com/item?id=23844490)
