@@ -1,5 +1,6 @@
 worth checking:
 
+* [10.3inch E-paper Monitor, HDMI Display Interface, Eye Care](https://www.waveshare.com/product/displays/e-paper/epaper-1/eink-disp-103.htm?sku=17660)
 * [mistakes writing components in react](https://www.lorenzweiss.de/common_mistakes_react_hooks/)
 * [ROBERT HEATON system degin for beginner ](https://robertheaton.com/2020/04/06/systems-design-for-advanced-beginners/)
 * [Being a founder
