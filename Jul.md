@@ -1,5 +1,7 @@
 worth checking:
 
+* [Being a founder
+just got riskier](https://founderpools.com/)
 * [Looking for a better data grid?](https://www.datagridxl.com/)
 * [HACKADAY ah the memories 2](https://hackaday.com/2016/03/08/thanks-for-the-memories-touring-the-awesome-random-access-of-old/)
 * [ah, the memories](https://hackaday.com/2020/07/14/soviet-core-memory-experiments/#more-422084)
