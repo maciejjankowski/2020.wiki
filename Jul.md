@@ -1,5 +1,6 @@
 worth checking:
 
+* [DML Alternative 6moons audio reviews: Podium Sound Model 1](http://www.6moons.com/audioreviews/podium/1.html)
 * [Wzbudniki do paneli DML](http://audiohobby.pl/index.php?PHPSESSID=c952fdfcf51c898205680412ffe706d9&topic=3003.15)
 * [Gyraf Audio - Do-It-Yourself Circuits](http://www.gyraf.dk/gy_pd/gyraf_diy.html)
 * [DIY opto-compressor ? Craig Anderton has a design for an opto compressor / limiter. - It is in his book "Electronic Projects for Musicians", Amsco Publications, 1980, p.94.](https://www.soundonsound.com/forum/viewtopic.php?f=15&t=10544)
