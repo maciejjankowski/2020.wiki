@@ -1,5 +1,6 @@
 worth checking:
 
+* [low profile speakers](https://web.wpi.edu/Pubs/E-project/Available/E-project-042518-131503/unrestricted/Obiora_Sansoucy_Zielinski_Low_Profile_Speaker_Stabile.pdf)
 * [Development of panel loudspeaker system: Design, evaluation and enhancement](https://www.researchgate.net/publication/11915705_Development_of_panel_loudspeaker_system_Design_evaluation_and_enhancement)
 * [World’s Best Speakers!](https://www.youtube.com/watch?time_continue=430&v=CKIye4RZ-5k&feature=emb_title)
 * [Wzmacniacz audio 2x15W 2x10W stereo moduł PAM8610](https://allegro.pl/oferta/wzmacniacz-audio-2x15w-2x10w-stereo-modul-pam8610-8589864942)
