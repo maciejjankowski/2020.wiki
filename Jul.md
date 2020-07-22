@@ -1,5 +1,6 @@
 worth checking:
 
+* [World’s Best Speakers!](https://www.youtube.com/watch?time_continue=430&v=CKIye4RZ-5k&feature=emb_title)
 * [Wzmacniacz audio 2x15W 2x10W stereo moduł PAM8610](https://allegro.pl/oferta/wzmacniacz-audio-2x15w-2x10w-stereo-modul-pam8610-8589864942)
 * [DML Alternative 6moons audio reviews: Podium Sound Model 1](http://www.6moons.com/audioreviews/podium/1.html)
 * [Wzbudniki do paneli DML](http://audiohobby.pl/index.php?PHPSESSID=c952fdfcf51c898205680412ffe706d9&topic=3003.15)
