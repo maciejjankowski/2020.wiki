@@ -1,5 +1,6 @@
 worth checking:
 
+* [Perseverance Toward Life Goals Can Fend Off Depression, Anxiety, Panic Disorders](https://www.apa.org/news/press/releases/2019/05/goals-perseverance)
 * [Building personal moats and killer features](https://productlessons.substack.com/p/building-personal-moats-and-killer)
 * [hwayne
 /
