@@ -1,5 +1,6 @@
 worth checking:
 
+* [Building personal moats and killer features](https://productlessons.substack.com/p/building-personal-moats-and-killer)
 * [hwayne
 /
 awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers)
