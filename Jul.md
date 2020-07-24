@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to validate your startup idea quickly](https://amanjain.substack.com/p/how-to-validate-your-startup-idea)
 * [low profile speakers](https://web.wpi.edu/Pubs/E-project/Available/E-project-042518-131503/unrestricted/Obiora_Sansoucy_Zielinski_Low_Profile_Speaker_Stabile.pdf)
 * [Development of panel loudspeaker system: Design, evaluation and enhancement](https://www.researchgate.net/publication/11915705_Development_of_panel_loudspeaker_system_Design_evaluation_and_enhancement)
 * [World’s Best Speakers!](https://www.youtube.com/watch?time_continue=430&v=CKIye4RZ-5k&feature=emb_title)
