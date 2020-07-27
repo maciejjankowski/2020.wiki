@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to pay your rent with your open source project](https://plausible.io/blog/open-source-funding)
 * [fallacies about softawre architecture and etc hwayne
 /
 awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers)
