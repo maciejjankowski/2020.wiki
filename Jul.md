@@ -1,5 +1,6 @@
 worth checking:
 
+* [The man who grows fields full of tables and chairs](https://www.bbc.com/news/business-32977012)
 * [raviksharma/bartosz-basics-of-haskell](https://github.com/raviksharma/bartosz-basics-of-haskell)
 * [How to pay your rent with your open source project](https://plausible.io/blog/open-source-funding)
 * [fallacies about softawre architecture and etc hwayne
