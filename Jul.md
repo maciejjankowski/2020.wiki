@@ -1,5 +1,6 @@
 worth checking:
 
+* [raviksharma/bartosz-basics-of-haskell](https://github.com/raviksharma/bartosz-basics-of-haskell)
 * [How to pay your rent with your open source project](https://plausible.io/blog/open-source-funding)
 * [fallacies about softawre architecture and etc hwayne
 /
