@@ -1,5 +1,6 @@
 worth checking:
 
+* [GPT3 visually explained Jay Alammar](https://jalammar.github.io/how-gpt3-works-visualizations-animations/)
 * [Testing The "Impossible": 17 Questions That Changed My Life (#206)](https://tim.blog/2016/12/07/testing-the-impossible-17-questions-that-changed-my-life/)
 * [The man who grows fields full of tables and chairs](https://www.bbc.com/news/business-32977012)
 * [raviksharma/bartosz-basics-of-haskell](https://github.com/raviksharma/bartosz-basics-of-haskell)
