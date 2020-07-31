@@ -1,5 +1,6 @@
 worth checking:
 
+* [Szkolenia webdev](https://typeofweb.com/szkolenia/)
 * [O mnie i współpraca](https://typeofweb.com/wspolpraca/)
 * [Jak kurs programowania ani bootcamp nie zrobi z Ciebie programisty w dwa miesiące](https://typeofweb.com/jak-kurs-programowania-ani-bootcamp-nie-zrobi-z-ciebie-programisty-w-dwa-miesiace/)
 * [Java kurs, nauka programowania, przekwalifikowanie, nauka od zera](https://www.olx.pl/oferta/java-kurs-nauka-programowania-przekwalifikowanie-nauka-od-zera-CID619-IDB5Gn1.html?requestFromAd=1&track%5Bmessage_sent%5D=1&id_at=7755118849)
