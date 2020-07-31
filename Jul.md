@@ -1,5 +1,6 @@
 worth checking:
 
+
 * [starting your fundraising pitch deck](https://stripe.com/en-pl/atlas/guides/pitchdeck)[[Fundraising]]
 * [Experts recommend
 Machine Learning books](https://mentorcruise.com/books/ml/) [[AI]]
