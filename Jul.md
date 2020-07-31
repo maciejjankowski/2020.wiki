@@ -1,5 +1,6 @@
 worth checking:
 
+* [Kursy programowania](https://codecool.com/pl/okursach/)
 * [Miasto: Warszawa](https://sdacademy.pl/miasto/warszawa/)
 * [DLA CIEBIE JEST JUŻ ZA PÓŹNO](http://hakierka.pl/2016/05/15/dla-ciebie-jest-juz-za-pozno/)
 * [CZY WARTO IŚĆ NA KURS PROGRAMOWANIA CODERS LAB?](http://hakierka.pl/2016/05/05/kurs-programowania-coders-lab/)
