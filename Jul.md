@@ -1,5 +1,6 @@
 worth checking:
 
+* [Szkoła programowania Warszawa](https://it-academy.pl/warszawa/)
 * [Szukasz kursu programowania w Warszawie? Ucz się online!](https://kodilla.com/pl/kurs-programowania-warszawa)
 * [Dzienny](https://coderslab.pl/pl)
 * [Szkolenia webdev](https://typeofweb.com/szkolenia/)
