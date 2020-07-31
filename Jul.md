@@ -1,6 +1,7 @@
 Sale konferencyjne:
 worth checking:
 
+* [coworki](https://www.sharespace.work/pl/search/warszawa/2/?filters=true&startDateQuery=&duration=0&sliderMin=0&sliderMax=800&capacity=&sort=&venueIds=)
 * [BIURKO NA GODZINY ](https://clockwork.com.pl/?anchorElement=element_69&scrollMargin=130)
 * [SALE KONFERENCYJNE](https://business-lab.pl/sale-konferencyjne)
 * [Obiekty konferencyjne Warszawa](https://www.mojekonferencje.pl/sale-konferencyjne-warszawa)
