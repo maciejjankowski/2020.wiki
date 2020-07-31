@@ -1,8 +1,7 @@
-Sale konferencyjn* [Obiekty konferencyjne Warszawa](https://www.mojekonferencje.pl/sale-konferencyjne-warszawa)
-e:
+Sale konferencyjne:
 worth checking:
 
-
+* [Obiekty konferencyjne Warszawa](https://www.mojekonferencje.pl/sale-konferencyjne-warszawa)
 * [Sale szkoleniowe i konferencyjne w Warszawie](https://warszawa.wynajemsal.com/#kontakt)
 
 Others:
