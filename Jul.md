@@ -1,5 +1,6 @@
 worth checking:
 
+* [Dzienny](https://coderslab.pl/pl)
 * [Szkolenia webdev](https://typeofweb.com/szkolenia/)
 * [O mnie i współpraca](https://typeofweb.com/wspolpraca/)
 * [Jak kurs programowania ani bootcamp nie zrobi z Ciebie programisty w dwa miesiące](https://typeofweb.com/jak-kurs-programowania-ani-bootcamp-nie-zrobi-z-ciebie-programisty-w-dwa-miesiace/)
