@@ -1,5 +1,6 @@
 worth checking:
 
+* [Java kurs, nauka programowania, przekwalifikowanie, nauka od zera](https://www.olx.pl/oferta/java-kurs-nauka-programowania-przekwalifikowanie-nauka-od-zera-CID619-IDB5Gn1.html?requestFromAd=1&track%5Bmessage_sent%5D=1&id_at=7755118849)
 * ### **[[Sale konferencyjne]]**
 * [14 BEST DATA SCIENCE BOOKS TO READ RIGHT NOW](https://builtin.com/data-science/data-science-books)
 * [Sponsor Pools: a new funding model for open source software](https://vriad.com/essays/a-new-funding-model-for-open-source-software) [[Income]]
