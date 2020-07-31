@@ -1,5 +1,6 @@
 worth checking:
 
+* [DLA CIEBIE JEST JUŻ ZA PÓŹNO](http://hakierka.pl/2016/05/15/dla-ciebie-jest-juz-za-pozno/)
 * [CZY WARTO IŚĆ NA KURS PROGRAMOWANIA CODERS LAB?](http://hakierka.pl/2016/05/05/kurs-programowania-coders-lab/)
 * [ILE TRWA NAUKA PROGRAMOWANIA?](http://hakierka.pl/2016/06/19/ile-trwa-nauka-programowania/)
 * [5 BŁĘDÓW, JAKIE POPEŁNIA FREELANCER](http://hakierka.pl/2016/04/20/freelancer-bledy/)
