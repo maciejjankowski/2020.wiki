@@ -1,5 +1,6 @@
 worth checking:
 
+* [Szukasz kursu programowania w Warszawie? Ucz się online!](https://kodilla.com/pl/kurs-programowania-warszawa)
 * [Dzienny](https://coderslab.pl/pl)
 * [Szkolenia webdev](https://typeofweb.com/szkolenia/)
 * [O mnie i współpraca](https://typeofweb.com/wspolpraca/)
