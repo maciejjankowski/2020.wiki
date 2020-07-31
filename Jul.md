@@ -1,5 +1,6 @@
 worth checking:
 
+* [How I Wrote, Crowdfunded, and Independently Published a Book in 2020](https://www.blakeboles.com/2020/07/book-story/) [[Book]] [[Publishing]]
 * [hiring-without-whiteboards companies poteto
 /
 hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards)
