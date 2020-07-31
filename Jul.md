@@ -1,4 +1,5 @@
-Sale konferencyjne:
+Sale konferencyjnnull
+e:
 worth checking:
 
 * [Obiekty konferencyjne Warszawa](https://www.mojekonferencje.pl/sale-konferencyjne-warszawa)
