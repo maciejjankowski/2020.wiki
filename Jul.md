@@ -1,7 +1,7 @@
-Sale konferencyjnnull
-e:
+Sale konferencyjne:
 worth checking:
 
+* [SALE KONFERENCYJNE](https://business-lab.pl/sale-konferencyjne)
 * [Obiekty konferencyjne Warszawa](https://www.mojekonferencje.pl/sale-konferencyjne-warszawa)
 * [Sale szkoleniowe i konferencyjne w Warszawie](https://warszawa.wynajemsal.com/#kontakt)
 * [Sale konferencyjne Warszawa](https://salerezerwacje.pl/lista-sal/miasto/warszawa-1211/rodzaj-spotkania/kursy-specjalistyczne-3)
