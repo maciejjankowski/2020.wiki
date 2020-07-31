@@ -1,5 +1,8 @@
+Sale konferencyjne:
 worth checking:
 
+
+* [Sale szkoleniowe i konferencyjne w Warszawie](https://warszawa.wynajemsal.com/#kontakt)
 * [Sponsor Pools: a new funding model for open source software](https://vriad.com/essays/a-new-funding-model-for-open-source-software) [[Income]]
 * [starting your fundraising pitch deck](https://stripe.com/en-pl/atlas/guides/pitchdeck)[[Fundraising]]
 * [Experts recommend
