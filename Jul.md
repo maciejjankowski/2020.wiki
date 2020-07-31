@@ -1,5 +1,5 @@
 worth checking:
-* [[Kurs programowania]]
+* ### [[Kurs programowania]]
 
 * ### **[[Sale konferencyjne]]**
 * [14 BEST DATA SCIENCE BOOKS TO READ RIGHT NOW](https://builtin.com/data-science/data-science-books)
