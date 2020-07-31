@@ -1,5 +1,6 @@
 worth checking:
 
+* [5 BŁĘDÓW, JAKIE POPEŁNIA FREELANCER](http://hakierka.pl/2016/04/20/freelancer-bledy/)
 * [CZY WARTO IŚĆ NA KURS PROGRAMOWANIA CODERS LAB?](http://hakierka.pl/2016/05/05/kurs-programowania-coders-lab/)
 * [Szkoła programowania Warszawa](https://it-academy.pl/warszawa/)
 * [Szukasz kursu programowania w Warszawie? Ucz się online!](https://kodilla.com/pl/kurs-programowania-warszawa)
