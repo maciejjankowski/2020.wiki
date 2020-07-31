@@ -3,6 +3,7 @@ worth checking:
 
 * [Obiekty konferencyjne Warszawa](https://www.mojekonferencje.pl/sale-konferencyjne-warszawa)
 * [Sale szkoleniowe i konferencyjne w Warszawie](https://warszawa.wynajemsal.com/#kontakt)
+* [Sale konferencyjne Warszawa](https://salerezerwacje.pl/lista-sal/miasto/warszawa-1211/rodzaj-spotkania/kursy-specjalistyczne-3)
 
 Others:
 * [Sponsor Pools: a new funding model for open source software](https://vriad.com/essays/a-new-funding-model-for-open-source-software) [[Income]]
