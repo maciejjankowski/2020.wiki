@@ -1,5 +1,5 @@
 worth checking:
-* [[Sale konferencyjne]]
+* **[[Sale konferencyjne]]**
 * [14 BEST DATA SCIENCE BOOKS TO READ RIGHT NOW](https://builtin.com/data-science/data-science-books)
 * [Sponsor Pools: a new funding model for open source software](https://vriad.com/essays/a-new-funding-model-for-open-source-software) [[Income]]
 * [starting your fundraising pitch deck](https://stripe.com/en-pl/atlas/guides/pitchdeck)[[Fundraising]]
