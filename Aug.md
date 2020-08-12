@@ -1,5 +1,6 @@
 Worth checking:
 
+* [Browser Extensions I Can't Live Without](https://blog.maskys.com/my-best-chrome-extensions/)
 * [Ask HN: What are some good books for a new CTO to read? | Hacker News](https://news.ycombinator.com/item?id=24126065)
 * [Ask HN: Diamond cutting – any other industries using optimization software? | Hacker News](https://news.ycombinator.com/item?id=24126723)
 * [THE WEB-FIRST GAME ENGINE](https://playcanvas.com/)
