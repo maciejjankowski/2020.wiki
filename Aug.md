@@ -1,5 +1,6 @@
 Worth checking:
 
+* [3 classic books for tech leads](https://sourcelevel.io/blog/3-classic-books-for-tech-leads-or-those-aspiring-to-be)
 * [Browser Extensions I Can't Live Without](https://blog.maskys.com/my-best-chrome-extensions/)
 * [Ask HN: What are some good books for a new CTO to read? | Hacker News](https://news.ycombinator.com/item?id=24126065)
 * [Ask HN: Diamond cutting – any other industries using optimization software? | Hacker News](https://news.ycombinator.com/item?id=24126723)
