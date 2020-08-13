@@ -1,5 +1,6 @@
 Worth checking:
 
+* [bowtie risk assessment tools](https://www.juliantalbot.com/post/risk-bow-tie-method)
 * [digiKam](https://www.digikam.org/news/2020-07-19-7.0.0_release_announcement/)
 * [Forgivenss](https://www.npr.org/2020/07/28/896245305/why-forgiving-someone-else-is-really-about-you)
 * [How one hour of slow breathing changed my life](https://www.theguardian.com/lifeandstyle/2020/jul/26/every-breath-you-take-the-lost-art-of-breathing)
