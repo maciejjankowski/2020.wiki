@@ -1,5 +1,6 @@
 Worth checking:
 
+* [simulation of in plane vibrations](http://31.186.81.235:8080/api/files/view/42572.pdf) [[DML]]
 * [OpenModal first steps](http://www.openmodal.com/manual.html) [[DML]]
 * [List of finite element software packages](https://en.wikipedia.org/wiki/List_of_finite_element_software_packages) [[DML]]
 * [deep RL - Introduction](https://spinningup.openai.com/en/latest/user/introduction.html) [[AI]]
