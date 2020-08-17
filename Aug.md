@@ -1,5 +1,6 @@
 Worth checking:
 
+* [deep RL - Introduction](https://spinningup.openai.com/en/latest/user/introduction.html) [[AI]]
 * [Meet ct.js,
 your new 2D game editor](https://ctjs.rocks/) [[Games]]
 * [A college student used GPT-3 to write fake blog posts and ended up at the top of Hacker News](https://www.theverge.com/2020/8/16/21371049/gpt3-hacker-news-ai-blog) [[AI]]
