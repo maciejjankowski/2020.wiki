@@ -1,5 +1,6 @@
 Worth checking:
 
+* [600PLN XFM2 synthesizer module](https://www.futur3soundz.com/xfm2)
 * [35 Honest Low-Budget Startup Tips & Advice from an Entrepreneur
 Here's a massive list of 35 must-read startup tips for low-budget and bootstrapped startups and entrepreneurs out there.](https://xaviesteve.com/3579/35-honest-low-budget-startup-tips-advice-from-an-entrepreneur/) [[Startups]]
 * [View of Simulation of in-plane vibrations of 2D structural solids with singularities using an efficient wave based prediction technique](https://cames.ippt.pan.pl/index.php/cames/article/view/97/90)[[DML]]
