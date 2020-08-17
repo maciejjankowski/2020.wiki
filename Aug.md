@@ -1,5 +1,6 @@
 Worth checking:
 
+* [The Phoenix Effect: Reversing Mental Age With Psychedelics](https://mad.science.blog/2020/08/16/the-phoenix-effect-reversing-mental-age-with-psychedelics/)
 * [stenography - Art of Chording](https://www.artofchording.com/)
 * https://en.wikipedia.org/wiki/Modal_analysis vibrations of a plane 
 * [bowtie risk assessment tools](https://www.juliantalbot.com/post/risk-bow-tie-method)
