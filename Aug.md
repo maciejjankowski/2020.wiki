@@ -1,5 +1,6 @@
 Worth checking:
 
+
 * [View of Simulation of in-plane vibrations of 2D structural solids with singularities using an efficient wave based prediction technique](https://cames.ippt.pan.pl/index.php/cames/article/view/97/90)[[DML]]
 * [simulation of in plane vibrations](http://31.186.81.235:8080/api/files/view/42572.pdf) [[DML]]
 * [OpenModal first steps](http://www.openmodal.com/manual.html) [[DML]]
