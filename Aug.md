@@ -1,5 +1,7 @@
 Worth checking:
 
+* [Meet ct.js,
+your new 2D game editor](https://ctjs.rocks/) [[Games]]
 * [A college student used GPT-3 to write fake blog posts and ended up at the top of Hacker News](https://www.theverge.com/2020/8/16/21371049/gpt3-hacker-news-ai-blog) [[AI]]
 * [MicroPython](https://micropython.org/)
 * [The Phoenix Effect: Reversing Mental Age With Psychedelics](https://mad.science.blog/2020/08/16/the-phoenix-effect-reversing-mental-age-with-psychedelics/)
