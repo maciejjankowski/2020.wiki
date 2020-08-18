@@ -1,5 +1,8 @@
 Worth checking:
 
+* [karpathy
+/
+minGPT](https://github.com/karpathy/minGPT)
 * [600PLN XFM2 synthesizer module](https://www.futur3soundz.com/xfm2)
 * [35 Honest Low-Budget Startup Tips & Advice from an Entrepreneur
 Here's a massive list of 35 must-read startup tips for low-budget and bootstrapped startups and entrepreneurs out there.](https://xaviesteve.com/3579/35-honest-low-budget-startup-tips-advice-from-an-entrepreneur/) [[Startups]]
