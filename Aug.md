@@ -1,5 +1,8 @@
 Worth checking:
 
+* [RetinaFace on tensorflow StanislasBertrand
+/
+RetinaFace-tf2](https://github.com/StanislasBertrand/RetinaFace-tf2)
 * [handwritten text in js alias-rahil
 /
 handwritten.js](https://github.com/alias-rahil/handwritten.js#README.md)
