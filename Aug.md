@@ -1,5 +1,8 @@
 Worth checking:
 
+* [handwritten text in js alias-rahil
+/
+handwritten.js](https://github.com/alias-rahil/handwritten.js#README.md)
 * [karpathy
 /
 minGPT](https://github.com/karpathy/minGPT)
