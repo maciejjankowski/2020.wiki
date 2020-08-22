@@ -1,5 +1,7 @@
 Worth checking:
 
+
+* Chakra tuner https://glitch.com/edit/#!/mercury-earthquake
 * glamorous toolkit for development https://gtoolkit.com/
 * e paper.js https://github.com/samsonmking/epaper.js
 * Unix moreutils https://joeyh.name/code/moreutils/
