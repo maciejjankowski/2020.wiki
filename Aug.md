@@ -1,4 +1,6 @@
 Worth checking:
+
+* e paper.js https://github.com/samsonmking/epaper.js
 * Unix moreutils https://joeyh.name/code/moreutils/
 * [RetinaFace on tensorflow StanislasBertrand
 /
