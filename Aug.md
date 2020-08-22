@@ -1,6 +1,6 @@
 Worth checking:
 
-
+* marka osobista w it https://aiflops.com/marka-osobista-w-it-wywiad-programistka-ola-kunysz/
 * Chakra tuner https://glitch.com/edit/#!/mercury-earthquake
 * glamorous toolkit for development https://gtoolkit.com/
 * e paper.js https://github.com/samsonmking/epaper.js
