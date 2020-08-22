@@ -1,5 +1,6 @@
 Worth checking:
 
+* glamorous toolkit for development https://gtoolkit.com/
 * e paper.js https://github.com/samsonmking/epaper.js
 * Unix moreutils https://joeyh.name/code/moreutils/
 * [RetinaFace on tensorflow StanislasBertrand
