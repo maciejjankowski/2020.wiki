@@ -1,5 +1,6 @@
 Worth checking:
 
+* 8 bit samples https://woolyss.com/chipmusic-samples.php?s=LITTLE-SCALE%20-%20Free%208%20Bit%20Samples%20Packs&fbclid=IwAR0iGrEfG7TN90rruQqs1Vh8HJzQy8J7_relFaUiNrQ-kB-TObRyqRPP1Mc
 * marka osobista w it https://aiflops.com/marka-osobista-w-it-wywiad-programistka-ola-kunysz/
 * Chakra tuner https://glitch.com/edit/#!/mercury-earthquake
 * glamorous toolkit for development https://gtoolkit.com/
