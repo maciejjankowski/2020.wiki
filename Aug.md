@@ -1,5 +1,6 @@
 Worth checking:
 
+* [Elektron Digitakt 3S2P 18650 Battery holder by Xoliul - Thingiverse](https://www.thingiverse.com/thing:4295923)
 * [elektron overbridge droelfdroelf
 /
 dtdump](https://github.com/droelfdroelf/dtdump)
