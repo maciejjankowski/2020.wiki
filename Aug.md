@@ -1,5 +1,8 @@
 Worth checking:
 
+* [places to post your startup mmccaff
+/
+PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup)
 * [Second Order Thinking](https://models.substack.com/p/second-order-thinking)
 * [Digitakt modified with internal battery](https://www.elektronauts.com/t/digitakt-modified-with-internal-battery/91600)
 * [Digitone/Digitakt Internal Battery Frame by thosepeoples - Thingiverse](https://www.thingiverse.com/thing:4122683)
