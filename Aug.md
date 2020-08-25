@@ -1,5 +1,6 @@
 Worth checking:
 
+* [Second Order Thinking](https://models.substack.com/p/second-order-thinking)
 * [Digitakt modified with internal battery](https://www.elektronauts.com/t/digitakt-modified-with-internal-battery/91600)
 * [Digitone/Digitakt Internal Battery Frame by thosepeoples - Thingiverse](https://www.thingiverse.com/thing:4122683)
 * [Elektron Digitakt 3S2P 18650 Battery holder by Xoliul - Thingiverse](https://www.thingiverse.com/thing:4295923)
