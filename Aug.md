@@ -1,5 +1,6 @@
 Worth checking:
 
+* [places to post your startup ryeboard](https://app.ryeboard.com/card/92672dba-a4a8-4be0-88db-b4feca771afa)
 * [places to post your startup mmccaff
 /
 PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup) [[Startup]]
