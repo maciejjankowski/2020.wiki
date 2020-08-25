@@ -2,14 +2,14 @@ Worth checking:
 
 * [places to post your startup mmccaff
 /
-PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup)
+PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup) [[Startup]]
 * [Second Order Thinking](https://models.substack.com/p/second-order-thinking)
-* [Digitakt modified with internal battery](https://www.elektronauts.com/t/digitakt-modified-with-internal-battery/91600)
-* [Digitone/Digitakt Internal Battery Frame by thosepeoples - Thingiverse](https://www.thingiverse.com/thing:4122683)
-* [Elektron Digitakt 3S2P 18650 Battery holder by Xoliul - Thingiverse](https://www.thingiverse.com/thing:4295923)
+* [Digitakt modified with internal battery](https://www.elektronauts.com/t/digitakt-modified-with-internal-battery/91600) [[Music]]
+* [Digitone/Digitakt Internal Battery Frame by thosepeoples - Thingiverse](https://www.thingiverse.com/thing:4122683) [[Music]]
+* [Elektron Digitakt 3S2P 18650 Battery holder by Xoliul - Thingiverse](https://www.thingiverse.com/thing:4295923) [[Music]]
 * [elektron overbridge droelfdroelf
 /
-dtdump](https://github.com/droelfdroelf/dtdump)
+dtdump](https://github.com/droelfdroelf/dtdump) [[Music]]
 * [Guide: Make money building Shopify micro-SaaS apps](https://www.preetamnath.com/blog/building-your-first-micro-saas-app-on-shopify)
 * 8 bit samples https://woolyss.com/chipmusic-samples.php?s=LITTLE-SCALE%20-%20Free%208%20Bit%20Samples%20Packs&fbclid=IwAR0iGrEfG7TN90rruQqs1Vh8HJzQy8J7_relFaUiNrQ-kB-TObRyqRPP1Mc
 * marka osobista w it https://aiflops.com/marka-osobista-w-it-wywiad-programistka-ola-kunysz/
