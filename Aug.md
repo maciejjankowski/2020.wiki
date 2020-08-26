@@ -1,5 +1,6 @@
 Worth checking:
 
+* [Find a Python Programming tutor](https://www.chegg.com/tutors/Python-Programming-online-tutoring/)
 * [Online Python Tutors](https://www.universitytutor.com/online_python-tutoring)
 * [The Best Python Tutoring Online](https://www.wyzant.com/Python_tutors.aspx)
 * [ Online Python tutors](https://www.teacheron.com/online-python-tutors)
