@@ -1,5 +1,6 @@
 Worth checking:
 
+* [fundacja rozwoju społeczeństwa informacyjnego O NAS](https://frsi.org.pl/o-nas/)
 * [Find a Python Programming tutor](https://www.chegg.com/tutors/Python-Programming-online-tutoring/)
 * [Online Python Tutors](https://www.universitytutor.com/online_python-tutoring)
 * [The Best Python Tutoring Online](https://www.wyzant.com/Python_tutors.aspx)
