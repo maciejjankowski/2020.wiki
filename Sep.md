@@ -1,5 +1,6 @@
 worth checking:
 
+* [Introducing TF-Coder, a tool that writes tricky TensorFlow expressions for you! — The TensorFlow Blog](https://blog.tensorflow.org/2020/08/introducing-tensorflow-coder-tool.html)
 * [Thoughts on 2 Years as a Remote Robotics Consultant](https://msadowski.github.io/2-years-remote-consulting/)
 * [Five Nonobvious Remote Work Techniques](https://queue.acm.org/detail.cfm?id=3417752)
 * [Create animated videos, stories and ads that generate more engagement, conversions and results.](https://creatorkit.com/) [[Cool software]]
