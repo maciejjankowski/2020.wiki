@@ -1,5 +1,6 @@
 worth checking:
 
+* [longevity research LAURA DEMING](https://www.ldeming.com/longevityfaq)
 * [48 rules of power Knowledge Artist](https://knowledgeartist.org/book/48-laws-power-robert-greene)
 * [Introducing TF-Coder, a tool that writes tricky TensorFlow expressions for you! — The TensorFlow Blog](https://blog.tensorflow.org/2020/08/introducing-tensorflow-coder-tool.html)
 * [Thoughts on 2 Years as a Remote Robotics Consultant](https://msadowski.github.io/2-years-remote-consulting/)
