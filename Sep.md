@@ -1,5 +1,6 @@
 worth checking:
 
+* [Create animated videos, stories and ads that generate more engagement, conversions and results.](https://creatorkit.com/) [[Cool software]]
 * [HOW TO Tweet Photo got acquired](https://marc.io/tweet-photo-acquired) [[Startups]]
 * [WIP is a chat-based accountability community](https://wip.chat/)
 * [lesser known web apis](https://blog.greenroots.info/10-lesser-known-web-apis-you-may-want-to-use-ckejv75cr012y70s158n85yhn)
