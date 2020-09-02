@@ -1,4 +1,5 @@
 worth checking:
 
+* [lesser known web apis](https://blog.greenroots.info/10-lesser-known-web-apis-you-may-want-to-use-ckejv75cr012y70s158n85yhn)
 * [neural network Lo-Fi Player](https://magenta.tensorflow.org/lofi-player)
 * [Ask HN: Has anyone built a SaaS for local municipalities? | Hacker News](https://news.ycombinator.com/item?id=24314274)
