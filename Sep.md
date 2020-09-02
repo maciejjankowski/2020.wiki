@@ -1,5 +1,6 @@
 worth checking:
 
+* [Five Nonobvious Remote Work Techniques](https://queue.acm.org/detail.cfm?id=3417752)
 * [Create animated videos, stories and ads that generate more engagement, conversions and results.](https://creatorkit.com/) [[Cool software]]
 * [HOW TO Tweet Photo got acquired](https://marc.io/tweet-photo-acquired) [[Startups]]
 * [WIP is a chat-based accountability community](https://wip.chat/)
