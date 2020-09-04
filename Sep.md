@@ -1,5 +1,6 @@
 worth checking:
 
+* [zapier alternative Try a free hosted instance of Titanoboa!](https://cloud.titanoboa.io/)
 * [Most favorited Hacker News posts of all time / Tom Larkworthy / Observable](https://observablehq.com/@tomlarkworthy/hacker-favourites-analysis)
 * [longevity research LAURA DEMING](https://www.ldeming.com/longevityfaq)
 * [48 rules of power Knowledge Artist](https://knowledgeartist.org/book/48-laws-power-robert-greene)
