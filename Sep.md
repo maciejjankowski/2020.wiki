@@ -1,5 +1,6 @@
 worth checking:
 
+* [unlock human capital @leonardofed](https://blog.leonardofederico.com/2020/08/how-humans-unlock-social-capital.html)
 * [100 Must-Read NLP Papers mhagiwara
 /
 100-nlp-papers](https://github.com/mhagiwara/100-nlp-papers)
