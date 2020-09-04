@@ -1,5 +1,8 @@
 worth checking:
 
+* [Fixit is a Python Lint Framework based on LibCST. It comes with useful default lint rules for coding convention, performance and security issues. It makes custom lint rule easy to build, test and configure. It empowers lint rule to provide autofix to fix the issues for developers. It also provide tools to run autofix across codebase to fix exist… Instagram
+/
+Fixit](https://github.com/Instagram/fixit)
 * [zapier alternative Try a free hosted instance of Titanoboa!](https://cloud.titanoboa.io/)
 * [Most favorited Hacker News posts of all time / Tom Larkworthy / Observable](https://observablehq.com/@tomlarkworthy/hacker-favourites-analysis)
 * [longevity research LAURA DEMING](https://www.ldeming.com/longevityfaq)
