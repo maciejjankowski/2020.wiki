@@ -1,5 +1,8 @@
 worth checking:
 
+* [100 Must-Read NLP Papers mhagiwara
+/
+100-nlp-papers](https://github.com/mhagiwara/100-nlp-papers)
 * [Deploy Machine Learning Models with Django pplonski
 /
 my_ml_service](https://github.com/pplonski/my_ml_service)
