@@ -1,5 +1,8 @@
 worth checking:
 
+* [Deploy Machine Learning Models with Django pplonski
+/
+my_ml_service](https://github.com/pplonski/my_ml_service)
 * [youtube channels to skill up  Dev&Gear](https://devandgear.com/posts/the-ultimate-list-of-youtube-channels-to-boost-your-web-development-and-programming-skills/)
 * [Fixit is a Python Lint Framework based on LibCST. It comes with useful default lint rules for coding convention, performance and security issues. It makes custom lint rule easy to build, test and configure. It empowers lint rule to provide autofix to fix the issues for developers. It also provide tools to run autofix across codebase to fix exist… Instagram
 /
