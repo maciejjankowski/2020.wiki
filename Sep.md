@@ -1,5 +1,6 @@
 worth checking:
 
+* [programming_at_40](https://github.com/Dhghomon/programming_at_40/blob/master/README.md)
 * [unlock human capital @leonardofed](https://blog.leonardofederico.com/2020/08/how-humans-unlock-social-capital.html)
 * [100 Must-Read NLP Papers mhagiwara
 /
