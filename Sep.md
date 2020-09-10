@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to Get Your Resume Noticed (And Out of the Trash Bin)](https://hbr.org/2020/09/how-to-get-your-resume-noticed-and-out-of-the-trash-bin?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+harvardbusiness+%28HBR.org%29)
 * [GPT3 Empowered Recommendation System](https://medium.com/swlh/gpt3-empowered-recommendation-system-ba4bad29276b)
 * [When GPT-3 as a Service, Implication for Jobs and Society](https://medium.com/swlh/when-gpt-as-a-service-65b0676fc095)
 * [casette tape guide for looping](https://blog.adafruit.com/2020/09/10/customizable-cassette-tape-guide-3dthursday-3dprinting/)
