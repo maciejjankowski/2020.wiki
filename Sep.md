@@ -1,5 +1,6 @@
 worth checking:
 
+* [monotron /raspberrypi](https://schollz.com/raspberrypi/monotron/) [[music]]
 * [norns shield](https://market.monome.org/collections/primary/products/norns-shield) [[Buy]]
 * [Discover UI Design Decisions Of Leading Companies,
 From Leaked Screenshots & A/B Tests.](https://goodui.org/leaks/)
