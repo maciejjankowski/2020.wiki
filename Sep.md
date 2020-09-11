@@ -1,5 +1,8 @@
 worth checking:
 
+* [loops monome norns schollz
+/
+oooooo](https://github.com/schollz/oooooo)
 * [monotron schollz
 /
 midi2cv](https://github.com/schollz/midi2cv)
