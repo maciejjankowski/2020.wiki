@@ -1,5 +1,6 @@
 worth checking:
 
+* [page speed booster instant.page](https://instant.page/)
 * [WebRTC samples](https://webrtc.github.io/samples/)
 * [loops monome norns schollz
 /
