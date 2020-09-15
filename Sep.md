@@ -3,10 +3,10 @@ worth checking:
 * [WebRTC samples](https://webrtc.github.io/samples/)
 * [loops monome norns schollz
 /
-oooooo](https://github.com/schollz/oooooo)
+oooooo](https://github.com/schollz/oooooo) [[music]]
 * [monotron schollz
 /
-midi2cv](https://github.com/schollz/midi2cv)
+midi2cv](https://github.com/schollz/midi2cv) [[music]]
 * [monotron /raspberrypi](https://schollz.com/raspberrypi/monotron/) [[music]]
 * [norns shield](https://market.monome.org/collections/primary/products/norns-shield) [[Buy]]
 * [Discover UI Design Decisions Of Leading Companies,
