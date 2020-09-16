@@ -1,5 +1,6 @@
 worth checking:
 
+* [python on ios and android apps BeeWare](https://beeware.org/)
 * [page speed booster instant.page](https://instant.page/)
 * [WebRTC samples](https://webrtc.github.io/samples/)
 * [loops monome norns schollz
