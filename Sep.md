@@ -1,5 +1,6 @@
 worth checking:
 
+* [Nackblog](http://jnack.com/blog/2018/05/07/demo-realtime-pose-estimation-in-a-browser/) [[AI]]
 * [Real-time Human Pose Estimation in the Browser with TensorFlow.js](https://medium.com/tensorflow/real-time-human-pose-estimation-in-the-browser-with-tensorflow-js-7dd0bc881cd5) [[AI]]
 * [poseNet()
 image
