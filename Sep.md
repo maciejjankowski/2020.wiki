@@ -1,5 +1,8 @@
 worth checking:
 
+* [poseNet()
+image
+video](https://ml5js.org/reference/api-PoseNet/) [[AI]]
 * [Real-time Human Pose Estimation in the Browser with TensorFlow.js](https://medium.com/tensorflow/real-time-human-pose-estimation-in-the-browser-with-tensorflow-js-7dd0bc881cd5) [[AI}}
 * [PoseNet - Camera Feed Demo](https://storage.googleapis.com/tfjs-models/demos/posenet/camera.html) [[AI]]
 * [How I learned to charge my customers | Hacker News](https://news.ycombinator.com/item?id=24489871)
