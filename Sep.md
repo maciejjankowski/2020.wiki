@@ -1,5 +1,6 @@
 worth checking:
 
+* [PoseNet - Camera Feed Demo](https://storage.googleapis.com/tfjs-models/demos/posenet/camera.html) [[AI]]
 * [How I learned to charge my customers | Hacker News](https://news.ycombinator.com/item?id=24489871)
 * [python on ios and android apps BeeWare](https://beeware.org/)
 * [page speed booster instant.page](https://instant.page/)
