@@ -1,6 +1,6 @@
 worth checking:
 
-* [Bringing the Mona Lisa Effect to Life with TensorFlow.js — The TensorFlow Blog](https://blog.tensorflow.org/2020/09/bringing-mona-lisa-effect-to-life-tensorflow-js.html)
+* [Bringing the Mona Lisa Effect to Life with TensorFlow.js — The TensorFlow Blog](https://blog.tensorflow.org/2020/09/bringing-mona-lisa-effect-to-life-tensorflow-js.html) [[AI]]
 * [ossia score is a sequencer for audio-visual artists, designed to create interactive shows. ossia
 /
 score](https://github.com/ossia/score)
