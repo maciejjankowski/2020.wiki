@@ -1,5 +1,6 @@
 worth checking:
 
+* [Flame Painter Experimental](https://www.escapemotions.com/experiments/flame/?fbclid=IwAR2fX7I2hND8vm6iWcm70XGhM324vvz_xM0ldfhsyKxei9gOMnqtgaWTe6E)
 * [A developer blog starter for 2020. ](https://github.com/vriad/devii)
 * [Salary Negotiation: Make More Money, Be More Valued](https://www.kalzumeus.com/2012/01/23/salary-negotiation/)
 * [40 Tips for B2B Customer Development Interviews](https://www.skmurphy.com/blog/2020/01/30/40-tips-for-b2b-customer-development-interviews/)
