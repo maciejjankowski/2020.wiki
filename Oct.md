@@ -1,5 +1,6 @@
 worth checking:
 
+* [Audiobus: Use your music apps together.](https://forum.audiob.us/discussion/35160/is-there-an-ios-sequencer-app-that-comes-close-to-what-ndlr-does) [[music]]
 * [We couldn’t make them sound better so we made them look better!](https://www.gearslutz.com/board/electronic-music-instruments-and-electronic-music-production/1264635-trying-pick-hardware-sequencer-sort-maddening-2.html) [[music]] [[sequencer]]
 * [Creative Sequencer](https://www.elektronauts.com/t/creative-sequencer/69770) [[music]] [[ndlr]] [[sequencer]]
 * [Fooling Around with Foveated Rendering](https://www.peterstefek.me/focused-render.html)
