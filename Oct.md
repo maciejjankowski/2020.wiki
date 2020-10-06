@@ -1,5 +1,6 @@
 worth checking:
 
+* [We couldn’t make them sound better so we made them look better!](https://www.gearslutz.com/board/electronic-music-instruments-and-electronic-music-production/1264635-trying-pick-hardware-sequencer-sort-maddening-2.html) [[music]] [[sequencer]]
 * [Creative Sequencer](https://www.elektronauts.com/t/creative-sequencer/69770) [[music]] [[ndlr]] [[sequencer]]
 * [Fooling Around with Foveated Rendering](https://www.peterstefek.me/focused-render.html)
 * [An instantly accessible list of everyone in your organization](https://www.namesandfaces.com/?utm_source=fs-blog&utm_medium=banner&utm_campaign=self_service_launch&utm_content=B) [[onlineonboarding]]
