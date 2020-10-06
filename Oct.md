@@ -1,5 +1,6 @@
 worth checking:
 
+* [Knowledge-base chat bot for SaaS product sales](https://blog.quickchat.ai/post/knowledge-base-chat-bot/)
 * [Flame Painter Experimental](https://www.escapemotions.com/experiments/flame/?fbclid=IwAR2fX7I2hND8vm6iWcm70XGhM324vvz_xM0ldfhsyKxei9gOMnqtgaWTe6E)
 * [A developer blog starter for 2020. ](https://github.com/vriad/devii)
 * [Salary Negotiation: Make More Money, Be More Valued](https://www.kalzumeus.com/2012/01/23/salary-negotiation/)
