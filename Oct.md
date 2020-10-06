@@ -1,5 +1,6 @@
 worth checking:
 
+* [Software equivalent to the NDLR for sequencing synths?](https://www.reddit.com/r/synthesizers/comments/e9z4u4/software_equivalent_to_the_ndlr_for_sequencing/) [[music]]
 * [Audiobus: Use your music apps together.](https://forum.audiob.us/discussion/35160/is-there-an-ios-sequencer-app-that-comes-close-to-what-ndlr-does) [[music]]
 * [We couldn’t make them sound better so we made them look better!](https://www.gearslutz.com/board/electronic-music-instruments-and-electronic-music-production/1264635-trying-pick-hardware-sequencer-sort-maddening-2.html) [[music]] [[sequencer]]
 * [Creative Sequencer](https://www.elektronauts.com/t/creative-sequencer/69770) [[music]] [[ndlr]] [[sequencer]]
