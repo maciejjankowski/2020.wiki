@@ -1,5 +1,6 @@
 worth checking:
 
+* [Fooling Around with Foveated Rendering](https://www.peterstefek.me/focused-render.html)
 * [An instantly accessible list of everyone in your organization](https://www.namesandfaces.com/?utm_source=fs-blog&utm_medium=banner&utm_campaign=self_service_launch&utm_content=B) [[onlineonboarding]]
 * [Knowledge-base chat bot for SaaS product sales](https://blog.quickchat.ai/post/knowledge-base-chat-bot/)
 * [Flame Painter Experimental](https://www.escapemotions.com/experiments/flame/?fbclid=IwAR2fX7I2hND8vm6iWcm70XGhM324vvz_xM0ldfhsyKxei9gOMnqtgaWTe6E)
