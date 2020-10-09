@@ -1,5 +1,6 @@
 worth checking:
 
+* [conversational AI models, nvidia](https://developer.nvidia.com/nvidia-nemo) [[AI]]
 * [train machine models on the cloud](https://www.grid.ai/)
 * [Software equivalent to the NDLR for sequencing synths?](https://www.reddit.com/r/synthesizers/comments/e9z4u4/software_equivalent_to_the_ndlr_for_sequencing/) [[music]]
 * [Audiobus: Use your music apps together.](https://forum.audiob.us/discussion/35160/is-there-an-ios-sequencer-app-that-comes-close-to-what-ndlr-does) [[music]]
