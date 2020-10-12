@@ -1,5 +1,6 @@
 worth checking:
 
+* [fractal learning Digressions - A blog](https://reisub0.github.io/fractal-learning.html)
 * [Beginner’s Guide to NVIDIA NeMo](https://towardsdatascience.com/beginners-guide-to-nvidia-nemo-e5512862cd8e) [[AI]]
 * [speech recognition in diferent languages](https://developer.nvidia.com/blog/jump-start-training-for-speech-recognition-models-with-nemo/)
 * [conversational AI models, nvidia](https://developer.nvidia.com/nvidia-nemo) [[AI]]
