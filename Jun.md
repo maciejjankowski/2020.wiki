@@ -68,7 +68,7 @@ people aren't talking over each other.](https://mixaba.com/)
 * [never ending niches Stratechery by Ben Thompson](https://stratechery.com/2020/never-ending-niches/)
 * [Ask HN: Is there a whole universe of Chinese software that we don't see? | Hacker News](https://news.ycombinator.com/item?id=23472692)
 * [Grid.js 
-Advanced Table Plugin](https://gridjs.io/?hn)
+Advanced Table Plugin](https://gridjs.io/?hn) [[JS]]
 * [We can no longer ignore the potential of psychedelic drugs to treat depression](https://www.theguardian.com/commentisfree/2020/jun/08/psychedelic-drugs-treat-depression)
 * [The path to mastery - guild system](https://iuliangulea.com/blog/the-path-toward-mastery-how-to-become-an-expert/)
 * [No Design Development](https://nodesign.dev/)
