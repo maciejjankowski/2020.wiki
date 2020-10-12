@@ -1,6 +1,6 @@
 worth checking:
 
-
+* [From an Airtable to $9.2k in Side Income](https://www.swipe.page/p/from-an-airtable-to-10k-in-side-income) [[building products]] [[startups]]
 * [Steal inspiration for your next pitch deck](https://opendeck.app/) [[startups]]
 * [music source separation Open-Source Tools & Data for Music Source Separation](https://source-separation.github.io/tutorial/landing.html)
 * [How to X with Y?](https://howtoxwithy.com/) [[programming]]
