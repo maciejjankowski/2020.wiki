@@ -1,4 +1,5 @@
-## [[May]] | [[Feb]] | [[Jan]] | [[Mar]]
+## [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+
 ## Worth checking:
 * [keuristics for effective management  sindi/managers-playbook](https://github.com/ksindi/managers-playbook)
 * [I could do that in a weekend!](https://danluu.com/sounds-easy/)

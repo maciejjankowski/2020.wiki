@@ -1,3 +1,5 @@
+# [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+
 worth checking:
 
 * [OpenDeck: 1,200 startup slide decks by category – Team, Market, Funding | Hacker News](https://news.ycombinator.com/item?id=24745542)

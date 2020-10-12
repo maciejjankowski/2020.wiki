@@ -1,7 +1,7 @@
 # [Project Map](https://github.com/maciejjankowski/2019/wiki/Project-Map)
 # [[Learning materials]]
 # [pet projects](https://github.com/maciejjankowski/pizzadreams/wiki/Projects)
-## [[Home]] | [[Feb]] | 
+## [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
 * [Table Detection, Information Extraction and Structuring using Deep Learning](https://nanonets.com/blog/table-extraction-deep-learning/)
 * [PSL Studio Kill: Xylo](https://www.psl.com/feed-posts/psl-studio-kill-xylo)

@@ -1,3 +1,5 @@
+# [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+
 Worth checking:
 
 * [fundacja rozwoju społeczeństwa informacyjnego O NAS](https://frsi.org.pl/o-nas/)
