@@ -2,6 +2,7 @@
 
 worth checking:
 
+* [Swipe is the best way for SaaS companies to increase conversions, signups and revenue.](https://www.swipe.page/)
 * [OpenDeck: 1,200 startup slide decks by category – Team, Market, Funding | Hacker News](https://news.ycombinator.com/item?id=24745542)
 * [From an Airtable to $9.2k in Side Income](https://www.swipe.page/p/from-an-airtable-to-10k-in-side-income) [[building products]] [[startups]]
 * [Steal inspiration for your next pitch deck](https://opendeck.app/) [[startups]]
