@@ -1,5 +1,6 @@
 worth checking:
 
+* [music source separation Open-Source Tools & Data for Music Source Separation](https://source-separation.github.io/tutorial/landing.html)
 * [How to X with Y?](https://howtoxwithy.com/) [[programming]]
 * [fractal learning Digressions - A blog](https://reisub0.github.io/fractal-learning.html)
 * [Beginner’s Guide to NVIDIA NeMo](https://towardsdatascience.com/beginners-guide-to-nvidia-nemo-e5512862cd8e) [[AI]]
