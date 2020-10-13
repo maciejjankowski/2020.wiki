@@ -1,8 +1,9 @@
-# [[Jan]] | [[Feb* [What is OptaPlanner?](https://www.optaplanner.org/) [[programming]] [[consulting]]
-]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+[[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 
 worth checking:
 
+
+* [What is OptaPlanner?](https://www.optaplanner.org/) [[programming]] [[consulting]]
 * [Swipe is the best way for SaaS companies to increase conversions, signups and revenue.](https://www.swipe.page/)
 * [OpenDeck: 1,200 startup slide decks by category – Team, Market, Funding | Hacker News](https://news.ycombinator.com/item?id=24745542)
 * [From an Airtable to $9.2k in Side Income](https://www.swipe.page/p/from-an-airtable-to-10k-in-side-income) [[building products]] [[startups]]
