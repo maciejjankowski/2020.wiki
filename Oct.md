@@ -1,4 +1,5 @@
-[[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+[[Jan]] | [[Feb]]* [What is OptaPlanner?](https://www.optaplanner.org/) [[programming]] [[consulting]]
+ | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 
 worth checking:
 
