@@ -1,6 +1,7 @@
 
 
-worth checking:
+worth checking:* [How to Use Google Sheets as a Database (Responsibly)](https://dev.to/hacubu/how-to-use-google-sheets-as-a-database-responsibly-3ohk)
+
 
 
 * [What is OptaPlanner?](https://www.optaplanner.org/) [[programming]] [[consulting]]
