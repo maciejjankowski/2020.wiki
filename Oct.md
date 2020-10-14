@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Code Review Guide](https://dev.to/camilaleniss/the-code-review-guide-4gfo)
 * [How to Use Google Sheets as a Database (Responsibly)](https://dev.to/hacubu/how-to-use-google-sheets-as-a-database-responsibly-3ohk)
 * [What is OptaPlanner?](https://www.optaplanner.org/) [[programming]] [[consulting]]
 * [Swipe is the best way for SaaS companies to increase conversions, signups and revenue.](https://www.swipe.page/)
