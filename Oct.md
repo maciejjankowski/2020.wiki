@@ -1,5 +1,6 @@
 worth checking:
 
+* [Niedroga drukarka do domu – co kupić i na co zwracać uwagę?](https://www.mobimaniak.pl/312024/jaka-drukarka-poradnik/)
 * [MusicNet](https://homes.cs.washington.edu/~thickstn/musicnet.html) [[AI]] [[music]]
 * [data science in the terminal VisiData 2.0 has been released!](https://www.visidata.org/)
 * [Using webpack with Django: it's not easy as you think](https://www.valentinog.com/blog/webpack-django/) [[programming]]
