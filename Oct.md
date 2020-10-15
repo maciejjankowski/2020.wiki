@@ -1,5 +1,6 @@
 worth checking:
 
+* [data science in the terminal VisiData 2.0 has been released!](https://www.visidata.org/)
 * [Using webpack with Django: it's not easy as you think](https://www.valentinog.com/blog/webpack-django/) [[programming]]
 * [The Code Review Guide](https://dev.to/camilaleniss/the-code-review-guide-4gfo)
 * [How to Use Google Sheets as a Database (Responsibly)](https://dev.to/hacubu/how-to-use-google-sheets-as-a-database-responsibly-3ohk)
