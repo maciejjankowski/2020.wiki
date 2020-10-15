@@ -1,5 +1,6 @@
 worth checking:
 
+* [MusicNet](https://homes.cs.washington.edu/~thickstn/musicnet.html) [[AI]] [[music]]
 * [data science in the terminal VisiData 2.0 has been released!](https://www.visidata.org/)
 * [Using webpack with Django: it's not easy as you think](https://www.valentinog.com/blog/webpack-django/) [[programming]]
 * [The Code Review Guide](https://dev.to/camilaleniss/the-code-review-guide-4gfo)
