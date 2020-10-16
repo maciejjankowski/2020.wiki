@@ -1,5 +1,6 @@
 worth checking:
 
+* [led strips with DMA HACKADAY](https://hackaday.com/2020/10/12/running-way-more-led-strips-on-a-raspberry-pi-with-dma/) [[led, pi]]
 * [record browser interactions Headless Recorder checkly/headless-recorder](https://github.com/checkly/headless-recorder) [[scraping]]
 * [reinventing the greenhouse LOW-TECH MAGAZINE](https://www.lowtechmagazine.com/2015/12/reinventing-the-greenhouse.html)
 * [umowa inwestycyjna](https://legalgeek.pl/umowa-inwestycyjna/)
