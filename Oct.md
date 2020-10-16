@@ -1,5 +1,6 @@
 worth checking:
 
+* [record browser interactions Headless Recorder checkly/headless-recorder](https://github.com/checkly/headless-recorder) [[scraping]]
 * [reinventing the greenhouse LOW-TECH MAGAZINE](https://www.lowtechmagazine.com/2015/12/reinventing-the-greenhouse.html)
 * [umowa inwestycyjna](https://legalgeek.pl/umowa-inwestycyjna/)
 * [klauzule w umowach inwestycyjnych](https://marketingibiznes.pl/prawo-w-biznesie/klauzule-w-umowach-inwestycyjnych/)
