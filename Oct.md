@@ -1,5 +1,6 @@
 worth checking:
 
+* [Praktyczne porady, jak stworzyć korzystną umowę inwestycyjną](https://mambiznes.pl/finansowanie/szukam-inwestora/poradniki-szukam-inwestora/praktyczne-porady-stworzyc-korzystna-umowe-inwestycyjna-74157)
 * [Umowa inwestycyjna – start-up i inwestor](http://maliszewska.eu/umowa-inwestycyjna/)
 * [Umowa inwestycyjna. Co to jest? Co zawiera?](https://www.private-equity.pl/co-to-jest-umowa-inwestycyjna/)
 * [driving led strip WS2812B and WS2813](https://tasmota.github.io/docs/WS2812B-and-WS2813/) [[led] [[lighting]] [[arduino]]
