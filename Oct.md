@@ -1,5 +1,6 @@
 worth checking:
 
+* [Start-up_handbook_poj.pdf](https://koalicjadlainnowacji.pl/wp-content/uploads/2017/05/Start-up_handbook_poj.pdf)
 * [Umowa inwestycyjna z komentarzem](https://www.ncbr.gov.pl/potrzebuje-wiedzy-firma/informacje/szczegoly/news/umowa-inwestycyjna-z-komentarzem-51487/)
 * [Praktyczne porady, jak stworzyć korzystną umowę inwestycyjną](https://mambiznes.pl/finansowanie/szukam-inwestora/poradniki-szukam-inwestora/praktyczne-porady-stworzyc-korzystna-umowe-inwestycyjna-74157)
 * [Umowa inwestycyjna – start-up i inwestor](http://maliszewska.eu/umowa-inwestycyjna/)
