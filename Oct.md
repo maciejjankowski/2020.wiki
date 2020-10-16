@@ -1,5 +1,6 @@
 worth checking:
 
+* [reinventing the greenhouse LOW-TECH MAGAZINE](https://www.lowtechmagazine.com/2015/12/reinventing-the-greenhouse.html)
 * [umowa inwestycyjna](https://legalgeek.pl/umowa-inwestycyjna/)
 * [klauzule w umowach inwestycyjnych](https://marketingibiznes.pl/prawo-w-biznesie/klauzule-w-umowach-inwestycyjnych/)
 * [10 spraw, o których należy pamiętać negocjując umowę inwestycyjną z inwestorem](https://ksiegowosc.infor.pl/obrot-gospodarczy/finanse-i-inwestycje/773923,10-spraw-o-ktorych-nalezy-pamietac-negocjujac-umowe-inwestycyjna-z-inwestorem.html)
