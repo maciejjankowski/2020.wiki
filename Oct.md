@@ -1,5 +1,6 @@
 worth checking:
 
+* [10 spraw, o których należy pamiętać negocjując umowę inwestycyjną z inwestorem](https://ksiegowosc.infor.pl/obrot-gospodarczy/finanse-i-inwestycje/773923,10-spraw-o-ktorych-nalezy-pamietac-negocjujac-umowe-inwestycyjna-z-inwestorem.html)
 * [Start-up_handbook_poj.pdf](https://koalicjadlainnowacji.pl/wp-content/uploads/2017/05/Start-up_handbook_poj.pdf)
 * [Umowa inwestycyjna z komentarzem](https://www.ncbr.gov.pl/potrzebuje-wiedzy-firma/informacje/szczegoly/news/umowa-inwestycyjna-z-komentarzem-51487/)
 * [Praktyczne porady, jak stworzyć korzystną umowę inwestycyjną](https://mambiznes.pl/finansowanie/szukam-inwestora/poradniki-szukam-inwestora/praktyczne-porady-stworzyc-korzystna-umowe-inwestycyjna-74157)
