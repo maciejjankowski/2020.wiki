@@ -1,5 +1,6 @@
 worth checking:
 
+* [Umowa inwestycyjna – start-up i inwestor](http://maliszewska.eu/umowa-inwestycyjna/)
 * [Umowa inwestycyjna. Co to jest? Co zawiera?](https://www.private-equity.pl/co-to-jest-umowa-inwestycyjna/)
 * [driving led strip WS2812B and WS2813](https://tasmota.github.io/docs/WS2812B-and-WS2813/) [[led] [[lighting]] [[arduino]]
 * [I’ve conducted over 600 technical interviews on interviewing.io. Here are 5 common problem areas I’ve seen.](https://blog.interviewing.io/ive-conducted-over-600-technical-interviews-on-interviewing-io-here-are-5-common-problem-areas-ive-seen/)
