@@ -1,5 +1,6 @@
 worth checking:
 
+* [umowa inwestycyjna](https://legalgeek.pl/umowa-inwestycyjna/)
 * [klauzule w umowach inwestycyjnych](https://marketingibiznes.pl/prawo-w-biznesie/klauzule-w-umowach-inwestycyjnych/)
 * [10 spraw, o których należy pamiętać negocjując umowę inwestycyjną z inwestorem](https://ksiegowosc.infor.pl/obrot-gospodarczy/finanse-i-inwestycje/773923,10-spraw-o-ktorych-nalezy-pamietac-negocjujac-umowe-inwestycyjna-z-inwestorem.html)
 * [Start-up_handbook_poj.pdf](https://koalicjadlainnowacji.pl/wp-content/uploads/2017/05/Start-up_handbook_poj.pdf)
