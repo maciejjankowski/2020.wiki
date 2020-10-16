@@ -1,5 +1,6 @@
 worth checking:
 
+* [I’ve conducted over 600 technical interviews on interviewing.io. Here are 5 common problem areas I’ve seen.](https://blog.interviewing.io/ive-conducted-over-600-technical-interviews-on-interviewing-io-here-are-5-common-problem-areas-ive-seen/)
 * [Grid.js Advanced Table Plugin](https://gridjs.io/) [[programming]] 
 * [Niedroga drukarka do domu – co kupić i na co zwracać uwagę?](https://www.mobimaniak.pl/312024/jaka-drukarka-poradnik/)
 * [MusicNet](https://homes.cs.washington.edu/~thickstn/musicnet.html) [[AI]] [[music]]
