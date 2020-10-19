@@ -1,5 +1,6 @@
 worth checking:
 
+* [You Don’t Need to Meet Every Qualification to Apply for a Job](https://hbr.org/2019/05/you-dont-need-to-meet-every-qualification-to-apply-for-a-job?utm_campaign=hbr&utm_medium=social&utm_source=linkedin)
 * [Tutorial: Django REST with React (Django 3 and a sprinkle of testing)](https://www.valentinog.com/blog/drf/#Django_REST_with_React_Django_and_React_together)
 * [Starting a physical product company? You’re gonna need a lawyer.](https://medium.com/@molson_hart/starting-a-physical-product-company-youre-gonna-need-a-lawyer-13b2eecebc9f)
 * [led strips with DMA HACKADAY](https://hackaday.com/2020/10/12/running-way-more-led-strips-on-a-raspberry-pi-with-dma/) [[led, pi]]
