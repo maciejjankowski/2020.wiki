@@ -1,5 +1,6 @@
 worth checking:
 
+* [Starting a physical product company? You’re gonna need a lawyer.](https://medium.com/@molson_hart/starting-a-physical-product-company-youre-gonna-need-a-lawyer-13b2eecebc9f)
 * [led strips with DMA HACKADAY](https://hackaday.com/2020/10/12/running-way-more-led-strips-on-a-raspberry-pi-with-dma/) [[led, pi]]
 * [record browser interactions Headless Recorder checkly/headless-recorder](https://github.com/checkly/headless-recorder) [[scraping]]
 * [reinventing the greenhouse LOW-TECH MAGAZINE](https://www.lowtechmagazine.com/2015/12/reinventing-the-greenhouse.html)
