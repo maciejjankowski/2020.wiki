@@ -1,5 +1,6 @@
 worth checking:
 
+* [Invert, Always Invert - Avoid Failure To Succeed](https://butwhatfor.substack.com/p/invert-always-invert-avoid-failure)
 * [MBA case studies](https://sites.google.com/site/vipinmks/case-studies-for-bbm-mba-students)
 * [TRIZ for Engineers: Enabling Inventive Problem Solving](https://www.libristo.pl/ksiazka/triz-for-engineers.html?utm_source=ceneo&utm_medium=referral)
 * [OPIS ZBIORU 40 ZASAD TRIZ](https://www.triz.oditk.pl/40-zasad) [[TRIZ]]
