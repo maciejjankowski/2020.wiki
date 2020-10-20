@@ -1,5 +1,6 @@
 worth checking:
 
+* [OPIS ZBIORU 40 ZASAD TRIZ](https://www.triz.oditk.pl/40-zasad) [[TRIZ]]
 * [how to build great series a pitch deck What’s the purpose of a Series A pitch?](https://www.ycombinator.com/library/8d-how-to-build-a-great-series-a-pitch-and-deck)
 * [DASUNG 13.3" E-ink Monitor Paperlike HD/ HD-F(Frontlight)/HD-FT (Front light & Touchscreen)](https://dasung-tech.myshopify.com/products/dasung-e-ink-paperlike-hd-front-light-and-touch-13-3-monitor?variant=34835004850333)
 * [PaperBack: A Desktop EPaper Monitor](https://hackaday.io/project/21607/logs?sort=oldest)
