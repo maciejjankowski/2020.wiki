@@ -1,5 +1,6 @@
 worth checking:
 
+* [PaperBack: A Desktop EPaper Monitor](https://hackaday.io/project/21607/logs?sort=oldest)
 * [If this then that,it’s that simple.](https://blokdots.com/)
 * [churn rate calculations CATCHJS](https://catchjs.com/Blog/Churn) [[startup]]
 * [FARMING SYSTEMS TRIAL](https://rodaleinstitute.org/science/farming-systems-trial/)
