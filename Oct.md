@@ -1,5 +1,6 @@
 worth checking:
 
+* [If this then that,it’s that simple.](https://blokdots.com/)
 * [churn rate calculations CATCHJS](https://catchjs.com/Blog/Churn) [[startup]]
 * [FARMING SYSTEMS TRIAL](https://rodaleinstitute.org/science/farming-systems-trial/)
 * [Real-Life Angel Investing Returns 2012–2016](https://medium.com/@yunfangjuan/real-life-angel-investing-returns-2012-2016-b33425fcb816)
