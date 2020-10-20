@@ -1,5 +1,6 @@
 worth checking:
 
+* [Habits Maketh the Man (and Un-Maketh Him, Too)](https://www.butwhatfor.com/habits-maketh-the-man-and-un-maketh-him-too/)
 * [Invert, Always Invert - Avoid Failure To Succeed](https://butwhatfor.substack.com/p/invert-always-invert-avoid-failure)
 * [MBA case studies](https://sites.google.com/site/vipinmks/case-studies-for-bbm-mba-students)
 * [TRIZ for Engineers: Enabling Inventive Problem Solving](https://www.libristo.pl/ksiazka/triz-for-engineers.html?utm_source=ceneo&utm_medium=referral)
