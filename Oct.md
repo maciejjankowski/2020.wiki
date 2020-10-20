@@ -1,5 +1,6 @@
 worth checking:
 
+* [MBA case studies](https://sites.google.com/site/vipinmks/case-studies-for-bbm-mba-students)
 * [TRIZ for Engineers: Enabling Inventive Problem Solving](https://www.libristo.pl/ksiazka/triz-for-engineers.html?utm_source=ceneo&utm_medium=referral)
 * [OPIS ZBIORU 40 ZASAD TRIZ](https://www.triz.oditk.pl/40-zasad) [[TRIZ]]
 * [how to build great series a pitch deck What’s the purpose of a Series A pitch?](https://www.ycombinator.com/library/8d-how-to-build-a-great-series-a-pitch-and-deck)
