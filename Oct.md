@@ -1,5 +1,6 @@
 worth checking:
 
+* [bunkerity/bunkerized-nginx](https://github.com/bunkerity/bunkerized-nginx)
 * [Forcing Functions in Software Development](https://coderefinery.wordpress.com/2020/10/21/forcing-functions-in-software-development/)
 * [Habits Maketh the Man (and Un-Maketh Him, Too)](https://www.butwhatfor.com/habits-maketh-the-man-and-un-maketh-him-too/)
 * [Invert, Always Invert - Avoid Failure To Succeed](https://butwhatfor.substack.com/p/invert-always-invert-avoid-failure)
