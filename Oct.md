@@ -1,5 +1,6 @@
 worth checking:
 
+* [startup financial model building](https://www.mathventurepartners.com/blog/2016/9/15/startup-financial-modeling-part-1-what-is-a-financial-model) [[startup]]
 * [What Sharks Can Teach Us About Survivorship Bias](https://fs.blog/2020/10/sharks-survivorship-bias/)
 * [bunkerity/bunkerized-nginx](https://github.com/bunkerity/bunkerized-nginx)
 * [Forcing Functions in Software Development](https://coderefinery.wordpress.com/2020/10/21/forcing-functions-in-software-development/)
