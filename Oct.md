@@ -1,5 +1,6 @@
 worth checking:
 
+* [intuitive screen recording app](https://www.descript.com/)
 * [startup financial model building](https://www.mathventurepartners.com/blog/2016/9/15/startup-financial-modeling-part-1-what-is-a-financial-model) [[startup]]
 * [What Sharks Can Teach Us About Survivorship Bias](https://fs.blog/2020/10/sharks-survivorship-bias/)
 * [bunkerity/bunkerized-nginx](https://github.com/bunkerity/bunkerized-nginx)
