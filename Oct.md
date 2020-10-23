@@ -1,5 +1,6 @@
 worth checking:
 
+* [Teaching Isn’t About Managing Behavior](https://www.theatlantic.com/education/archive/2020/07/reality-pedagogy-teaching-form-protest/614554/) [[teaching]] [[mentoring]]
 * [Appearances vs Experiences: What Really Makes Us Happy](https://fs.blog/2020/07/appearances-vs-experiences/)
 * [intuitive screen recording app](https://www.descript.com/)
 * [startup financial model building](https://www.mathventurepartners.com/blog/2016/9/15/startup-financial-modeling-part-1-what-is-a-financial-model) [[startup]]
