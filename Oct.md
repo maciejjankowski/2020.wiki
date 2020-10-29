@@ -1,6 +1,6 @@
 worth checking:
 
-https://www.reddit.com/r/chemistry/comments/iwh6je/devils_toothpaste_mark_rober/
+* [devils cotton candy](https://www.reddit.com/r/chemistry/comments/iwh6je/devils_toothpaste_mark_rober/)
 * [Science Bob](https://sciencebob.com/fantastic-foamy-fountain/)
 * [github webcomponents](https://github.com/search?q=topic%3Aweb-components+org%3Agithub&type=Repositories)
 * [turbolinks/turbolinks](https://github.com/turbolinks/turbolinks) [[code]] [[webdev]]
