@@ -1,6 +1,8 @@
 worth checking:
-** [IPFS AGAIN Tom MacWright](https://macwright.com/2019/06/08/ipfs-again.html) [[IPFS]]
- [synth buy](https://synthcube.com/cart/human-comparator-recursive-machine-pcb-set-and-frame)
+
+
+* [IPFS AGAIN Tom MacWright](https://macwright.com/2019/06/08/ipfs-again.html) [[IPFS]]
+* [synth buy](https://synthcube.com/cart/human-comparator-recursive-machine-pcb-set-and-frame)
 * [Introducing the First AI Model That Translates 100 Languages Without Relying on English](https://about.fb.com/news/2020/10/first-multilingual-machine-translation-model/) [[AI]]
 * [Teaching Isn’t About Managing Behavior](https://www.theatlantic.com/education/archive/2020/07/reality-pedagogy-teaching-form-protest/614554/) [[teaching]] [[mentoring]]
 * [Appearances vs Experiences: What Really Makes Us Happy](https://fs.blog/2020/07/appearances-vs-experiences/)
