@@ -1,5 +1,6 @@
 worth checking:
 
+* [earths pulse 26 s](https://www.discovermagazine.com/environment/the-earth-is-pulsating-every-26-seconds-and-seismologists-dont-agree-why) [[music]] [[chakra tuner]]
 * [Introducing SparkFun À La Carte](https://www.sparkfun.com/news/3422) [[bulding pcb]] [[electronics]] [[pcb]]
 * [Link Previews: How a Simple Feature Can Have Privacy and Security Risks](https://www.mysk.blog/2020/10/25/link-previews/) [[hack]]
 * [musical frequency Unit Converter](https://www.translatorscafe.com/unit-converter/en-US/calculator/note-frequency/) [[music freq]]
