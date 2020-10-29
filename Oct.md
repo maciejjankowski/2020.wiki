@@ -1,5 +1,6 @@
 worth checking:
 
+* [musical frequency Unit Converter](https://www.translatorscafe.com/unit-converter/en-US/calculator/note-frequency/) [[music freq]]
 
 * [IPFS AGAIN Tom MacWright](https://macwright.com/2019/06/08/ipfs-again.html) [[IPFS]]
 * [synth buy](https://synthcube.com/cart/human-comparator-recursive-machine-pcb-set-and-frame)
