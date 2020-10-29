@@ -1,5 +1,6 @@
 worth checking:
 
+* [Science Bob](https://sciencebob.com/fantastic-foamy-fountain/)
 * [github webcomponents](https://github.com/search?q=topic%3Aweb-components+org%3Agithub&type=Repositories)
 * [turbolinks/turbolinks](https://github.com/turbolinks/turbolinks) [[code]] [[webdev]]
 * [earths pulse 26 s](https://www.discovermagazine.com/environment/the-earth-is-pulsating-every-26-seconds-and-seismologists-dont-agree-why) [[music]] [[chakra tuner]]
