@@ -1,5 +1,6 @@
 worth checking:
 
+* [Link Previews: How a Simple Feature Can Have Privacy and Security Risks](https://www.mysk.blog/2020/10/25/link-previews/) [[hack]]
 * [musical frequency Unit Converter](https://www.translatorscafe.com/unit-converter/en-US/calculator/note-frequency/) [[music freq]]
 
 * [IPFS AGAIN Tom MacWright](https://macwright.com/2019/06/08/ipfs-again.html) [[IPFS]]
