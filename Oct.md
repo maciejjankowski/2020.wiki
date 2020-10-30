@@ -1,5 +1,6 @@
 worth checking:
 
+* [Getting Audio Visualizations working with Web Audio API](https://dwayne.xyz/post/audio-visualizations-web-audio-api)
 * [How to spin your scientific research out of a university and into a startup](https://blog.ycombinator.com/how-to-spin-your-scientific-research-out-of-a-university-and-into-a-startup/)
 * [DefeXtiles: 3D printing quasi-woven textiles via underextrusion](https://www.media.mit.edu/projects/defextiles/overview/) [[3d printing]] [[art]]
 * [how to make almost anything](http://fab.cba.mit.edu/classes/863.19/) [[3d printing]] [[manufacturing]]
