@@ -1,5 +1,6 @@
 worth checking:
 
+* [how to make almost anything](http://fab.cba.mit.edu/classes/863.19/) [[3d printing]] [[manufacturing]]
 * [3D printing a miniature magnetic pump](https://news.mit.edu/2020/3d-printing-miniature-magnetic-pump-0909) [[3d print]]
 * [foamy explosion](https://twitter.com/semestasains/status/1136802522624999424?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1136802522624999424%7Ctwgr%5Eshare_3&ref_url=https%3A%2F%2Fwww.livescience.com%2F65793-cotton-candy-explosion-explained.html) [[chemistry]]
 * [devils cotton candy](https://www.reddit.com/r/chemistry/comments/iwh6je/devils_toothpaste_mark_rober/)
