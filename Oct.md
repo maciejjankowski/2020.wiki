@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to spin your scientific research out of a university and into a startup](https://blog.ycombinator.com/how-to-spin-your-scientific-research-out-of-a-university-and-into-a-startup/)
 * [DefeXtiles: 3D printing quasi-woven textiles via underextrusion](https://www.media.mit.edu/projects/defextiles/overview/) [[3d printing]] [[art]]
 * [how to make almost anything](http://fab.cba.mit.edu/classes/863.19/) [[3d printing]] [[manufacturing]]
 * [3D printing a miniature magnetic pump](https://news.mit.edu/2020/3d-printing-miniature-magnetic-pump-0909) [[3d print]]
