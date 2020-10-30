@@ -1,5 +1,6 @@
 worth checking:
 
+* [Link Previews: Instagram servers download any link sent in Direct Messages even if it's 2.6 GB](https://www.youtube.com/watch?v=9a_5hoBL7s0)
 * [Intermittent fasting from dawn to sunset for four consecutive weeks induces anticancer serum proteome response and improves metabolic syndrome](https://pubmed.ncbi.nlm.nih.gov/33110154/)
 * [Getting Audio Visualizations working with Web Audio API](https://dwayne.xyz/post/audio-visualizations-web-audio-api)
 * [How to spin your scientific research out of a university and into a startup](https://blog.ycombinator.com/how-to-spin-your-scientific-research-out-of-a-university-and-into-a-startup/)
