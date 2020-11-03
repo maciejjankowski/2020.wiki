@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [CALE Waveshare 7.5" v2 E-ink back-case by Movil - Thingiverse](https://www.thingiverse.com/thing:4126236)
 * ["waveshare epaper" 3D Models to Print - yeggi](https://www.yeggi.com/q/waveshare+epaper/)
 * [Waveshare 7.5" e-paper weather display by dimock - Thingiverse](https://www.thingiverse.com/thing:3996613)
 * [E-Paper (2.9") solar box by Skimmelsvampen - Thingiverse](https://www.thingiverse.com/thing:3012153)
