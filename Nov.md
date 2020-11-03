@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* ["waveshare epaper" 3D Models to Print - yeggi](https://www.yeggi.com/q/waveshare+epaper/)
 * [Waveshare 7.5" e-paper weather display by dimock - Thingiverse](https://www.thingiverse.com/thing:3996613)
 * [E-Paper (2.9") solar box by Skimmelsvampen - Thingiverse](https://www.thingiverse.com/thing:3012153)
 * [4.2" E-Paper Weather Station w/ ESP32 - Case by Wi_Zeus - Thingiverse](https://www.thingiverse.com/thing:2954579)
