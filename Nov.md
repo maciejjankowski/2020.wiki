@@ -1,5 +1,8 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [linux audio effects wwmm
+/
+pulseeffects](https://github.com/wwmm/pulseeffects)
 * [AR/XR/ exokitxr
 /
 exokit](https://github.com/exokitxr/exokit)
