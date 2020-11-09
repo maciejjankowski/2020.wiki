@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [cool machine learning books](http://matpalm.com/blog/cool_machine_learning_books/)
 * [linux audio effects wwmm
 /
 pulseeffects](https://github.com/wwmm/pulseeffects)
