@@ -2,6 +2,7 @@
 ## Worth checking:
 
 * [VC firms list](https://www.buymeacoffee.com/l/tOWosCm39) [[startup]] [[VC]] [[investment]]
+* [even more VC contacts *paid*](https://sites.google.com/projectstartups.com/vclist-online/home)
 * [Volca Sample – Unofficial Firmware](https://ranzee.com/volca-sample-unofficial-firmware/)
 * [WebGL Fluid Simulation](https://paveldogreat.github.io/WebGL-Fluid-Simulation/)
 * [cool machine learning books](http://matpalm.com/blog/cool_machine_learning_books/)
