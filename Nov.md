@@ -1,6 +1,7 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
 
+* [VC firms list](https://www.buymeacoffee.com/l/tOWosCm39) [[startup]] [[VC]] [[investment]]
 * [Volca Sample – Unofficial Firmware](https://ranzee.com/volca-sample-unofficial-firmware/)
 * [WebGL Fluid Simulation](https://paveldogreat.github.io/WebGL-Fluid-Simulation/)
 * [cool machine learning books](http://matpalm.com/blog/cool_machine_learning_books/)
