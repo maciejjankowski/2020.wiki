@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [Create stateful or stateless workflows in Visual Studio Code with the Azure Logic Apps (Preview) extension](https://docs.microsoft.com/en-us/azure/logic-apps/create-stateful-stateless-workflows-visual-studio-code)
 
 * [VC firms list](https://www.buymeacoffee.com/l/tOWosCm39) [[startup]] [[VC]] [[investment]]
 * [even more VC contacts *paid*](https://sites.google.com/projectstartups.com/vclist-online/home)
