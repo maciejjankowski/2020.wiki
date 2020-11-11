@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [notion-clone](https://github.com/konstantinmuenster/notion-clone)
 * [Call Azure functions from Azure Logic Apps](https://docs.microsoft.com/en-us/azure/logic-apps/logic-apps-azure-functions)
 * [Create stateful or stateless workflows in Visual Studio Code with the Azure Logic Apps (Preview) extension](https://docs.microsoft.com/en-us/azure/logic-apps/create-stateful-stateless-workflows-visual-studio-code)
 
