@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [python request stress test joshlk/many_requests](https://github.com/joshlk/many_requests)
 * [radekosmulski/aiquizzes-anki](https://github.com/radekosmulski/aiquizzes-anki) [[AI]]
 * [notion-clone](https://github.com/konstantinmuenster/notion-clone)
 * [Call Azure functions from Azure Logic Apps](https://docs.microsoft.com/en-us/azure/logic-apps/logic-apps-azure-functions)
