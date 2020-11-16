@@ -1,3 +1,4 @@
+* [Indywidualny kurs programowania](https://akademia108.pl/indywidualny-kurs-programowania/)
 * [Kursy programowania](https://codecool.com/pl/okursach/)
 * [Miasto: Warszawa](https://sdacademy.pl/miasto/warszawa/)
 * [DLA CIEBIE JEST JUŻ ZA PÓŹNO](http://hakierka.pl/2016/05/15/dla-ciebie-jest-juz-za-pozno/)
