@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [using ai to create fantastical creatures](https://ai.googleblog.com/2020/11/using-gans-to-create-fantastical.html)
 * [Software house. Dobre, bo w Polsce.](https://ppbit.pl/leksykon/)
 * [[Kurs programowania]] - Kursy programowania, szkoły programowania
 * [ct.js game editor](https://ctjs.rocks/download/)
