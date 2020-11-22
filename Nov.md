@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [Write Code Like You Write a Recipe](https://ahungry.com/blog/2020-11-17-Write-Code-Like-You-Write-a-Recipe.html)
 * [using ai to create fantastical creatures](https://ai.googleblog.com/2020/11/using-gans-to-create-fantastical.html)
 * [Software house. Dobre, bo w Polsce.](https://ppbit.pl/leksykon/)
 * [[Kurs programowania]] - Kursy programowania, szkoły programowania
