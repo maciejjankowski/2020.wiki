@@ -1,8 +1,8 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
-* [Write Code Like You Write a Recipe](https://ahungry.com/blog/2020-11-17-Write-Code-Like-You-Write-a-Recipe.html)
-* [using ai to create fantastical creatures](https://ai.googleblog.com/2020/11/using-gans-to-create-fantastical.html)
-* [Software house. Dobre, bo w Polsce.](https://ppbit.pl/leksykon/)
+* [Write Code Like You Write a Recipe](https://ahungry.com/blog/2020-11-17-Write-Code-Like-You-Write-a-Recipe.html) [[coding]]
+* [using ai to create fantastical creatures](https://ai.googleblog.com/2020/11/using-gans-to-create-fantastical.html) [[AI]]
+* [Software house. Dobre, bo w Polsce.](https://ppbit.pl/leksykon/) [[TODO]]
 * [[Kurs programowania]] - Kursy programowania, szkoły programowania
 * [ct.js game editor](https://ctjs.rocks/download/)
 * [KO2S punch out delete Korg Forums :: View topic - the New Kaossilator 2S](http://www.korgforums.com/forum/phpBB2/viewtopic.php?p=649322&sid=427f14810156f96897a7abf6f191fc26)
