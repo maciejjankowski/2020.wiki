@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [Use Netlify Functions and the Twitter API v2 as a CMS for your Gatsby blog](https://paulie.dev/posts/2020/11/gatsby-netlify-twitter/)
 * [timecat website recorder oct16/TimeCat](https://github.com/oct16/TimeCat)
 * [typescript performance tips microsoft/TypeScript](https://github.com/microsoft/TypeScript/wiki/Performance)
 * [geerlingguy/pi-webcam](https://github.com/geerlingguy/pi-webcam)
