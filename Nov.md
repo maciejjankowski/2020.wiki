@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [timecat website recorder oct16/TimeCat](https://github.com/oct16/TimeCat)
 * [typescript performance tips microsoft/TypeScript](https://github.com/microsoft/TypeScript/wiki/Performance)
 * [geerlingguy/pi-webcam](https://github.com/geerlingguy/pi-webcam)
 * [Write Code Like You Write a Recipe](https://ahungry.com/blog/2020-11-17-Write-Code-Like-You-Write-a-Recipe.html) [[coding]]
