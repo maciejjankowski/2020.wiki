@@ -1,6 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
-* [Learn programming while building complete applications](https://hyperskill.org/projects?track=1) [[learn to code]]
+* [Learn programming while building complete applications](https://hyperskill.org/projects?track=1) [[learn to code]] [[coding]]
 * [15+ practical Python projects for beginners](https://www.codementor.io/@garethdwyer/15-practical-python-projects-with-full-walk-through-tutorials-19jfm19ymz)
 * [Use Netlify Functions and the Twitter API v2 as a CMS for your Gatsby blog](https://paulie.dev/posts/2020/11/gatsby-netlify-twitter/)
 * [timecat website recorder oct16/TimeCat](https://github.com/oct16/TimeCat)
