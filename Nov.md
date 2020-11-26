@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [path finding algorithm](https://nullprogram.com/blog/2020/11/24/)
 * [leetcode interview questions](https://leetcode.com/explore/interview/card/top-interview-questions-easy/) [[coding]] [[learn to code]]
 * [Learn programming while building complete applications](https://hyperskill.org/projects?track=1) [[learn to code]] [[coding]]
 * [15+ practical Python projects for beginners](https://www.codementor.io/@garethdwyer/15-practical-python-projects-with-full-walk-through-tutorials-19jfm19ymz)
