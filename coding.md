@@ -1,1 +1,2 @@
 * [Learn programming while building complete applications](https://hyperskill.org/projects?track=1)
+* [learn to code leetcode](https://leetcode.com/explore/interview/card/top-interview-questions-easy/)
