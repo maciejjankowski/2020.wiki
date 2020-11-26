@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [Entrepreneur Courses: The Best 31 (Free & Paid) in 2021](https://www.failory.com/blog/entrepreneur-courses)
 * [psychopy psychology experiments - Easy enough for teaching](https://www.psychopy.org/)
 * [path finding algorithm](https://nullprogram.com/blog/2020/11/24/)
 * [leetcode interview questions](https://leetcode.com/explore/interview/card/top-interview-questions-easy/) [[coding]] [[learn to code]]
