@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [psychopy psychology experiments - Easy enough for teaching](https://www.psychopy.org/)
 * [path finding algorithm](https://nullprogram.com/blog/2020/11/24/)
 * [leetcode interview questions](https://leetcode.com/explore/interview/card/top-interview-questions-easy/) [[coding]] [[learn to code]]
 * [Learn programming while building complete applications](https://hyperskill.org/projects?track=1) [[learn to code]] [[coding]]
