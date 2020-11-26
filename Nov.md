@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [Engineer success with your own virtual team](https://www.peerbits.com/)
 * [photon smasher Make Music with Light!](https://www.clipsoundandmusic.uk/photonsmasher/) [[DIY]] [[electronics]]
 * [Entrepreneur Courses: The Best 31 (Free & Paid) in 2021](https://www.failory.com/blog/entrepreneur-courses)
 * [psychopy psychology experiments - Easy enough for teaching](https://www.psychopy.org/)
