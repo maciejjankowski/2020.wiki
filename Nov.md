@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [photon smasher Make Music with Light!](https://www.clipsoundandmusic.uk/photonsmasher/)
 * [Entrepreneur Courses: The Best 31 (Free & Paid) in 2021](https://www.failory.com/blog/entrepreneur-courses)
 * [psychopy psychology experiments - Easy enough for teaching](https://www.psychopy.org/)
 * [path finding algorithm](https://nullprogram.com/blog/2020/11/24/)
