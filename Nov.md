@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [The Indian Drone Instrument, version 2.](https://mynoise.net/NoiseMachines/tanpuraDroneGenerator.php) [[sound]] indian drone
 * [Drones](https://mynoise.net/NoiseMachines/indianDroneGenerator.php) [[sound]] indian drone
 * [purring cat audio app](https://purrli.com/) [[sound]]
 * [wp-graphql/wp-graphql](https://github.com/wp-graphql/wp-graphql) [[wordpress]] [[graphql]]
