@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [web scraper autoscraper alirezamika/autoscraper](https://github.com/alirezamika/autoscraper/) [[scraping]]
 * [magicflow is AI powered copy machine](https://magicflow.io/showcase) [[AI]] [[marketing]]
 * [Azure Website's "Easy Authentication and Authorization" with Chris Gillum](https://azure.microsoft.com/en-us/resources/videos/azure-websites-easy-authentication-and-authorization-with-chris-gillum/)
 * [job sites india / pakistan rokonhaque/Sites](https://github.com/rokonhaque/Sites/blob/master/JOB-SITES.md)
