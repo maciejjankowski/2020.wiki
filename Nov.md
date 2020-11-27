@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [unicodeveloper/laravel-hackathon-starter](https://github.com/unicodeveloper/laravel-hackathon-starter) [[hackathon]]
 * [opticdev/optic](https://github.com/opticdev/optic) APIs that Document & Test Themselves
 * [sahat/hackathon-starter](https://github.com/sahat/hackathon-starter) [[hackathon]]
 * [elit-altum/AuthExp-Express-Starter](https://github.com/elit-altum/AuthExp-Express-Starter) [[hackathon]]
