@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [GraphQL Server Specification](https://relay.dev/docs/en/graphql-server-specification) [[backend]]
 * [The Complete Application Stack](https://parseplatform.org/)  [[backend]] 
 * [Getting Started for Web](https://appwrite.io/docs/getting-started-for-web)  [[backend]] 
 * [Eloquent: Getting Started](https://laravel.com/docs/8.x/eloquent#defining-models) [[backend]] 
