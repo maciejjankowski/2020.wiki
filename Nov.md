@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [zauberware/gatsby-starter-redux-saas](https://github.com/zauberware/gatsby-starter-redux-saas) [[hackathon]]
 * [Gingernaut/microAuth](https://github.com/Gingernaut/microAuth) [[hackathon]]
 * [Introducing AutoScraper: A Smart, Fast and Lightweight Web Scraper For Python](https://medium.com/better-programming/introducing-autoscraper-a-smart-fast-and-lightweight-web-scraper-for-python-20987f52c749)
 * [web scraper autoscraper alirezamika/autoscraper](https://github.com/alirezamika/autoscraper/) [[scraping]]
