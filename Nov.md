@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [The Complete Application Stack](https://parseplatform.org/)  [[backend]] 
 * [Getting Started for Web](https://appwrite.io/docs/getting-started-for-web)  [[backend]] 
 * [Eloquent: Getting Started](https://laravel.com/docs/8.x/eloquent#defining-models) [[backend]] 
 * [simple website with target elements John Doe](https://john-doe.neocities.org/#home)
