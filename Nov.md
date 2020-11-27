@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [sahat/hackathon-starter](https://github.com/sahat/hackathon-starter) [[hackathon]]
 * [elit-altum/AuthExp-Express-Starter](https://github.com/elit-altum/AuthExp-Express-Starter) [[hackathon]]
 * [SaaS starter kit cedrickchee/saas-starter](https://github.com/cedrickchee/saas-starter) [[hackathon]]
 * [graphql api list APIs-guru/graphql-apis](https://github.com/APIs-guru/graphql-apis) [[graphql]]
