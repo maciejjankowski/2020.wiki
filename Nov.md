@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [simple website with target elements John Doe](https://john-doe.neocities.org/#home)
 * [web game engine Quick start](https://microstudio.dev/) [[web game engine]] [[game]]
 * [Engineer success with your own virtual team](https://www.peerbits.com/) [[virtual team]]
 * [photon smasher Make Music with Light!](https://www.clipsoundandmusic.uk/photonsmasher/) [[DIY]] [[electronics]]
