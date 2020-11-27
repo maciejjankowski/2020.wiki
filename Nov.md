@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [(5) How much did it cost to build the first MVP for Clarity? - Quora](https://www.quora.com/How-much-did-it-cost-to-build-the-first-MVP-for-Clarity)
 * [The Offline First Javascript Backend](http://hood.ie/) [[backend]]
 * [GraphQL Server Specification](https://relay.dev/docs/en/graphql-server-specification) [[backend]]
 * [The Complete Application Stack](https://parseplatform.org/)  [[backend]] 
