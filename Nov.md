@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [The Offline First Javascript Backend](http://hood.ie/) [[backend]]
 * [GraphQL Server Specification](https://relay.dev/docs/en/graphql-server-specification) [[backend]]
 * [The Complete Application Stack](https://parseplatform.org/)  [[backend]] 
 * [Getting Started for Web](https://appwrite.io/docs/getting-started-for-web)  [[backend]] 
