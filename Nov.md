@@ -1,6 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
-* [web game engine Quick start](https://microstudio.dev/) [[web game engine]]
+* [web game engine Quick start](https://microstudio.dev/) [[web game engine]] [[game]]
 * [Engineer success with your own virtual team](https://www.peerbits.com/) [[virtual team]]
 * [photon smasher Make Music with Light!](https://www.clipsoundandmusic.uk/photonsmasher/) [[DIY]] [[electronics]]
 * [Entrepreneur Courses: The Best 31 (Free & Paid) in 2021](https://www.failory.com/blog/entrepreneur-courses)
