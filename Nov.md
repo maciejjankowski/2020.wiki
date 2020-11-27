@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [Business Videocall Advice like Clarity FM](https://turnkeyclone.com/business-videocall-advice-like-clarity-fm/)
 * [How would you re-develop Clarity's website? | Startups.com](https://www.startups.com/community/questions/2962/how-would-you-re-develop-clarity-s-website)
 * [(5) How much did it cost to build the first MVP for Clarity? - Quora](https://www.quora.com/How-much-did-it-cost-to-build-the-first-MVP-for-Clarity)
 * [The Offline First Javascript Backend](http://hood.ie/) [[backend]]
