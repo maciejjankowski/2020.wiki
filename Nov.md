@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [Raga and Electronics: A Brief Introduction](https://www.ableton.com/en/blog/raga-and-electronics-brief-introduction/)
 * [The Indian Drone Instrument, version 2.](https://mynoise.net/NoiseMachines/tanpuraDroneGenerator.php) [[sound]] indian drone
 * [Drones](https://mynoise.net/NoiseMachines/indianDroneGenerator.php) [[sound]] indian drone
 * [purring cat audio app](https://purrli.com/) [[sound]]
