@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [sandtr0ut/jobdeck](https://github.com/sandtr0ut/jobdeck)
 * [dsc-umass/project-matching](https://github.com/dsc-umass/project-matching)
 * [Business Videocall Advice like Clarity FM](https://turnkeyclone.com/business-videocall-advice-like-clarity-fm/)
 * [How would you re-develop Clarity's website? | Startups.com](https://www.startups.com/community/questions/2962/how-would-you-re-develop-clarity-s-website)
