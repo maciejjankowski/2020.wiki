@@ -2,6 +2,7 @@
 ## Worth checking:
 * [Introducing AutoScraper: A Smart, Fast and Lightweight Web Scraper For Python](https://medium.com/better-programming/introducing-autoscraper-a-smart-fast-and-lightweight-web-scraper-for-python-20987f52c749)
 * [web scraper autoscraper alirezamika/autoscraper](https://github.com/alirezamika/autoscraper/) [[scraping]]
+* [Joobsy - Job Listing HTML5 Template](https://wrapbootstrap.com/theme/joobsy-job-listing-html5-template-WB0X210S5)
 * [magicflow is AI powered copy machine](https://magicflow.io/showcase) [[AI]] [[marketing]]
 * [Azure Website's "Easy Authentication and Authorization" with Chris Gillum](https://azure.microsoft.com/en-us/resources/videos/azure-websites-easy-authentication-and-authorization-with-chris-gillum/)
 * [job sites india / pakistan rokonhaque/Sites](https://github.com/rokonhaque/Sites/blob/master/JOB-SITES.md)
