@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [SaaS starter kit cedrickchee/saas-starter](https://github.com/cedrickchee/saas-starter) [[hackathon]]
 * [graphql api list APIs-guru/graphql-apis](https://github.com/APIs-guru/graphql-apis) [[graphql]]
 * [zauberware/gatsby-starter-redux-saas](https://github.com/zauberware/gatsby-starter-redux-saas) [[hackathon]]
 * [Gingernaut/microAuth](https://github.com/Gingernaut/microAuth) [[hackathon]]
