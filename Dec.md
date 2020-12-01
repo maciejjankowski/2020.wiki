@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [Email Lessons from Napoleon Bonaparte](https://thesweetsetup.com/email-lessons-from-napoleon/)
 * [Let’s Talk AI <<](https://www.letstalkai.show/e/mlart-interview/)
 * [Simple Math to Set Up a Sales Team](https://sacks.substack.com/p/simple-math-to-set-up-a-sales-team) [[sales]]
 * [Creating an Image Classifier Model](https://developer.apple.com/documentation/createml/creating_an_image_classifier_model) [[AI]]
