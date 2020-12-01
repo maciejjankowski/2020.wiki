@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [animated element sorting, removal, etc.MixItUp 3](https://www.kunkalabs.com/mixitup/)
 * [best performing ads Facebook And Instagram Ad ExamplesTo Step Up Your Paid Acquisition Game](https://pivads.com/) [[marketing]]
 * [Email Lessons from Napoleon Bonaparte](https://thesweetsetup.com/email-lessons-from-napoleon/)
 * [Let’s Talk AI <<](https://www.letstalkai.show/e/mlart-interview/)
