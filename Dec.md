@@ -1,6 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
-* [best performing ads Facebook And Instagram Ad ExamplesTo Step Up Your Paid Acquisition Game](https://pivads.com/)
+* [best performing ads Facebook And Instagram Ad ExamplesTo Step Up Your Paid Acquisition Game](https://pivads.com/) [[marketing]]
 * [Email Lessons from Napoleon Bonaparte](https://thesweetsetup.com/email-lessons-from-napoleon/)
 * [Let’s Talk AI <<](https://www.letstalkai.show/e/mlart-interview/)
 * [Simple Math to Set Up a Sales Team](https://sacks.substack.com/p/simple-math-to-set-up-a-sales-team) [[sales]]
