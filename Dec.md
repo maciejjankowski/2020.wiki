@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [Hieroglyph access youtube CC transcriptions](https://hierogly.ph/)
 * [Lunge Warm Up - Click below for latest version](https://www.youtube.com/watch?v=l5GV77-oDPM&t=0s)
 * [Next-generation ORMfor Node.js and TypeScript](https://www.prisma.io/)
 * [Build business processesfor your team in minutes.](https://flowdash.com/#use-cases)
