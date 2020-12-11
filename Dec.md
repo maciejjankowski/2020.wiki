@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [Useful Tips To Get Started With WordPress Hooks](https://www.smashingmagazine.com/2016/01/get-started-with-hooks-wordpress/)
 * [hooks WordPress.org](https://developer.wordpress.org/reference/hooks/save_post/)
 * [Hieroglyph access youtube CC transcriptions](https://hierogly.ph/)
 * [Lunge Warm Up - Click below for latest version](https://www.youtube.com/watch?v=l5GV77-oDPM&t=0s)
