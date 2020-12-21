@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [More challenging projects every programmer should try](https://web.eecs.utk.edu/~azh/blog/morechallengingprojects.html)
 * [Galène videoconferencing server](https://galene.org/)
 * [Grainboy | Jade Rose](https://www.jaderose.red/projects/grainboy/)
 * [Useful Tips To Get Started With WordPress Hooks](https://www.smashingmagazine.com/2016/01/get-started-with-hooks-wordpress/)
