@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [react cheatsheet typescript typescript-cheatsheets/react](https://github.com/typescript-cheatsheets/react)
 * [docker best practices hexops/dockerfile](https://github.com/hexops/dockerfile)
 * [More challenging projects every programmer should try](https://web.eecs.utk.edu/~azh/blog/morechallengingprojects.html)
 * [Galène videoconferencing server](https://galene.org/)
