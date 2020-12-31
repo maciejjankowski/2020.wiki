@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [apache superset data studio](https://superset.apache.org/)
 * [Apache TVM](http://tvm.apache.org/)
 * [Building a Dashboard with E-Ink Displays](https://rahulrav.com/blog/e_ink_dashboard.html)
 * [create great online video learning content To do](https://www.futurelearn.com/courses/how-to-create-great-online-content/12/steps/961313)
