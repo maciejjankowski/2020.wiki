@@ -1,5 +1,6 @@
 ##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 ## Worth checking:
+* [yezyilomo/django-restql](https://github.com/yezyilomo/django-restql)
 * [apache superset data studio](https://superset.apache.org/)
 * [Apache TVM](http://tvm.apache.org/)
 * [Building a Dashboard with E-Ink Displays](https://rahulrav.com/blog/e_ink_dashboard.html)
