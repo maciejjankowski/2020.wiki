@@ -6,4 +6,6 @@ Welcome to the 2020 wiki!
 
 ### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 
+### [2021](https://github.com/maciejjankowski/2020/wiki)
+### [2019](https://github.com/maciejjankowski/2020/wiki)
 
