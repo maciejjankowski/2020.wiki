@@ -5,5 +5,3 @@ Welcome to the 2020 wiki!
 # [[Useful tools]]
 # [Pet Projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
 # [[Learning materials]]
-
-### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
