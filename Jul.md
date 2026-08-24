@@ -1,125 +1,131 @@
-# [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+# Jul 2020
 
-worth checking:
+100 links - Work 61 · Music 16 · Fun 12 · Life 11
 
-* ### [[Kurs programowania]]
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
 
-* ### **[[Sale konferencyjne]]**
-* [14 BEST DATA SCIENCE BOOKS TO READ RIGHT NOW](https://builtin.com/data-science/data-science-books)
-* [Sponsor Pools: a new funding model for open source software](https://vriad.com/essays/a-new-funding-model-for-open-source-software) [[Income]]
-* [starting your fundraising pitch deck](https://stripe.com/en-pl/atlas/guides/pitchdeck)[[Fundraising]]
-* [Experts recommend
-Machine Learning books](https://mentorcruise.com/books/ml/) [[AI]]
-* [How I Wrote, Crowdfunded, and Independently Published a Book in 2020](https://www.blakeboles.com/2020/07/book-story/) [[Book]] [[Publishing]]
-* [hiring-without-whiteboards companies poteto
-/
-hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards)
-* [GPT3 visually explained Jay Alammar](https://jalammar.github.io/how-gpt3-works-visualizations-animations/)
-* [Testing The "Impossible": 17 Questions That Changed My Life (#206)](https://tim.blog/2016/12/07/testing-the-impossible-17-questions-that-changed-my-life/)
-* [The man who grows fields full of tables and chairs](https://www.bbc.com/news/business-32977012)
-* [raviksharma/bartosz-basics-of-haskell](https://github.com/raviksharma/bartosz-basics-of-haskell)
-* [How to pay your rent with your open source project](https://plausible.io/blog/open-source-funding)
-* [fallacies about softawre architecture and etc hwayne
-/
-awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers)
-* [Perseverance Toward Life Goals Can Fend Off Depression, Anxiety, Panic Disorders](https://www.apa.org/news/press/releases/2019/05/goals-perseverance)
-* [Building personal moats and killer features](https://productlessons.substack.com/p/building-personal-moats-and-killer)
-* [hwayne
-/
-awesome-cold-showers](https://github.com/hwayne/awesome-cold-showers)
-* [How to validate your startup idea quickly](https://amanjain.substack.com/p/how-to-validate-your-startup-idea)
-* [low profile speakers](https://web.wpi.edu/Pubs/E-project/Available/E-project-042518-131503/unrestricted/Obiora_Sansoucy_Zielinski_Low_Profile_Speaker_Stabile.pdf)
-* [Development of panel loudspeaker system: Design, evaluation and enhancement](https://www.researchgate.net/publication/11915705_Development_of_panel_loudspeaker_system_Design_evaluation_and_enhancement)
-* [World’s Best Speakers!](https://www.youtube.com/watch?time_continue=430&v=CKIye4RZ-5k&feature=emb_title)
-* [Wzmacniacz audio 2x15W 2x10W stereo moduł PAM8610](https://allegro.pl/oferta/wzmacniacz-audio-2x15w-2x10w-stereo-modul-pam8610-8589864942)
-* [DML Alternative 6moons audio reviews: Podium Sound Model 1](http://www.6moons.com/audioreviews/podium/1.html)
-* [Wzbudniki do paneli DML](http://audiohobby.pl/index.php?PHPSESSID=c952fdfcf51c898205680412ffe706d9&topic=3003.15)
-* [Gyraf Audio - Do-It-Yourself Circuits](http://www.gyraf.dk/gy_pd/gyraf_diy.html)
-* [DIY opto-compressor ? Craig Anderton has a design for an opto compressor / limiter. - It is in his book "Electronic Projects for Musicians", Amsco Publications, 1980, p.94.](https://www.soundonsound.com/forum/viewtopic.php?f=15&t=10544)
-* [10.3inch E-paper Monitor, HDMI Display Interface, Eye Care](https://www.waveshare.com/product/displays/e-paper/epaper-1/eink-disp-103.htm?sku=17660)
-* [mistakes writing components in react](https://www.lorenzweiss.de/common_mistakes_react_hooks/)
-* [ROBERT HEATON system degin for beginner ](https://robertheaton.com/2020/04/06/systems-design-for-advanced-beginners/)
-* [Being a founder
-just got riskier](https://founderpools.com/)
-* [Looking for a better data grid?](https://www.datagridxl.com/)
-* [HACKADAY ah the memories 2](https://hackaday.com/2016/03/08/thanks-for-the-memories-touring-the-awesome-random-access-of-old/)
-* [ah, the memories](https://hackaday.com/2020/07/14/soviet-core-memory-experiments/#more-422084)
-* [ms cognitive services bot service](https://azure.microsoft.com/en-us/pricing/details/bot-service/)
-* [eye tracking in browser WebGazer.js](https://webgazer.cs.brown.edu/)
-* [Introduction to Simple Workflow Service (SWF)](https://ncona.com/2020/07/introduction-to-aws-simple-workflow-service/)
-* [Ask HN: How to take notes? | Hacker News](https://news.ycombinator.com/item?id=23844490)
-* [How to Write Technical Posts (so people will read them)](https://reasonablypolymorphic.com/blog/writing-technical-posts/)
-* [Music, MIDI, envelopes, exotic controllers - Machine Love: Jon Hopkins](https://www.residentadvisor.net/features/3210)
-* [How to Run a Live Coding Stream on Twitch using OBS](https://jordanlewis.org/posts/twitch-live-coding/)
-* [14 Habits of Highly 
-Productive Developers](https://14habits.com/)
-* [deploy scikit and keras](https://inferrd.com/)
-* [DIMIT marketing write up - sponsored article example -> Blue Flashing Light](https://tedium.co/2020/07/10/led-indicator-light-history/)
-* [Is it worth the cost? - service calculator](https://isitworththecost.com/)
-* [Homemade liquid nitrogen generator using Joule Thomson Throttling](http://homemadeliquidnitrogen.com/)
-* [skypack - package delivery network for javascript](https://www.skypack.dev/)
-* **[Beautiful typography CSS Tufte CSS](https://edwardtufte.github.io/tufte-css/)**
-* [Sound from ultrasound](https://en.wikipedia.org/wiki/Sound_from_ultrasound)
-* [phased array sound](https://hackaday.com/2014/04/14/steering-sound-with-phased-array/)
-* [You can write a software book and make over 100k $](https://twitter.com/vlad_mihalcea/status/1282199525562753025)
-* [8 mądrych kanałów edukacyjnych na Youtube](https://socjomatka.pl/8-madrych-kanalow-edukacyjnych-youtube/)
-* [Tajemnice roju](https://www.youtube.com/watch?v=0HEnEIVbNiU)
-* [Edu-roz­ryw­ka — te ka­na­ły na YouTu­be mu­sisz po­ka­zać dziec­ku. Dzię­ki nim ucznio­wie zdają eg­za­mi­ny](https://mamadu.pl/144645,kanaly-popularnonaukowe-na-youtube-co-powinno-ogladac-twoje-dziecko)
-* [15 kanałów edukacyjnych i naukowych, które przydadzą się w szkole](https://otwartezasoby.pl/15-kanalow-edukacyjnych-i-naukowych-ktore-przydadza-sie-w-szkole/)
-* [Pod­ręcz­ni­ki prze­gry­wa­ją z in­flu­en­ce­ra­mi. Pol­skie na­sto­lat­ki wolą uczyć się z fil­mi­ków na YouTu­be](https://natemat.pl/246741,najlepsze-kanaly-naukowe-na-youtube-polscy-uczniowie-chlona-wiedze-z-sieci)
-* **[good read!!! Dude, you broke the future!](http://www.antipope.org/charlie/blog-static/2018/01/dude-you-broke-the-future.html)**
-* [Write your next Blockbuster with Scrite](https://www.scrite.io/)
-* [Show HN: Learnawesome.org – Open-source learning map for humanity | Hacker News](https://news.ycombinator.com/item?id=23795779)
-* [Hi polymath playbook ](https://salman.io/posts/polymath-playbook/)
-* [Discover unclaimed baggage](https://www.unclaimedbaggage.com/collections/all)
-* [2 Years To Make $10 in Software Revenue](https://www.beamjobs.com/startups/2-years-to-make-10-dollars-in-software-revenue)
-* [online python coding - Introduction](https://colab.research.google.com/drive/1KVZZTpdunB8XBoPBnVKaCUa5UF9Fol3V?usp=sharing)
-* [DML speakers](http://projectgallery.parts-express.com/speaker-projects/dml-flat-pannel/)
-* [Dayton Audio DAEX25FHE-4 Framed High Efficiency 25mm Exciter 24W 4 Ohm](https://www.soundimports.eu/en/dayton-audio-daex25fhe-4.html)
-* [Evidence-based Software Engineering](http://knosof.co.uk/ESEUR/)
-* [xMEMS Announces World's First Monolithic MEMS Speaker](https://www.anandtech.com/show/15894/xmems-announces-worlds-first-monolithic-mems-speaker)
-* [Behind the dead-water phenomenon](https://phys.org/news/2020-07-dead-water-phenomenon.html)
-* [The Primary Purpose of a Cover - on hats](https://medium.com/s/pulling-at-threads/how-cars-and-hygiene-killed-the-middle-class-hat-2f382b4a35ec)
-* [evidence based engineering The Shape of Code](http://shape-of-code.coding-guidelines.com/2020/06/30/beta-evidence-based-software-engineering-book/)
-* [solopreneurs read !! Ideas for Small Business](http://content.time.com/time/specials/packages/article/0,28804,2094921_2094923_2094924-2,00.html)
-* [The Rise of the Solo Capitalists](https://nbt.substack.com/p/the-rise-of-the-solo-capitalists)
-* [how to launch even whenapp store rejects you Direct Memo](https://directmemo.io/blog/how-to-launch-when-the-app-store-rejects-you?ref=HackerNews)
-* [interviewing programmers The Cobra Effect](https://thecobraeffect.blogspot.com/2020/07/interviewing-programmers.html)
-* [Where to put business logic in Django (tech talk)](https://sunscrapers.com/blog/where-to-put-business-logic-django/)
-* [Against service layers in Django](https://www.b-list.org/weblog/2020/mar/16/no-service/)
-* [The saddest "Just Ship It" story ever](https://kitze.io/posts/saddest-just-ship-it-story-ever)
-* [Vienna, city of paradox](https://aeon.co/essays/vienna-schoenberg-and-the-advent-of-musical-modernism)
-* [interactions designer - Flowkit](https://useflowkit.com/?ref=producthunt)
-* [Doing Business in France: 8 Cultural Cues That Make (or Break) a Deal](https://www.ibtimes.com/doing-business-france-8-cultural-cues-make-or-break-deal-368258)
-* [Here’s The Trick To Negotiating With The French](https://www.businessinsider.com/negotiating-with-the-french-2014-6?IR=T)
-* [10 tips on French business etiquette](https://www.expatica.com/fr/working/employment-basics/french-business-etiquette-108353/)
-* [Ten tips on French business etiquette](https://www.thelocal.fr/20130304/top-ten---french-business-etiquette)
-* [Ask HN: What is your favorite low-end setup you've ever done? | Hacker News](https://news.ycombinator.com/item?id=23777459)
-* [Show HN: I built a service to help companies save 35%+ on their AWS bills | Hacker News](https://news.ycombinator.com/item?id=23776894)
-* [EASY OCR JaidedAI
-/
-EasyOCR](https://github.com/JaidedAI/EasyOCR)
-* [The More Senior Your Job Title, the More You Need to Keep a Journal](https://hbr.org/2017/07/the-more-senior-your-job-title-the-more-you-need-to-keep-a-journal)
-* [500kbytes face detection dog-qiuqiu
-/
-MobileNetv2-YOLOV3](https://github.com/dog-qiuqiu/MobileNetv2-YOLOV3#500kb%E7%9A%84yolo-face-detection)
-* [Nowhere Plans - marriage plan and modern dating](https://www.arvarik.com/the-stable-marriage-problem-and-modern-dating)
-* [What Predicts Software Developers’ Productivity?](https://research.google/pubs/pub47853/)
-* [Commanding your terminal with natural language](http://kirin.cs.washington.edu:8000/)
-* [Anti-Algorithmic Music: How Bandcamp Is Helping Artists Beat The Odds](https://www.residentadvisor.net/features/3703)
-* [GPT-3 Creative Fiction](https://www.gwern.net/GPT-3)
-* [What is a Convolutional Neural Network?](https://poloclub.github.io/cnn-explainer/)
-* [lessons I wish I was taught](https://www.ams.org/notices/199701/comm-rota.pdf)
-* [Advice for new developers, or Things I wish I had known when I started programming, Part 4](https://www.brainstobytes.com/advice-for-new-developers-or-things-i-wish-i-had-known-when-i-started-programming-part-4/)
-* [game powerline.io!](http://powerline.io/)
-* [slither.io](http://slither.io/)
-* [hexar game](http://www.hexar.io/)
-* [no brakes game](https://nobrakesio.totebo.com/)
-* [Pochodne funkcji wykładniczych | Rozdział 5, Istota rachunku różniczkowego](https://www.youtube.com/watch?v=m2MIpDrF7Es)
-* [JavaScript for impatient programmers (ES2020 edition)](https://exploringjs.com/impatient-js/index.html)
-* [The Coding will always be
-the easiest part
-of a Coding Career](https://www.learninpublic.org/?from=Hacker%20News)
-* [[AI]] [open source Speech-To-Text engine mozilla
-/
-DeepSpeech](https://github.com/mozilla/DeepSpeech)
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [The More Senior Your Job Title, the More You Need a Journal](https://hbr.org/2017/07/the-more-senior-your-job-title-the-more-you-need-to-keep-a-journal) - HBR essay: journaling provides structured reflection and mental rehearsal for senior executives.  · [#leadership](Index-by-Tag#leadership) [#journaling](Index-by-Tag#journaling) [#reflection](Index-by-Tag#reflection)
+* **A** [How GPT3 Works - Visualizations and Animations](https://jalammar.github.io/how-gpt3-works-visualizations-animations/) - Jay Alammar's interactive visual guide to transformers and GPT3 architecture mechanics.  · [#llm](Index-by-Tag#llm) [#transformers](Index-by-Tag#transformers) [#ai-education](Index-by-Tag#ai-education)
+* **B** [Dude, You Broke the Future!](http://www.antipope.org/charlie/blog-static/2018/01/dude-you-broke-the-future.html) - Essay on how contemporary technological and social failures disrupted expected trajectories of progress.  · [#tech-criticism](Index-by-Tag#tech-criticism) [#future-thinking](Index-by-Tag#future-thinking) [#society](Index-by-Tag#society)
+* **B** [Evidence-based Software Engineering](http://knosof.co.uk/ESEUR/) - Data-driven analysis of software engineering practices based on publicly available evidence and metrics.  · [#software-engineering](Index-by-Tag#software-engineering) [#research](Index-by-Tag#research) [#methodology](Index-by-Tag#methodology)
+* **B** [Skypack: Open Source JavaScript Package Delivery](https://www.skypack.dev/) - CDN service for accessing millions of open-source JavaScript packages without npm installation overhead.  · [#javascript](Index-by-Tag#javascript) [#dev-tools](Index-by-Tag#dev-tools) [#cdn](Index-by-Tag#cdn)
+* **B** [Writing Software Books for Six-Figure Income](https://twitter.com/vlad_mihalcea/status/1282199525562753025) - Thread on earning over $100k through technical books: starting a blog, building audience, monetization.  · [#writing](Index-by-Tag#writing) [#monetization](Index-by-Tag#monetization) [#content-strategy](Index-by-Tag#content-strategy)
+* **B** [Lessons I Wish I Was Taught](https://www.ams.org/notices/199701/comm-rota.pdf) - Foundational advice on problem-solving, understanding, and mathematical thinking from Gian-Carlo Rota.  · [#mathematics](Index-by-Tag#mathematics) [#learning](Index-by-Tag#learning) [#advice](Index-by-Tag#advice) · [M](For-Maciek)
+* **B** [How to Launch When the App Store Rejects You](https://directmemo.io/blog/how-to-launch-when-the-app-store-rejects-you?ref=HackerNews) - Guide for launching apps after rejection: validating product-market fit and alternative distribution.  · [#app-development](Index-by-Tag#app-development) [#startup](Index-by-Tag#startup) [#distribution](Index-by-Tag#distribution)
+* **B** [Tufte CSS](https://edwardtufte.github.io/tufte-css/) - CSS toolkit for styling web articles with Tufte's principles: sidenotes, clean typography, graphics.  · [#css](Index-by-Tag#css) [#typography](Index-by-Tag#typography) [#design-system](Index-by-Tag#design-system)
+* **B** [Evidence-based Software Engineering Book](http://shape-of-code.coding-guidelines.com/2020/06/30/beta-evidence-based-software-engineering-book/) - Announcement and discussion of evidence-driven book analyzing real-world software engineering data.  · [#software-engineering](Index-by-Tag#software-engineering) [#research](Index-by-Tag#research) [#book](Index-by-Tag#book)
+* **B** [What Predicts Software Developers' Productivity?](https://research.google/pubs/pub47853/) - Google research examining factors that predict software developer productivity and team efficiency.  · [#developer-productivity](Index-by-Tag#developer-productivity) [#research](Index-by-Tag#research) [#management](Index-by-Tag#management)
+* **B** [Ideas for Small Business](http://content.time.com/time/specials/packages/article/0,28804,2094921_2094923_2094924-2,00.html) - TIME feature examining how technology enables solo entrepreneurs to launch independent businesses.  · [#solopreneur](Index-by-Tag#solopreneur) [#startup](Index-by-Tag#startup) [#business](Index-by-Tag#business)
+* **B** [Is It Worth the Cost?](https://isitworththecost.com/) - Cost-benefit calculator helps evaluate whether the cost of a service is justified by time savings.  · [#productivity](Index-by-Tag#productivity) [#decision-making](Index-by-Tag#decision-making) [#tools](Index-by-Tag#tools)
+* **B** [Things I Wish I Knew When I Started Programming – Part 4](https://www.brainstobytes.com/advice-for-new-developers-or-things-i-wish-i-had-known-when-i-started-programming-part-4/) - Developer advice series distilling practical lessons learned over years of programming experience.  · [#programming](Index-by-Tag#programming) [#career](Index-by-Tag#career) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **B** [How to Write Technical Posts So People Read Them](https://reasonablypolymorphic.com/blog/writing-technical-posts/) - Essay on craft of writing compelling technical blog posts for programmer and developer audiences.  · [#writing](Index-by-Tag#writing) [#technical-writing](Index-by-Tag#technical-writing) [#blogging](Index-by-Tag#blogging)
+* **B** [Systems Design for Advanced Beginners](https://robertheaton.com/2020/04/06/systems-design-for-advanced-beginners/) - Robert Heaton's practical introduction to designing scalable systems for intermediate developers.  · [#systems-design](Index-by-Tag#systems-design) [#architecture](Index-by-Tag#architecture) [#learning](Index-by-Tag#learning)
+* **B** [The Saddest 'Just Ship It' Story Ever](https://kitze.io/posts/saddest-just-ship-it-story-ever) - Cautionary tale: founder delayed shipping indefinitely and ultimately bought competitor solution.  · [#startup](Index-by-Tag#startup) [#product-development](Index-by-Tag#product-development) [#lessons](Index-by-Tag#lessons)
+* **B** [Polymath Playbook](https://salman.io/posts/polymath-playbook/) - Guide for learning across diverse disciplines and developing deep expertise in multiple domains.  · [#learning](Index-by-Tag#learning) [#polymath](Index-by-Tag#polymath) [#skill-development](Index-by-Tag#skill-development)
+* **B** [EasyOCR: Optical Character Recognition Library](https://github.com/JaidedAI/EasyOCR) - Ready-to-use OCR library supporting 80+ languages and writing systems (Latin, Chinese, Arabic).  · [#ocr](Index-by-Tag#ocr) [#python](Index-by-Tag#python) [#ml](Index-by-Tag#ml)
+* **B** [Interviewing Programmers](https://thecobraeffect.blogspot.com/2020/07/interviewing-programmers.html) - Best practices and strategies for evaluating developer candidates during technical interviews.  · [#hiring](Index-by-Tag#hiring) [#interviews](Index-by-Tag#interviews) [#engineering](Index-by-Tag#engineering)
+* **B** [20 Best Data Science Books - Curated List](https://builtin.com/data-science/data-science-books) - Expert-recommended books covering data science fundamentals through advanced neural networks.  · [#data-science](Index-by-Tag#data-science) [#learning](Index-by-Tag#learning) [#books](Index-by-Tag#books)
+* **B** [Building Personal Moats and Killer Features](https://productlessons.substack.com/p/building-personal-moats-and-killer) - Product strategy essay on defensible advantages through paradoxes and psychological boldness.  · [#product](Index-by-Tag#product) [#strategy](Index-by-Tag#strategy) [#moats](Index-by-Tag#moats)
+* **B** [MobileNetv2-YOLOv3: Compact Face Detection](https://github.com/dog-qiuqiu/MobileNetv2-YOLOV3#500kb%E7%9A%84yolo-face-detection) - Ultra-compact face detection model (500KB) with 0.1 BFLOPs; executes on mobile milliseconds.  · [#object-detection](Index-by-Tag#object-detection) [#ml](Index-by-Tag#ml) [#mobile](Index-by-Tag#mobile)
+* **B** [WebGazer.js - Webcam Eye Tracking in Browser](https://webgazer.cs.brown.edu/) - Open-source JavaScript library enabling eye-tracking via webcam without deep learning setup.  · [#javascript](Index-by-Tag#javascript) [#computer-vision](Index-by-Tag#computer-vision) [#web-tech](Index-by-Tag#web-tech)
+* **B** [CNN Explainer – Interactive Neural Network Visualization](https://poloclub.github.io/cnn-explainer/) - Interactive tool visualizing how convolutional neural networks process images step-by-step.  · [#neural-networks](Index-by-Tag#neural-networks) [#cnn](Index-by-Tag#cnn) [#visualization](Index-by-Tag#visualization) · [M](For-Maciek)
+* **B** [DataGridXL - High-Performance Excel-like Data Grid](https://www.datagridxl.com/) - JavaScript spreadsheet component for React/Vue/Angular; handles large datasets efficiently.  · [#web-components](Index-by-Tag#web-components) [#data-grid](Index-by-Tag#data-grid) [#javascript](Index-by-Tag#javascript)
+* **B** [Top Machine Learning Books - Expert Recommendations](https://mentorcruise.com/books/ml/) - Curated ML book list from practitioners covering theory, applications, and specializations.  · [#machine-learning](Index-by-Tag#machine-learning) [#books](Index-by-Tag#books) [#learning](Index-by-Tag#learning)
+* **B** [Against Service Layers in Django](https://www.b-list.org/weblog/2020/mar/16/no-service/) - Architectural critique of service layer pattern; argues for alternative Django approaches.  · [#django](Index-by-Tag#django) [#architecture](Index-by-Tag#architecture) [#python](Index-by-Tag#python)
+* **B** [Testing The Impossible - 17 Questions That Changed My Life](https://tim.blog/2016/12/07/testing-the-impossible-17-questions-that-changed-my-life/) - Framework for stress-testing assumptions and boundaries to discover hidden possibilities.  · [#frameworks](Index-by-Tag#frameworks) [#self-improvement](Index-by-Tag#self-improvement) [#mindset](Index-by-Tag#mindset)
+* **B** [The Rise of the Solo Capitalists](https://nbt.substack.com/p/the-rise-of-the-solo-capitalists) - Analysis of emerging solo investors and their distinct role in the fundraising landscape.  · [#venture-capital](Index-by-Tag#venture-capital) [#fundraising](Index-by-Tag#fundraising) [#business](Index-by-Tag#business)
+* **B** [Where to Put Business Logic in Django?](https://sunscrapers.com/blog/where-to-put-business-logic-django/) - Technical guide discussing patterns for organizing business logic in Django web projects.  · [#django](Index-by-Tag#django) [#python](Index-by-Tag#python) [#architecture](Index-by-Tag#architecture)
+* **B** [awesome-cold-showers - Software Hype Debunked](https://github.com/hwayne/awesome-cold-showers) - Curated repository of arguments against common software architecture fallacies and hype.  · [#architecture](Index-by-Tag#architecture) [#skepticism](Index-by-Tag#skepticism) [#software-design](Index-by-Tag#software-design)
+* **B** [Starting Your Fundraising Pitch Deck - Stripe Atlas](https://stripe.com/en-pl/atlas/guides/pitchdeck) - Stripe's guide to crafting investor pitch decks with examples and field-tested insights.  · [#fundraising](Index-by-Tag#fundraising) [#pitch-deck](Index-by-Tag#pitch-deck) [#startup](Index-by-Tag#startup)
+* **B** [Hiring Without Whiteboards - Sane Interview Practices](https://github.com/poteto/hiring-without-whiteboards) - GitHub repository listing tech companies rejecting whiteboard coding interview culture.  · [#hiring](Index-by-Tag#hiring) [#career](Index-by-Tag#career) [#tech-interviews](Index-by-Tag#tech-interviews)
+* **B** [The Coding Career Handbook](https://www.learninpublic.org/?from=Hacker%20News) - Free open-source guide for advancing from beginner coder to senior engineer and beyond.  · [#career](Index-by-Tag#career) [#programming](Index-by-Tag#programming) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **B** [Five Common Mistakes Writing React Components with Hooks](https://www.lorenzweiss.de/common_mistakes_react_hooks/) - Technical guide to React hooks pitfalls and best practices for avoiding common errors.  · [#react](Index-by-Tag#react) [#javascript](Index-by-Tag#javascript) [#best-practices](Index-by-Tag#best-practices)
+* **B** [How to Pay Your Rent with Your Open Source Project](https://plausible.io/blog/open-source-funding) - Plausible Analytics guide to sustainable monetization models for open-source software.  · [#open-source](Index-by-Tag#open-source) [#monetization](Index-by-Tag#monetization) [#business](Index-by-Tag#business)
+* **B** [Mozilla DeepSpeech – Open Source Speech-to-Text](https://github.com/mozilla/DeepSpeech) - Offline speech-to-text engine for embedded devices, from Raspberry Pi to GPU servers.  · [#speech-recognition](Index-by-Tag#speech-recognition) [#ml](Index-by-Tag#ml) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **B** [2 Years to Make $10 in Software Revenue](https://www.beamjobs.com/startups/2-years-to-make-10-dollars-in-software-revenue) - Startup postmortem: founders share lessons from two years to achieve $10 in revenue.  · [#startup](Index-by-Tag#startup) [#lessons](Index-by-Tag#lessons) [#monetization](Index-by-Tag#monetization)
+* **C** [French Work Culture and Business Etiquette](https://www.expatica.com/fr/working/employment-basics/french-business-etiquette-108353/) - Comprehensive guide to French professional norms: handshakes, formality, hierarchy, communication.  · [#business-culture](Index-by-Tag#business-culture) [#france](Index-by-Tag#france) [#etiquette](Index-by-Tag#etiquette)
+* **C** [FounderPool - De-Risk Equity Across Startups](https://founderpools.com/) - Platform for pooling startup equity across multiple founders to distribute entrepreneurial risk.  · [#startup](Index-by-Tag#startup) [#funding](Index-by-Tag#funding) [#risk-management](Index-by-Tag#risk-management)
+* **C** [Here's The Trick To Negotiating With The French](https://www.businessinsider.com/negotiating-with-the-french-2014-6?IR=T) - Article on French negotiation style: decisions made outside meetings, formality, communication.  · [#negotiation](Index-by-Tag#negotiation) [#business-culture](Index-by-Tag#business-culture) [#france](Index-by-Tag#france)
+* **C** [Ask HN: What is Your Favorite Low-End Setup?](https://news.ycombinator.com/item?id=23777459) - Community discussion sharing favorite minimalist hardware and software setups for development.  · [#setup](Index-by-Tag#setup) [#hardware](Index-by-Tag#hardware) [#productivity](Index-by-Tag#productivity) · [M](For-Maciek)
+* **C** [How to Self-Publish a Book - Blake Boles Case Study](https://www.blakeboles.com/2020/07/book-story/) - Detailed walkthrough of independent publishing: writing, crowdfunding, and production lessons.  · [#publishing](Index-by-Tag#publishing) [#writing](Index-by-Tag#writing) [#crowdfunding](Index-by-Tag#crowdfunding)
+* **C** [Pricing - Azure AI Bot Service](https://azure.microsoft.com/en-us/pricing/details/bot-service/) - Microsoft Azure pricing for chatbot service with free tier and per-message transaction costs.  · [#azure](Index-by-Tag#azure) [#chatbots](Index-by-Tag#chatbots) [#cloud](Index-by-Tag#cloud)
+* **C** [Doing Business in France: 8 Cultural Cues](https://www.ibtimes.com/doing-business-france-8-cultural-cues-make-or-break-deal-368258) - Eight cultural considerations for doing business in France; guidance for avoiding mistakes.  · [#business-culture](Index-by-Tag#business-culture) [#international](Index-by-Tag#international) [#france](Index-by-Tag#france)
+* **C** [Introduction to AWS Simple Workflow Service (SWF)](https://ncona.com/2020/07/introduction-to-aws-simple-workflow-service/) - Technical guide to AWS SWF for orchestrating complex multi-step workflows and coordination.  · [#aws](Index-by-Tag#aws) [#workflows](Index-by-Tag#workflows) [#architecture](Index-by-Tag#architecture)
+* **C** [Learnawesome.org: Open-Source Learning Map](https://news.ycombinator.com/item?id=23795779) - Open-source collaborative mapping of learning resources and educational pathways globally.  · [#learning](Index-by-Tag#learning) [#open-source](Index-by-Tag#open-source) [#knowledge-curation](Index-by-Tag#knowledge-curation)
+* **C** [14 Habits of Highly Productive Developers](https://14habits.com/) - Guide to work habits and practices that increase developer productivity and code quality.  · [#productivity](Index-by-Tag#productivity) [#developer-practices](Index-by-Tag#developer-practices) [#habits](Index-by-Tag#habits)
+* **C** [How to Run a Live Coding Stream on Twitch Using OBS](https://jordanlewis.org/posts/twitch-live-coding/) - Practical setup guide for streaming live coding sessions with OBS Studio broadcasting.  · [#streaming](Index-by-Tag#streaming) [#live-coding](Index-by-Tag#live-coding) [#obs](Index-by-Tag#obs)
+* **C** [Bartosz Milewski's Basics of Haskell - Code & Exercises](https://github.com/raviksharma/bartosz-basics-of-haskell) - Tutorial code and programming exercises for functional programming with Haskell.  · [#haskell](Index-by-Tag#haskell) [#functional-programming](Index-by-Tag#functional-programming) [#learning](Index-by-Tag#learning)
+* **C** [Show HN: Service to Save 35%+ on AWS Bills](https://news.ycombinator.com/item?id=23776894) - Tool for AWS cost optimization and bill reduction; claimed to save 35%+ monthly.  · [#aws](Index-by-Tag#aws) [#cost-optimization](Index-by-Tag#cost-optimization) [#devops](Index-by-Tag#devops)
+* **D** [Flowkit for Figma](https://useflowkit.com/?ref=producthunt) - Figma plugin for interactive prototyping and interface annotations (product no longer available).  · [#figma](Index-by-Tag#figma) [#design-tools](Index-by-Tag#design-tools) [#prototyping](Index-by-Tag#prototyping)
+* **D** [Google Colab: Introduction](https://colab.research.google.com/drive/1KVZZTpdunB8XBoPBnVKaCUa5UF9Fol3V?usp=sharing) - (unverified - page not reachable)  · [#python](Index-by-Tag#python) [#jupyter](Index-by-Tag#jupyter) [#dev-tools](Index-by-Tag#dev-tools)
+* **D** [GPT-3 Creative Fiction](https://www.gwern.net/GPT-3) - (unverified - page not reachable)  · [#gpt-3](Index-by-Tag#gpt-3) [#creative-writing](Index-by-Tag#creative-writing) [#nlp](Index-by-Tag#nlp)
+* **D** [How to Validate Your Startup Idea Quickly](https://amanjain.substack.com/p/how-to-validate-your-startup-idea) - (unverified - page not reachable)  · [#startup](Index-by-Tag#startup) [#validation](Index-by-Tag#validation) [#business](Index-by-Tag#business)
+* **D** [Inferrd - Deploy Scikit and Keras Models](https://inferrd.com/) - (unverified - page not reachable)  · [#machine-learning](Index-by-Tag#machine-learning) [#deployment](Index-by-Tag#deployment) [#ml-ops](Index-by-Tag#ml-ops)
+* **D** [JavaScript for Impatient Programmers](https://exploringjs.com/impatient-js/index.html) - (unverified - page not reachable)  · [#javascript](Index-by-Tag#javascript) [#programming](Index-by-Tag#programming) [#learning](Index-by-Tag#learning) · [archived](https://web.archive.org/web/20260330122150/https://exploringjs.com/impatient-js/index.html)
+* **D** [Natural Language Terminal Commander](http://kirin.cs.washington.edu:8000/) - (unverified - page not reachable)  · [#nlp](Index-by-Tag#nlp) [#cli](Index-by-Tag#cli) [#terminal](Index-by-Tag#terminal)
+* **D** [Sponsor Pools - Open Source Funding Model](https://vriad.com/essays/a-new-funding-model-for-open-source-software) - (unverified - page not reachable)  · [#open-source](Index-by-Tag#open-source) [#funding](Index-by-Tag#funding) [#business-model](Index-by-Tag#business-model) · [archived](https://web.archive.org/web/20201029144057/https://vriad.com/essays/a-new-funding-model-for-open-source-software)
+* **D** [Ten Tips on French Business Etiquette](https://www.thelocal.fr/20130304/top-ten---french-business-etiquette) - (unverified - page not reachable)  · [#business-culture](Index-by-Tag#business-culture) [#france](Index-by-Tag#france) [#etiquette](Index-by-Tag#etiquette) · [archived](https://web.archive.org/web/20240524155401/https://www.thelocal.fr/20130304/top-ten---french-business-etiquette/)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **B** [Sound from Ultrasound](https://en.wikipedia.org/wiki/Sound_from_ultrasound) - Wikipedia entry on acoustic phenomena: generating audible sound through modulation of ultrasonic frequencies.  · [#ultrasound](Index-by-Tag#ultrasound) [#acoustics](Index-by-Tag#acoustics) [#synthesis](Index-by-Tag#synthesis) · [M](For-Maciek)
+* **B** [Vienna, Schoenberg and the Advent of Musical Modernism](https://aeon.co/essays/vienna-schoenberg-and-the-advent-of-musical-modernism) - Essay examining Vienna's role in musical modernism through Schoenberg's revolutionary 12-tone method.  · [#music-history](Index-by-Tag#music-history) [#modernism](Index-by-Tag#modernism) [#composition](Index-by-Tag#composition) · [M](For-Maciek)
+* **B** [Machine Love: Jon Hopkins - Resident Advisor Feature](https://www.residentadvisor.net/features/3210) - Interview revealing Jon Hopkins' production techniques, MIDI approaches, and compositional process.  · [#music-production](Index-by-Tag#music-production) [#electronic-music](Index-by-Tag#electronic-music) [#techniques](Index-by-Tag#techniques) · [M](For-Maciek)
+* **B** [Steering Sound With Phased Array](https://hackaday.com/2014/04/14/steering-sound-with-phased-array/) - DIY phased array speaker system: steerable sound using 12 independent channels and microcontroller.  · [#phased-array](Index-by-Tag#phased-array) [#diy-audio](Index-by-Tag#diy-audio) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [Anti-Algorithmic Music: Bandcamp's Artist-First Approach](https://www.residentadvisor.net/features/3703) - Profile of how Bandcamp's anti-algorithmic model empowers independent musicians and creators.  · [#music-distribution](Index-by-Tag#music-distribution) [#bandcamp](Index-by-Tag#bandcamp) [#artist-economy](Index-by-Tag#artist-economy) · [M](For-Maciek)
+* **B** [DML Flat Panel Speaker Project](http://projectgallery.parts-express.com/speaker-projects/dml-flat-pannel/) - DIY flat panel speaker project using direct-driven membrane loudspeaker technology for audio.  · [#diy-speakers](Index-by-Tag#diy-speakers) [#audio-hardware](Index-by-Tag#audio-hardware) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **B** [Dayton Audio DAEX25FHE-4 Exciter](https://www.soundimports.eu/en/dayton-audio-daex25fhe-4.html) - Compact 25mm surface-exciter transducer (24W, 4 ohm) for audio projects and speaker builds.  · [#audio-hardware](Index-by-Tag#audio-hardware) [#transducer](Index-by-Tag#transducer) [#components](Index-by-Tag#components) · [M](For-Maciek)
+* **B** [Gyraf Audio DIY Circuits - Open Source Audio](http://www.gyraf.dk/gy_pd/gyraf_diy.html) - Danish audio engineer's collection of open-source DIY schematics and circuits for gear.  · [#diy-audio](Index-by-Tag#diy-audio) [#circuits](Index-by-Tag#circuits) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **C** [xMEMS Announces World's First Monolithic MEMS Speaker](https://www.anandtech.com/show/15894/xmems-announces-worlds-first-monolithic-mems-speaker) - Novel MEMS speaker technology represents a breakthrough in miniaturized audio transducer development.  · [#mems](Index-by-Tag#mems) [#audio-hardware](Index-by-Tag#audio-hardware) [#innovation](Index-by-Tag#innovation) · [M](For-Maciek)
+* **C** [DIY Opto-Compressor Discussion - Sound on Sound Forum](https://www.soundonsound.com/forum/viewtopic.php?f=15&t=10544) - Audio forum thread on building optical compressor circuits with Craig Anderton references.  · [#diy-audio](Index-by-Tag#diy-audio) [#compressor](Index-by-Tag#compressor) [#circuits](Index-by-Tag#circuits) · [M](For-Maciek)
+* **C** [Podium Sound Model 1 - 6moons Audio Review](http://www.6moons.com/audioreviews/podium/1.html) - In-depth audio review of Podium Sound Model 1 direct-mass-loading panel speaker system.  · [#audio-review](Index-by-Tag#audio-review) [#speakers](Index-by-Tag#speakers) [#speaker-design](Index-by-Tag#speaker-design) · [M](For-Maciek)
+* **C** [Low Profile Speaker Stabile - WPI Engineering Project](https://web.wpi.edu/Pubs/E-project/Available/E-project-042518-131503/unrestricted/Obiora_Sansoucy_Zielinski_Low_Profile_Speaker_Stabile.pdf) - Student engineering project designing and prototyping low-profile loudspeaker systems.  · [#audio-engineering](Index-by-Tag#audio-engineering) [#speakers](Index-by-Tag#speakers) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **C** [Panel Loudspeaker Design - Structural Vibration & Acoustics](https://www.researchgate.net/publication/11915705_Development_of_panel_loudspeaker_system_Design_evaluation_and_enhancement) - Academic research on panel speaker design, vibration analysis, and acoustic radiation.  · [#audio-engineering](Index-by-Tag#audio-engineering) [#speakers](Index-by-Tag#speakers) [#research](Index-by-Tag#research) · [M](For-Maciek)
+* **C** [PAM8610 Stereo Amplifier Module 2x15W - Allegro](https://allegro.pl/oferta/wzmacniacz-audio-2x15w-2x10w-stereo-modul-pam8610-8589864942) - Polish shopping listing for cheap compact stereo amplifier module with PAM8610 chip.  · [#audio-amplifier](Index-by-Tag#audio-amplifier) [#hardware](Index-by-Tag#hardware) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **C** [Wzbudniki do Paneli DML - AudioHobby Forum](http://audiohobby.pl/index.php?PHPSESSID=c952fdfcf51c898205680412ffe706d9&topic=3003.15) - Polish audio enthusiast forum discussion on transducers and drivers for DML panels.  · [#diy-audio](Index-by-Tag#diy-audio) [#speakers](Index-by-Tag#speakers) [#forum](Index-by-Tag#forum) · [M](For-Maciek)
+* **D** [World's Best Speakers - Audio Demonstration](https://www.youtube.com/watch?time_continue=430&v=CKIye4RZ-5k&feature=emb_title) - (unverified - page not reachable)  · [#audio](Index-by-Tag#audio) [#speakers](Index-by-Tag#speakers) [#demonstration](Index-by-Tag#demonstration) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [Homemade Liquid Nitrogen Generator Using Joule Thomson Throttling](http://homemadeliquidnitrogen.com/) - DIY guide to building a homemade liquid nitrogen generator using Joule Thomson throttling principles.  · [#cryogenics](Index-by-Tag#cryogenics) [#diy-hardware](Index-by-Tag#diy-hardware) [#physics](Index-by-Tag#physics) · [M](For-Maciek)
+* **B** [Behind the Dead-Water Phenomenon](https://phys.org/news/2020-07-dead-water-phenomenon.html) - Scientific explanation of dead water phenomenon where ships mysteriously slow despite engine power.  · [#physics](Index-by-Tag#physics) [#hydrodynamics](Index-by-Tag#hydrodynamics) [#science](Index-by-Tag#science) · [M](For-Maciek)
+* **B** [Why Are LED Indicator Lights So Annoying?](https://tedium.co/2020/07/10/led-indicator-light-history/) - Article examines why LED indicator lights (especially blue) are ubiquitous and disruptive to sleep.  · [#led-indicators](Index-by-Tag#led-indicators) [#hardware-design](Index-by-Tag#hardware-design) [#ux](Index-by-Tag#ux) · [M](For-Maciek)
+* **B** [Soviet Core Memory Experiments - Hackaday](https://hackaday.com/2020/07/14/soviet-core-memory-experiments/#more-422084) - CuriousMarc's hands-on teardown and reverse-engineering of vintage Soviet core memory modules.  · [#retro-computing](Index-by-Tag#retro-computing) [#hardware](Index-by-Tag#hardware) [#restoration](Index-by-Tag#restoration) · [M](For-Maciek)
+* **C** [Scrite: Screenwriting Software](https://www.scrite.io/) - Industry-formatted screenplay writing tool with multilingual support; offers free 30-day trial.  · [#screenwriting](Index-by-Tag#screenwriting) [#creative-tools](Index-by-Tag#creative-tools) [#writing](Index-by-Tag#writing)
+* **C** [The Man Who Grows Fields of Furniture - BBC](https://www.bbc.com/news/business-32977012) - Profile of Derbyshire farmer who grows willow trees directly into finished furniture shapes.  · [#craft](Index-by-Tag#craft) [#farming](Index-by-Tag#farming) [#art](Index-by-Tag#art)
+* **C** [Thanks for the Memories - Computer Memory Evolution](https://hackaday.com/2016/03/08/thanks-for-the-memories-touring-the-awesome-random-access-of-old/) - Nostalgic deep-dive into computer memory from TRS-80 kilobytes to modern gigabytes.  · [#retro-computing](Index-by-Tag#retro-computing) [#hardware-history](Index-by-Tag#hardware-history) [#memory](Index-by-Tag#memory) · [M](For-Maciek)
+* **D** [Slither.io – Multiplayer Snake](http://slither.io/) - Classic multiplayer snake game with millions of concurrent players competing worldwide daily.  · [#game](Index-by-Tag#game) [#io-game](Index-by-Tag#io-game) [#multiplayer](Index-by-Tag#multiplayer) · [M](For-Maciek)
+* **D** [Hexar.io – Hexagonal IO Game](http://www.hexar.io/) - Competitive multiplayer game using hexagonal blocks, inspired by popular IO game mechanics.  · [#game](Index-by-Tag#game) [#io-game](Index-by-Tag#io-game) [#multiplayer](Index-by-Tag#multiplayer) · [M](For-Maciek)
+* **D** [Powerline.io – Multiplayer Snake Game](http://powerline.io/) - Real-time massively multiplayer snake game where players compete to grow longest globally.  · [#game](Index-by-Tag#game) [#io-game](Index-by-Tag#io-game) [#multiplayer](Index-by-Tag#multiplayer) · [M](For-Maciek)
+* **D** [10.3-inch E-paper Monitor with HDMI Display](https://www.waveshare.com/product/displays/e-paper/epaper-1/eink-disp-103.htm?sku=17660) - (unverified - page not reachable)  · [#e-paper](Index-by-Tag#e-paper) [#displays](Index-by-Tag#displays) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek) · `dead`
+* **F** [No Brakes IO Game](https://nobrakesio.totebo.com/) - (unverified - page not reachable)  · [#game](Index-by-Tag#game) [#io-game](Index-by-Tag#io-game)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **C** [15 Educational and Scientific Channels for School](https://otwartezasoby.pl/15-kanalow-edukacyjnych-i-naukowych-ktore-przydadza-sie-w-szkole/) - Curated collection of 15 Polish educational and science YouTube channels supporting school learning.  · [#youtube](Index-by-Tag#youtube) [#education](Index-by-Tag#education) [#learning-resources](Index-by-Tag#learning-resources)
+* **C** [How Cars and Hygiene Killed the Middle-Class Hat](https://medium.com/s/pulling-at-threads/how-cars-and-hygiene-killed-the-middle-class-hat-2f382b4a35ec) - Historical analysis examining how car culture and hygiene transformed hat-wearing cultural habits.  · [#history](Index-by-Tag#history) [#culture](Index-by-Tag#culture) [#technology-impact](Index-by-Tag#technology-impact)
+* **C** [Educational Entertainment: YouTube Channels to Show Your Child](https://mamadu.pl/144645,kanaly-popularnonaukowe-na-youtube-co-powinno-ogladac-twoje-dziecko) - Guide to educational YouTube channels helping Polish students with homework and exam preparation.  · [#youtube](Index-by-Tag#youtube) [#education](Index-by-Tag#education) [#polish](Index-by-Tag#polish)
+* **C** [Textbooks Losing to Influencers: Polish Students Prefer YouTube](https://natemat.pl/246741,najlepsze-kanaly-naukowe-na-youtube-polscy-uczniowie-chlona-wiedze-z-sieci) - Study showing Polish students increasingly prefer YouTube creators over textbooks for education.  · [#education](Index-by-Tag#education) [#youtube](Index-by-Tag#youtube) [#social-trends](Index-by-Tag#social-trends)
+* **C** [Stable Marriage Problem and Modern Dating](https://www.arvarik.com/the-stable-marriage-problem-and-modern-dating) - Applies algorithmic matching theory to understand optimal pairing in dating and relationships.  · [#algorithms](Index-by-Tag#algorithms) [#dating](Index-by-Tag#dating) [#mathematics](Index-by-Tag#mathematics)
+* **C** [Perseverance Toward Goals Fends Off Mental Illness - APA](https://www.apa.org/news/press/releases/2019/05/goals-perseverance) - Research summary: goal-directed persistence reduces depression, anxiety, and panic disorders.  · [#psychology](Index-by-Tag#psychology) [#mental-health](Index-by-Tag#mental-health) [#goals](Index-by-Tag#goals)
+* **C** [8 Smart Educational YouTube Channels](https://socjomatka.pl/8-madrych-kanalow-edukacyjnych-youtube/) - Curated list of five Polish and three English educational YouTube channels for learning.  · [#youtube](Index-by-Tag#youtube) [#education](Index-by-Tag#education) [#learning-resources](Index-by-Tag#learning-resources)
+* **C** [Pochodne funkcji wykładniczych – Calculus Lecture (Polish)](https://www.youtube.com/watch?v=m2MIpDrF7Es) - Polish-language calculus video on derivatives of exponential functions and applications.  · [#mathematics](Index-by-Tag#mathematics) [#calculus](Index-by-Tag#calculus) [#video](Index-by-Tag#video)
+* **C** [Ask HN: How to Take Notes? - Discussion Thread](https://news.ycombinator.com/item?id=23844490) - Hacker News community discussion of effective note-taking methods and personal systems.  · [#note-taking](Index-by-Tag#note-taking) [#productivity](Index-by-Tag#productivity) [#learning](Index-by-Tag#learning)
+* **C** [Unclaimed Baggage](https://www.unclaimedbaggage.com/collections/all) - Marketplace for discounted goods sourced from unclaimed airline baggage and lost items.  · [#shopping](Index-by-Tag#shopping) [#vintage-goods](Index-by-Tag#vintage-goods) [#marketplace](Index-by-Tag#marketplace) · [M](For-Maciek)
+* **D** [Tajemnice roju](https://www.youtube.com/watch?v=0HEnEIVbNiU) - (unverified - page not reachable)  · [#youtube](Index-by-Tag#youtube) [#science](Index-by-Tag#science) [#video](Index-by-Tag#video)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2020**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

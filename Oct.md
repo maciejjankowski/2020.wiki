@@ -1,90 +1,112 @@
-worth checking:
+# Oct 2020
 
-* [Link Previews: Instagram servers download any link sent in Direct Messages even if it's 2.6 GB](https://www.youtube.com/watch?v=9a_5hoBL7s0)
-* [Intermittent fasting from dawn to sunset for four consecutive weeks induces anticancer serum proteome response and improves metabolic syndrome](https://pubmed.ncbi.nlm.nih.gov/33110154/)
-* [Getting Audio Visualizations working with Web Audio API](https://dwayne.xyz/post/audio-visualizations-web-audio-api)
-* [How to spin your scientific research out of a university and into a startup](https://blog.ycombinator.com/how-to-spin-your-scientific-research-out-of-a-university-and-into-a-startup/)
-* [DefeXtiles: 3D printing quasi-woven textiles via underextrusion](https://www.media.mit.edu/projects/defextiles/overview/) [[3d printing]] [[art]]
-* [how to make almost anything](http://fab.cba.mit.edu/classes/863.19/) [[3d printing]] [[manufacturing]]
-* [3D printing a miniature magnetic pump](https://news.mit.edu/2020/3d-printing-miniature-magnetic-pump-0909) [[3d print]]
-* [foamy explosion](https://twitter.com/semestasains/status/1136802522624999424?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1136802522624999424%7Ctwgr%5Eshare_3&ref_url=https%3A%2F%2Fwww.livescience.com%2F65793-cotton-candy-explosion-explained.html) [[chemistry]]
-* [devils cotton candy](https://www.reddit.com/r/chemistry/comments/iwh6je/devils_toothpaste_mark_rober/)
-* [Science Bob](https://sciencebob.com/fantastic-foamy-fountain/)
-* [github webcomponents](https://github.com/search?q=topic%3Aweb-components+org%3Agithub&type=Repositories)
-* [turbolinks/turbolinks](https://github.com/turbolinks/turbolinks) [[code]] [[webdev]]
-* [earths pulse 26 s](https://www.discovermagazine.com/environment/the-earth-is-pulsating-every-26-seconds-and-seismologists-dont-agree-why) [[music]] [[chakra tuner]]
-* [Introducing SparkFun À La Carte](https://www.sparkfun.com/news/3422) [[bulding pcb]] [[electronics]] [[pcb]]
-* [Link Previews: How a Simple Feature Can Have Privacy and Security Risks](https://www.mysk.blog/2020/10/25/link-previews/) [[hack]]
-* [musical frequency Unit Converter](https://www.translatorscafe.com/unit-converter/en-US/calculator/note-frequency/) [[music freq]]
+81 links - Work 49 · Music 8 · Fun 14 · Life 10
 
-* [IPFS AGAIN Tom MacWright](https://macwright.com/2019/06/08/ipfs-again.html) [[IPFS]]
-* [synth buy](https://synthcube.com/cart/human-comparator-recursive-machine-pcb-set-and-frame)
-* [Introducing the First AI Model That Translates 100 Languages Without Relying on English](https://about.fb.com/news/2020/10/first-multilingual-machine-translation-model/) [[AI]]
-* [Teaching Isn’t About Managing Behavior](https://www.theatlantic.com/education/archive/2020/07/reality-pedagogy-teaching-form-protest/614554/) [[teaching]] [[mentoring]]
-* [Appearances vs Experiences: What Really Makes Us Happy](https://fs.blog/2020/07/appearances-vs-experiences/)
-* [intuitive screen recording app](https://www.descript.com/)
-* [startup financial model building](https://www.mathventurepartners.com/blog/2016/9/15/startup-financial-modeling-part-1-what-is-a-financial-model) [[startup]]
-* [What Sharks Can Teach Us About Survivorship Bias](https://fs.blog/2020/10/sharks-survivorship-bias/)
-* [bunkerity/bunkerized-nginx](https://github.com/bunkerity/bunkerized-nginx)
-* [Forcing Functions in Software Development](https://coderefinery.wordpress.com/2020/10/21/forcing-functions-in-software-development/)
-* [Habits Maketh the Man (and Un-Maketh Him, Too)](https://www.butwhatfor.com/habits-maketh-the-man-and-un-maketh-him-too/)
-* [Invert, Always Invert - Avoid Failure To Succeed](https://butwhatfor.substack.com/p/invert-always-invert-avoid-failure)
-* [MBA case studies](https://sites.google.com/site/vipinmks/case-studies-for-bbm-mba-students)
-* [TRIZ for Engineers: Enabling Inventive Problem Solving](https://www.libristo.pl/ksiazka/triz-for-engineers.html?utm_source=ceneo&utm_medium=referral)
-* [OPIS ZBIORU 40 ZASAD TRIZ](https://www.triz.oditk.pl/40-zasad) [[TRIZ]]
-* [how to build great series a pitch deck What’s the purpose of a Series A pitch?](https://www.ycombinator.com/library/8d-how-to-build-a-great-series-a-pitch-and-deck)
-* [DASUNG 13.3" E-ink Monitor Paperlike HD/ HD-F(Frontlight)/HD-FT (Front light & Touchscreen)](https://dasung-tech.myshopify.com/products/dasung-e-ink-paperlike-hd-front-light-and-touch-13-3-monitor?variant=34835004850333)
-* [PaperBack: A Desktop EPaper Monitor](https://hackaday.io/project/21607/logs?sort=oldest)
-* [If this then that,it’s that simple.](https://blokdots.com/)
-* [churn rate calculations CATCHJS](https://catchjs.com/Blog/Churn) [[startup]]
-* [FARMING SYSTEMS TRIAL](https://rodaleinstitute.org/science/farming-systems-trial/)
-* [Real-Life Angel Investing Returns 2012–2016](https://medium.com/@yunfangjuan/real-life-angel-investing-returns-2012-2016-b33425fcb816)
-* [You Don’t Need to Meet Every Qualification to Apply for a Job](https://hbr.org/2019/05/you-dont-need-to-meet-every-qualification-to-apply-for-a-job?utm_campaign=hbr&utm_medium=social&utm_source=linkedin)
-* [Tutorial: Django REST with React (Django 3 and a sprinkle of testing)](https://www.valentinog.com/blog/drf/#Django_REST_with_React_Django_and_React_together)
-* [Starting a physical product company? You’re gonna need a lawyer.](https://medium.com/@molson_hart/starting-a-physical-product-company-youre-gonna-need-a-lawyer-13b2eecebc9f)
-* [led strips with DMA HACKADAY](https://hackaday.com/2020/10/12/running-way-more-led-strips-on-a-raspberry-pi-with-dma/) [[led, pi]]
-* [record browser interactions Headless Recorder checkly/headless-recorder](https://github.com/checkly/headless-recorder) [[scraping]]
-* [reinventing the greenhouse LOW-TECH MAGAZINE](https://www.lowtechmagazine.com/2015/12/reinventing-the-greenhouse.html)
-* [umowa inwestycyjna](https://legalgeek.pl/umowa-inwestycyjna/)
-* [klauzule w umowach inwestycyjnych](https://marketingibiznes.pl/prawo-w-biznesie/klauzule-w-umowach-inwestycyjnych/)
-* [10 spraw, o których należy pamiętać negocjując umowę inwestycyjną z inwestorem](https://ksiegowosc.infor.pl/obrot-gospodarczy/finanse-i-inwestycje/773923,10-spraw-o-ktorych-nalezy-pamietac-negocjujac-umowe-inwestycyjna-z-inwestorem.html)
-* [Start-up_handbook_poj.pdf](https://koalicjadlainnowacji.pl/wp-content/uploads/2017/05/Start-up_handbook_poj.pdf)
-* [Umowa inwestycyjna z komentarzem](https://www.ncbr.gov.pl/potrzebuje-wiedzy-firma/informacje/szczegoly/news/umowa-inwestycyjna-z-komentarzem-51487/)
-* [Praktyczne porady, jak stworzyć korzystną umowę inwestycyjną](https://mambiznes.pl/finansowanie/szukam-inwestora/poradniki-szukam-inwestora/praktyczne-porady-stworzyc-korzystna-umowe-inwestycyjna-74157)
-* [Umowa inwestycyjna – start-up i inwestor](http://maliszewska.eu/umowa-inwestycyjna/)
-* [Umowa inwestycyjna. Co to jest? Co zawiera?](https://www.private-equity.pl/co-to-jest-umowa-inwestycyjna/)
-* [driving led strip WS2812B and WS2813](https://tasmota.github.io/docs/WS2812B-and-WS2813/) [[led] [[lighting]] [[arduino]]
-* [I’ve conducted over 600 technical interviews on interviewing.io. Here are 5 common problem areas I’ve seen.](https://blog.interviewing.io/ive-conducted-over-600-technical-interviews-on-interviewing-io-here-are-5-common-problem-areas-ive-seen/)
-* [Grid.js Advanced Table Plugin](https://gridjs.io/) [[programming]] 
-* [Niedroga drukarka do domu – co kupić i na co zwracać uwagę?](https://www.mobimaniak.pl/312024/jaka-drukarka-poradnik/)
-* [MusicNet](https://homes.cs.washington.edu/~thickstn/musicnet.html) [[AI]] [[music]]
-* [data science in the terminal VisiData 2.0 has been released!](https://www.visidata.org/)
-* [Using webpack with Django: it's not easy as you think](https://www.valentinog.com/blog/webpack-django/) [[programming]]
-* [The Code Review Guide](https://dev.to/camilaleniss/the-code-review-guide-4gfo)
-* [How to Use Google Sheets as a Database (Responsibly)](https://dev.to/hacubu/how-to-use-google-sheets-as-a-database-responsibly-3ohk)
-* [What is OptaPlanner?](https://www.optaplanner.org/) [[programming]] [[consulting]]
-* [Swipe is the best way for SaaS companies to increase conversions, signups and revenue.](https://www.swipe.page/)
-* [OpenDeck: 1,200 startup slide decks by category – Team, Market, Funding | Hacker News](https://news.ycombinator.com/item?id=24745542)
-* [From an Airtable to $9.2k in Side Income](https://www.swipe.page/p/from-an-airtable-to-10k-in-side-income) [[building products]] [[startups]]
-* [Steal inspiration for your next pitch deck](https://opendeck.app/) [[startups]]
-* [music source separation Open-Source Tools & Data for Music Source Separation](https://source-separation.github.io/tutorial/landing.html)
-* [How to X with Y?](https://howtoxwithy.com/) [[programming]]
-* [fractal learning Digressions - A blog](https://reisub0.github.io/fractal-learning.html)
-* [Beginner’s Guide to NVIDIA NeMo](https://towardsdatascience.com/beginners-guide-to-nvidia-nemo-e5512862cd8e) [[AI]]
-* [speech recognition in diferent languages](https://developer.nvidia.com/blog/jump-start-training-for-speech-recognition-models-with-nemo/)
-* [conversational AI models, nvidia](https://developer.nvidia.com/nvidia-nemo) [[AI]]
-* [train machine models on the cloud](https://www.grid.ai/)
-* [Software equivalent to the NDLR for sequencing synths?](https://www.reddit.com/r/synthesizers/comments/e9z4u4/software_equivalent_to_the_ndlr_for_sequencing/) [[music]]
-* [Audiobus: Use your music apps together.](https://forum.audiob.us/discussion/35160/is-there-an-ios-sequencer-app-that-comes-close-to-what-ndlr-does) [[music]]
-* [We couldn’t make them sound better so we made them look better!](https://www.gearslutz.com/board/electronic-music-instruments-and-electronic-music-production/1264635-trying-pick-hardware-sequencer-sort-maddening-2.html) [[music]] [[sequencer]]
-* [Creative Sequencer](https://www.elektronauts.com/t/creative-sequencer/69770) [[music]] [[ndlr]] [[sequencer]]
-* [Fooling Around with Foveated Rendering](https://www.peterstefek.me/focused-render.html)
-* [An instantly accessible list of everyone in your organization](https://www.namesandfaces.com/?utm_source=fs-blog&utm_medium=banner&utm_campaign=self_service_launch&utm_content=B) [[onlineonboarding]]
-* [Knowledge-base chat bot for SaaS product sales](https://blog.quickchat.ai/post/knowledge-base-chat-bot/)
-* [Flame Painter Experimental](https://www.escapemotions.com/experiments/flame/?fbclid=IwAR2fX7I2hND8vm6iWcm70XGhM324vvz_xM0ldfhsyKxei9gOMnqtgaWTe6E)
-* [A developer blog starter for 2020. ](https://github.com/vriad/devii)
-* [Salary Negotiation: Make More Money, Be More Valued](https://www.kalzumeus.com/2012/01/23/salary-negotiation/)
-* [40 Tips for B2B Customer Development Interviews](https://www.skmurphy.com/blog/2020/01/30/40-tips-for-b2b-customer-development-interviews/)
-* [Build Your Own Artificial Neural Network. It’s Easy!](http://nautil.us/blog/build-your-own-artificial-neural-network-its-easy)
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
 
-[[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [40 Tips for B2B Customer Development Interviews](https://www.skmurphy.com/blog/2020/01/30/40-tips-for-b2b-customer-development-interviews/) - Practical lessons from thousands of customer development interviews for B2B business discovery and validation.  · [#customer-dev](Index-by-Tag#customer-dev) [#business](Index-by-Tag#business) [#interviews](Index-by-Tag#interviews)
+* **B** [Using webpack with Django: Bundle Scaling Challenge](https://www.valentinog.com/blog/webpack-django/) - Best practices for integrating webpack JavaScript bundler with Django as application complexity grows beyond simple setups.  · [#django](Index-by-Tag#django) [#webpack](Index-by-Tag#webpack) [#frontend-build](Index-by-Tag#frontend-build)
+* **B** [Grid AI: Cloud Machine Learning Training](https://www.grid.ai/) - Platform for training hundreds of ML models in parallel on cloud infrastructure from your local development environment.  · [#ml](Index-by-Tag#ml) [#cloud](Index-by-Tag#cloud) [#training](Index-by-Tag#training)
+* **B** [How to Use Google Sheets as a Database](https://dev.to/hacubu/how-to-use-google-sheets-as-a-database-responsibly-3ohk) - API patterns for querying, inserting, updating, and deleting spreadsheet rows programmatically via Google Sheets API.  · [#google-sheets](Index-by-Tag#google-sheets) [#database](Index-by-Tag#database) [#api](Index-by-Tag#api)
+* **B** [Salary Negotiation: Make More Money, Be More Valued](https://www.kalzumeus.com/2012/01/23/salary-negotiation/) - Comprehensive negotiation guide for engineers with real tactics and examples; $15M+ in documented raises negotiated.  · [#negotiation](Index-by-Tag#negotiation) [#career](Index-by-Tag#career) [#consulting](Index-by-Tag#consulting)
+* **B** [Devii: Next.js Developer Blog Starter](https://github.com/vriad/devii) - Starter template for building a developer blog with Next.js, React, TypeScript, Markdown, and syntax highlighting.  · [#nextjs](Index-by-Tag#nextjs) [#blog](Index-by-Tag#blog) [#starter-template](Index-by-Tag#starter-template)
+* **B** [OpenDeck: 1,200+ Startup Pitch Deck Examples](https://news.ycombinator.com/item?id=24745542) - Collection of real startup pitch decks sortable by category (team, market, funding) for research and inspiration.  · [#pitch-decks](Index-by-Tag#pitch-decks) [#startups](Index-by-Tag#startups) [#reference](Index-by-Tag#reference)
+* **B** [The Code Review Guide](https://dev.to/camilaleniss/the-code-review-guide-4gfo) - Practical guidance for conducting effective peer code reviews in tech teams to improve quality and collaboration.  · [#code-review](Index-by-Tag#code-review) [#best-practices](Index-by-Tag#best-practices) [#teamwork](Index-by-Tag#teamwork)
+* **B** [VisiData: Interactive Multitool for Tabular Data](https://www.visidata.org/) - Command-line tool for exploring, cleaning, and analyzing spreadsheet data interactively without leaving terminal.  · [#data-analysis](Index-by-Tag#data-analysis) [#cli-tools](Index-by-Tag#cli-tools) [#productivity](Index-by-Tag#productivity)
+* **B** [Jump-start Speech Recognition Training with NVIDIA NeMo](https://developer.nvidia.com/blog/jump-start-training-for-speech-recognition-models-with-nemo/) - Transfer learning techniques for fine-tuning multilingual speech recognition models using NVIDIA NeMo framework.  · [#nlp](Index-by-Tag#nlp) [#speech-recognition](Index-by-Tag#speech-recognition) [#transfer-learning](Index-by-Tag#transfer-learning)
+* **B** [OpenDeck: 1,500+ Pitch Deck Examples by Category](https://opendeck.app/) - Browse thousands of real startup pitch deck examples organized by category for design and messaging inspiration.  · [#pitch-decks](Index-by-Tag#pitch-decks) [#startups](Index-by-Tag#startups) [#reference](Index-by-Tag#reference)
+* **B** [NVIDIA NeMo: Generative AI Tools and Models](https://developer.nvidia.com/nvidia-nemo) - Platform for building conversational AI, text generation, and multimodal models for text, audio, image, video.  · [#llm](Index-by-Tag#llm) [#generative-ai](Index-by-Tag#generative-ai) [#nlp](Index-by-Tag#nlp)
+* **B** [Introducing the First AI Model That Translates 100 Languages Without Relying on English](https://about.fb.com/news/2020/10/first-multilingual-machine-translation-model/) - Facebook's ML breakthrough enabling direct translation between 100 languages without English pivot.  · [#nlp](Index-by-Tag#nlp) [#translation](Index-by-Tag#translation) [#llm](Index-by-Tag#llm)
+* **B** [What Is a Financial Model? (Modeling Part 1)](https://www.mathventurepartners.com/blog/2016/9/15/startup-financial-modeling-part-1-what-is-a-financial-model) - Introduction to building startup financial models with expert insights from accelerator director.  · [#finance](Index-by-Tag#finance) [#startups](Index-by-Tag#startups) [#business-modeling](Index-by-Tag#business-modeling)
+* **B** [Grid.js: Advanced JavaScript Table Plugin](https://gridjs.io/) - Lightweight open-source JavaScript library for creating advanced sortable and filterable tables.  · [#javascript](Index-by-Tag#javascript) [#ui-components](Index-by-Tag#ui-components) [#web-dev](Index-by-Tag#web-dev)
+* **B** [I've Conducted Over 600 Technical Interviews: 5 Common Problem Areas](https://blog.interviewing.io/ive-conducted-over-600-technical-interviews-on-interviewing-io-here-are-5-common-problem-areas-ive-seen/) - Data-driven analysis of recurring mistakes in technical interviews from experienced interviewer.  · [#career](Index-by-Tag#career) [#interviews](Index-by-Tag#interviews) [#soft-skills](Index-by-Tag#soft-skills)
+* **B** [Headless Recorder: Browser Automation Code Generator](https://github.com/checkly/headless-recorder) - Chrome extension recording browser interactions and generating Playwright or Puppeteer scripts.  · [#automation](Index-by-Tag#automation) [#testing](Index-by-Tag#testing) [#dev-tools](Index-by-Tag#dev-tools)
+* **B** [10 Spraw o Których Należy Pamiętać (10 Things to Remember)](https://ksiegowosc.infor.pl/obrot-gospodarczy/finanse-i-inwestycje/773923,10-spraw-o-ktorych-nalezy-pamietac-negocjujac-umowe-inwestycyjna-z-inwestorem.html) - Polish startup guidance on negotiating investment agreements and securing financing deals.  · [#legal](Index-by-Tag#legal) [#contracts](Index-by-Tag#contracts) [#startups](Index-by-Tag#startups)
+* **B** [40 Zasad (Principles) - TRIZ Knowledge Base](https://www.triz.oditk.pl/40-zasad) - Polish TRIZ resource cataloging 40 inventive principles with training and implementation.  · [#triz](Index-by-Tag#triz) [#problem-solving](Index-by-Tag#problem-solving) [#innovation](Index-by-Tag#innovation)
+* **B** [You're All Calculating Churn Rates Wrong](https://catchjs.com/Blog/Churn) - Analysis correcting common misconceptions about calculating and interpreting churn rates.  · [#metrics](Index-by-Tag#metrics) [#business](Index-by-Tag#business) [#analytics](Index-by-Tag#analytics)
+* **B** [TRIZ for Engineers: Enabling Inventive Problem Solving](https://www.libristo.pl/ksiazka/triz-for-engineers.html?utm_source=ceneo&utm_medium=referral) - Book on TRIZ methodology for engineers to solve problems inventively and systematically.  · [#triz](Index-by-Tag#triz) [#problem-solving](Index-by-Tag#problem-solving) [#engineering](Index-by-Tag#engineering)
+* **B** [Startup Handbook](https://koalicjadlainnowacji.pl/wp-content/uploads/2017/05/Start-up_handbook_poj.pdf) - Polish-language comprehensive handbook for entrepreneurs covering startup fundamentals.  · [#startups](Index-by-Tag#startups) [#business](Index-by-Tag#business) [#handbook](Index-by-Tag#handbook)
+* **B** [You Don't Need to Meet Every Qualification to Apply for a Job](https://hbr.org/2019/05/you-dont-need-to-meet-every-qualification-to-apply-for-a-job?utm_campaign=hbr&utm_medium=social&utm_source=linkedin) - Career advice dispelling myths about needing all listed qualifications before applying.  · [#career](Index-by-Tag#career) [#job-search](Index-by-Tag#job-search) [#advice](Index-by-Tag#advice)
+* **B** [Bunkerweb: Open-source Web Application Firewall](https://github.com/bunkerity/bunkerized-nginx) - Cloud-native WAF project for protecting web applications with security best practices.  · [#security](Index-by-Tag#security) [#waf](Index-by-Tag#waf) [#devops](Index-by-Tag#devops)
+* **B** [Instagram Link Preview Security Vulnerability](https://www.youtube.com/watch?v=9a_5hoBL7s0) - Video demonstrating Instagram servers downloading 2.6GB files sent in DMs for previews  · [#security](Index-by-Tag#security) [#privacy](Index-by-Tag#privacy)
+* **B** [Link Previews: How a Simple Feature Can Have Privacy and Security Risks](https://www.mysk.blog/2020/10/25/link-previews/) - Analysis of how link preview features leak IP addresses and expose encrypted messages.  · [#security](Index-by-Tag#security) [#privacy](Index-by-Tag#privacy) [#web-dev](Index-by-Tag#web-dev)
+* **B** [Real-Life Angel Investing Returns 2012–2016](https://medium.com/@yunfangjuan/real-life-angel-investing-returns-2012-2016-b33425fcb816) - Data-driven analysis of actual angel investment portfolio performance over five years.  · [#investing](Index-by-Tag#investing) [#startups](Index-by-Tag#startups) [#finance](Index-by-Tag#finance)
+* **B** [Umowa Inwestycyjna (Investment Agreement)](https://legalgeek.pl/umowa-inwestycyjna/) - Polish legal guide explaining what investment agreements must contain and key clauses.  · [#legal](Index-by-Tag#legal) [#contracts](Index-by-Tag#contracts) [#investment](Index-by-Tag#investment)
+* **B** [10 Klauzul w Umowach Inwestycyjnych (10 Investment Agreement Clauses)](https://marketingibiznes.pl/prawo-w-biznesie/klauzule-w-umowach-inwestycyjnych/) - Polish guide to ten critical clauses in investment agreements that protect investors.  · [#legal](Index-by-Tag#legal) [#contracts](Index-by-Tag#contracts) [#investment](Index-by-Tag#investment)
+* **B** [Umowa Inwestycyjna z Komentarzem (Annotated Investment Agreement)](https://www.ncbr.gov.pl/potrzebuje-wiedzy-firma/informacje/szczegoly/news/umowa-inwestycyjna-z-komentarzem-51487/) - Polish government resource on investment agreements with expert commentary on equity.  · [#legal](Index-by-Tag#legal) [#contracts](Index-by-Tag#contracts) [#investment](Index-by-Tag#investment)
+* **B** [How to Build a Great Series A Pitch and Deck](https://www.ycombinator.com/library/8d-how-to-build-a-great-series-a-pitch-and-deck) - YCombinator guidance on crafting compelling Series A pitch decks and presentations.  · [#fundraising](Index-by-Tag#fundraising) [#pitching](Index-by-Tag#pitching) [#startups](Index-by-Tag#startups)
+* **B** [Spin Scientific Research into a Startup](https://blog.ycombinator.com/how-to-spin-your-scientific-research-out-of-a-university-and-into-a-startup/) - Y Combinator guide on commercializing academic research and founding tech companies  · [#startup](Index-by-Tag#startup) [#research-commercialization](Index-by-Tag#research-commercialization)
+* **B** [Tutorial: Django REST with React](https://www.valentinog.com/blog/drf/#Django_REST_with_React_Django_and_React_together) - Practical guide to building Django REST APIs and integrating with React frontends.  · [#django](Index-by-Tag#django) [#react](Index-by-Tag#react) [#web-dev](Index-by-Tag#web-dev)
+* **B** [Starting a Physical Product Company? You're Gonna Need a Lawyer.](https://medium.com/@molson_hart/starting-a-physical-product-company-youre-gonna-need-a-lawyer-13b2eecebc9f) - Founder advice on legal requirements and lawyer necessity for hardware startups.  · [#startups](Index-by-Tag#startups) [#hardware](Index-by-Tag#hardware) [#legal](Index-by-Tag#legal)
+* **B** [Forcing Functions in Software Development](https://coderefinery.wordpress.com/2020/10/21/forcing-functions-in-software-development/) - Article on forcing functions as mechanisms to surface hidden flaws and quality.  · [#software-eng](Index-by-Tag#software-eng) [#quality](Index-by-Tag#quality) [#process](Index-by-Tag#process)
+* **B** [Descript: AI Video & Audio Text-based Editor](https://www.descript.com/) - AI-powered tool making video and audio editing as simple as editing text.  · [#video](Index-by-Tag#video) [#audio](Index-by-Tag#audio) [#ai-tools](Index-by-Tag#ai-tools) · [M](For-Maciek)
+* **C** [Apache OptaPlanner: Constraint Satisfaction Engine](https://www.optaplanner.org/) - Open-source optimization engine for solving constraint satisfaction and planning problems using declarative rules.  · [#optimization](Index-by-Tag#optimization) [#constraint-solving](Index-by-Tag#constraint-solving) [#algorithms](Index-by-Tag#algorithms)
+* **C** [Umowa Inwestycyjna: Start-up i Inwestor](http://maliszewska.eu/umowa-inwestycyjna/) - Polish blog explaining investment agreement structure for startups seeking venture funding.  · [#legal](Index-by-Tag#legal) [#contracts](Index-by-Tag#contracts) [#startups](Index-by-Tag#startups)
+* **C** [Praktyczne Porady: Jak Stworzyć Korzystną Umowę Inwestycyjną](https://mambiznes.pl/finansowanie/szukam-inwestora/poradniki-szukam-inwestora/praktyczne-porady-stworzyc-korzystna-umowe-inwestycyjna-74157) - Polish business guide with practical tips for creating favorable investment agreements.  · [#legal](Index-by-Tag#legal) [#contracts](Index-by-Tag#contracts) [#investment](Index-by-Tag#investment)
+* **C** [GitHub Web Components Search & Resources](https://github.com/search?q=topic%3Aweb-components+org%3Agithub&type=Repositories) - GitHub search results for web component repositories and reusable component libraries  · [#web-components](Index-by-Tag#web-components) [#javascript](Index-by-Tag#javascript)
+* **C** [IPFS, Again](https://macwright.com/2019/06/08/ipfs-again.html) - 2019 follow-up on decentralizing websites with IPFS, reviewing progress since 2017.  · [#ipfs](Index-by-Tag#ipfs) [#decentralization](Index-by-Tag#decentralization) [#web-dev](Index-by-Tag#web-dev)
+* **C** [Umowa Inwestycyjna: Co to Jest? (What Is an Investment Agreement?)](https://www.private-equity.pl/co-to-jest-umowa-inwestycyjna/) - Polish guide defining investment agreements and detailing key clauses and elements.  · [#legal](Index-by-Tag#legal) [#contracts](Index-by-Tag#contracts) [#investment](Index-by-Tag#investment)
+* **D** [Beginner's Guide to NVIDIA NeMo](https://towardsdatascience.com/beginners-guide-to-nvidia-nemo-e5512862cd8e) - (unverified - page not reachable)  · [#nlp](Index-by-Tag#nlp) [#speech-recognition](Index-by-Tag#speech-recognition) · `dead`
+* **D** [Build Your Own Artificial Neural Network](http://nautil.us/blog/build-your-own-artificial-neural-network-its-easy) - (unverified - page not reachable)  · [#neural-networks](Index-by-Tag#neural-networks) [#ml](Index-by-Tag#ml) · [archived](https://web.archive.org/web/20211124131348/https://nautil.us/blog/build-your-own-artificial-neural-network-its-easy)
+* **D** [From Airtable to $9.2k Side Income](https://www.swipe.page/p/from-an-airtable-to-10k-in-side-income) - (unverified - page not reachable)  · [#side-projects](Index-by-Tag#side-projects) [#business](Index-by-Tag#business)
+* **D** [Invert, Always Invert - Avoid Failure To Succeed](https://butwhatfor.substack.com/p/invert-always-invert-avoid-failure) - (unverified - page not reachable)  · [#decision-making](Index-by-Tag#decision-making) [#inversion](Index-by-Tag#inversion) [#strategy](Index-by-Tag#strategy) · [archived](https://web.archive.org/web/20251015210138/https://butwhatfor.substack.com/p/invert-always-invert-avoid-failure)
+* **D** [MBA Case Studies for BBM Students](https://sites.google.com/site/vipinmks/case-studies-for-bbm-mba-students) - (unverified - page not reachable)  · [#case-studies](Index-by-Tag#case-studies) [#mba](Index-by-Tag#mba) [#business](Index-by-Tag#business)
+* **D** [Swipe: SaaS Conversion Optimizer](https://www.swipe.page/) - (unverified - page not reachable)  · [#saas](Index-by-Tag#saas) [#conversion](Index-by-Tag#conversion) [#marketing](Index-by-Tag#marketing)
+* **D** [Web Audio API: Audio Visualizations](https://dwayne.xyz/post/audio-visualizations-web-audio-api) - (unverified - page not reachable)  · [#web-audio](Index-by-Tag#web-audio) [#visualization](Index-by-Tag#visualization) · [archived](https://web.archive.org/web/20260413055531/https://dwayne.xyz/post/audio-visualizations-web-audio-api)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **B** [Choosing a Hardware Sequencer: Feature Comparison](https://www.gearslutz.com/board/electronic-music-instruments-and-electronic-music-production/1264635-trying-pick-hardware-sequencer-sort-maddening-2.html) - Gearslutz forum comparing hardware sequencers by I/O, quality, sound options, portability, and recording resolution.  · [#sequencers](Index-by-Tag#sequencers) [#hardware](Index-by-Tag#hardware) [#gear](Index-by-Tag#gear) · [M](For-Maciek)
+* **B** [Open Source Tools & Data for Music Source Separation](https://source-separation.github.io/tutorial/landing.html) - Tutorial and tools for isolating individual instruments and vocals from mixed audio using machine learning methods.  · [#audio-processing](Index-by-Tag#audio-processing) [#ml](Index-by-Tag#ml) [#music-production](Index-by-Tag#music-production) · [M](For-Maciek)
+* **B** [Musical Note Frequency Calculator](https://www.translatorscafe.com/unit-converter/en-US/calculator/note-frequency/) - Online tool converting musical notes to frequencies and wavelengths for synthesis work.  · [#music-theory](Index-by-Tag#music-theory) [#frequency](Index-by-Tag#frequency) [#synthesis](Index-by-Tag#synthesis) · [M](For-Maciek)
+* **C** [Creative Sequencer Recommendations for Electronic Music](https://www.elektronauts.com/t/creative-sequencer/69770) - Forum discussion exploring sequencers with generative and creative features beyond traditional piano-roll interfaces.  · [#sequencers](Index-by-Tag#sequencers) [#generative](Index-by-Tag#generative) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **C** [iOS Sequencer Apps Close to NDLR Functionality](https://forum.audiob.us/discussion/35160/is-there-an-ios-sequencer-app-that-comes-close-to-what-ndlr-does) - Forum discussion exploring iPad and iPhone sequencer apps that emulate NDLR's creative sequencing capabilities.  · [#sequencers](Index-by-Tag#sequencers) [#ios](Index-by-Tag#ios) [#music-apps](Index-by-Tag#music-apps) · [M](For-Maciek)
+* **C** [Software Equivalent to NDLR for Synth Sequencing](https://www.reddit.com/r/synthesizers/comments/e9z4u4/software_equivalent_to_the_ndlr_for_sequencing/) - Discussion of software sequencers comparable to NDLR hardware sequencer for creative music production.  · [#sequencers](Index-by-Tag#sequencers) [#synths](Index-by-Tag#synths) [#gear](Index-by-Tag#gear) · [M](For-Maciek)
+* **D** [Human Comparator Recursive Machine PCB Set and Frame](https://synthcube.com/cart/human-comparator-recursive-machine-pcb-set-and-frame) - (unverified - page not reachable)  · [#synth](Index-by-Tag#synth) [#pcb](Index-by-Tag#pcb) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek) · [archived](https://web.archive.org/web/20241012151755/https://synthcube.com/cart/human-comparator-recursive-machine-pcb-set-and-frame)
+* **D** [MusicNet](https://homes.cs.washington.edu/~thickstn/musicnet.html) - (unverified - page not reachable)  · [#music](Index-by-Tag#music) [#datasets](Index-by-Tag#datasets) [#ml](Index-by-Tag#ml) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [DefeXtiles: 3D-Printed Flexible Textiles](https://www.media.mit.edu/projects/defextiles/overview/) - MIT Media Lab research on 3D-printing woven-like textiles using standard 3D printer underextrusion  · [#3d-printing](Index-by-Tag#3d-printing) [#textiles](Index-by-Tag#textiles) · [M](For-Maciek)
+* **B** [3D-Printed Miniature Magnetic Pump](https://news.mit.edu/2020/3d-printing-miniature-magnetic-pump-0909) - MIT research demonstrating monolithic 3D-printing of magnetic multi-material miniature pump  · [#3d-printing](Index-by-Tag#3d-printing) [#research](Index-by-Tag#research) · [M](For-Maciek)
+* **B** [Blokdots: Visual Programming for Hardware](https://blokdots.com/) - No-code tool for building interactive hardware prototypes using block-based programming.  · [#hardware](Index-by-Tag#hardware) [#maker](Index-by-Tag#maker) [#no-code](Index-by-Tag#no-code) · [M](For-Maciek)
+* **B** [Elephant Toothpaste: Foamy Fountain Experiment](https://sciencebob.com/fantastic-foamy-fountain/) - Step-by-step instructions for performing the elephant toothpaste foam experiment at home  · [#chemistry](Index-by-Tag#chemistry) [#demo](Index-by-Tag#demo) · [M](For-Maciek)
+* **B** [How to Make (Almost) Anything - MIT FAB](http://fab.cba.mit.edu/classes/863.19/) - MIT Fab Academy course on digital fabrication, design, and prototyping across materials  · [#fabrication](Index-by-Tag#fabrication) [#maker-course](Index-by-Tag#maker-course) · [M](For-Maciek)
+* **B** [DASUNG Paperlike E-ink Monitor](https://dasung-tech.myshopify.com/products/dasung-e-ink-paperlike-hd-front-light-and-touch-13-3-monitor?variant=34835004850333) - 13.3-inch e-ink display monitor with front-light and touch for eye-friendly computing.  · [#hardware](Index-by-Tag#hardware) [#display](Index-by-Tag#display) [#eye-health](Index-by-Tag#eye-health) · [M](For-Maciek)
+* **B** [Introducing SparkFun À La Carte](https://www.sparkfun.com/news/3422) - Point-and-click tool for designing and ordering custom populated PCBs from SparkFun.  · [#pcb](Index-by-Tag#pcb) [#electronics](Index-by-Tag#electronics) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [WS2812B and WS2813 - Tasmota LED Control](https://tasmota.github.io/docs/WS2812B-and-WS2813/) - Documentation for controlling addressable RGB LED strips with Tasmota firmware.  · [#leds](Index-by-Tag#leds) [#maker](Index-by-Tag#maker) [#firmware](Index-by-Tag#firmware) · [M](For-Maciek)
+* **B** [Running Way More LED Strips On A Raspberry Pi With DMA](https://hackaday.com/2020/10/12/running-way-more-led-strips-on-a-raspberry-pi-with-dma/) - Technical guide to driving many addressable LEDs efficiently on Raspberry Pi.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#leds](Index-by-Tag#leds) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **C** [Fooling Around with Foveated Rendering](https://www.peterstefek.me/focused-render.html) - Interactive exploration of foveated rendering (high-res focus tracking) techniques using WebGL and Shadertoy.  · [#graphics](Index-by-Tag#graphics) [#webgl](Index-by-Tag#webgl) [#rendering](Index-by-Tag#rendering) · [M](For-Maciek)
+* **C** [Devil's Toothpaste Chemistry Demo](https://www.reddit.com/r/chemistry/comments/iwh6je/devils_toothpaste_mark_rober/) - Reddit discussion of elephant toothpaste foam reaction and chemistry behind the explosion  · [#chemistry](Index-by-Tag#chemistry) [#demo](Index-by-Tag#demo) · [M](For-Maciek)
+* **C** [Reinventing the Greenhouse](https://www.lowtechmagazine.com/2015/12/reinventing-the-greenhouse.html) - Design principles for passive solar greenhouses that retain warmth without full glazing.  · [#diy](Index-by-Tag#diy) [#sustainability](Index-by-Tag#sustainability) [#agriculture](Index-by-Tag#agriculture) · [M](For-Maciek)
+* **C** [PaperBack: A Desktop E-Paper Monitor](https://hackaday.io/project/21607/logs?sort=oldest) - DIY e-paper monitor project using VGA or ESP32 connection for alternative displays.  · [#epaper](Index-by-Tag#epaper) [#diy](Index-by-Tag#diy) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **C** [Cotton Candy Foamy Explosion Demo](https://twitter.com/semestasains/status/1136802522624999424?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1136802522624999424%7Ctwgr%5Eshare_3&ref_url=https%3A%2F%2Fwww.livescience.com%2F65793-cotton-candy-explosion-explained.html) - Twitter post demonstrating elephant toothpaste chemistry foam explosion reaction  · [#chemistry](Index-by-Tag#chemistry) [#demo](Index-by-Tag#demo) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Farming Systems Trial](https://rodaleinstitute.org/science/farming-systems-trial/) - America's longest-running 30-year organic versus conventional agriculture comparison study.  · [#agriculture](Index-by-Tag#agriculture) [#organic](Index-by-Tag#organic) [#sustainability](Index-by-Tag#sustainability)
+* **B** [What Sharks Can Teach Us About Survivorship Bias](https://fs.blog/2020/10/sharks-survivorship-bias/) - Explanation of survivorship bias using shark attacks to show reality distortion.  · [#logic](Index-by-Tag#logic) [#bias](Index-by-Tag#bias) [#critical-thinking](Index-by-Tag#critical-thinking)
+* **C** [The Earth Is Pulsating Every 26 Seconds, and Seismologists Don't Agree Why](https://www.discovermagazine.com/environment/the-earth-is-pulsating-every-26-seconds-and-seismologists-dont-agree-why) - Article exploring mysterious 26-second Earth oscillations that geoscientists cannot fully explain.  · [#earth-science](Index-by-Tag#earth-science) [#seismology](Index-by-Tag#seismology) [#natural-phenomena](Index-by-Tag#natural-phenomena)
+* **C** [Teaching Isn't About Managing Behavior](https://www.theatlantic.com/education/archive/2020/07/reality-pedagogy-teaching-form-protest/614554/) - Essay on Reality Pedagogy, positioning teaching as protest while reaching students authentically.  · [#education](Index-by-Tag#education) [#teaching](Index-by-Tag#teaching) [#pedagogy](Index-by-Tag#pedagogy)
+* **C** [Intermittent Fasting & Metabolic Syndrome Study](https://pubmed.ncbi.nlm.nih.gov/33110154/) - PubMed research on dawn-to-sunset fasting effects on metabolism and anticancer response  · [#health](Index-by-Tag#health) [#fasting](Index-by-Tag#fasting)
+* **C** [Appearances vs Experiences: What Really Makes Us Happy](https://fs.blog/2020/07/appearances-vs-experiences/) - Article exploring how we confuse appearances with actual experiences and happiness.  · [#happiness](Index-by-Tag#happiness) [#psychology](Index-by-Tag#psychology) [#life-design](Index-by-Tag#life-design)
+* **C** [Niedroga Drukarka do Domu (Affordable Home Printer Guide)](https://www.mobimaniak.pl/312024/jaka-drukarka-poradnik/) - Polish guide to selecting budget-friendly home printers with practical buying tips.  · [#hardware](Index-by-Tag#hardware) [#home](Index-by-Tag#home) [#shopping](Index-by-Tag#shopping)
+* **D** [Fractal Learning](https://reisub0.github.io/fractal-learning.html) - (unverified - page not reachable)  · [#learning](Index-by-Tag#learning) [#reference](Index-by-Tag#reference) · [archived](https://web.archive.org/web/20201110180054/https://reisub0.github.io/fractal-learning.html)
+* **D** [Habits Maketh the Man (and Un-Maketh Him, Too)](https://www.butwhatfor.com/habits-maketh-the-man-and-un-maketh-him-too/) - (unverified - page not reachable)  · [#habits](Index-by-Tag#habits) [#self-improvement](Index-by-Tag#self-improvement) [#behavior](Index-by-Tag#behavior)
+* **D** [How to X with Y](https://howtoxwithy.com/) - (unverified - page not reachable)  · [#tutorials](Index-by-Tag#tutorials) [#reference](Index-by-Tag#reference)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2020**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

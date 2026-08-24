@@ -1,87 +1,95 @@
-## [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+# Mar 2020
 
-## Worth checking:
-* [open UI Vision](https://open-ui.org/)
-* [Making Agile a Reality®](https://agileforall.com/agile-homeschool-update/)
-* [Business Name Generator](https://aidomainsearch.com/business-name-generator)
-* [The Science Behind Making Software Engineering Interviews Truly Predictive of Job Performance](https://www.qualified.io/blog/posts/truly-predictive-software-engineering-interviews)
-* [Tough Call: Handling “Difficult” Remote Conversations Like a Pro](https://www.youtube.com/watch?v=XyM8FRIO0b0)
-* [WiFiPixelController](http://chromatron.io/)
-* [Ask HN: How to self-study physics? | Hacker News](https://news.ycombinator.com/item?id=22682837)
-* [Our Essential List of Free Software for Remote Work](https://puri.sm/posts/our-essential-list-of-free-software-for-remote-work/)
-* [3 steps to add tests on existing code when you have short deadlines](https://understandlegacycode.com/blog/3-steps-to-add-tests-on-existing-code-when-you-have-short-deadlines/)
-* [ANDROID IN A BOX](https://anbox.io/)
-* [run macOS appps on linux Darling](http://darlinghq.org/)
-* [Web Skills Map](https://andreasbm.github.io/web-skills/)
-* [Learn D3: Introduction / D3 / Observable](https://observablehq.com/@d3/learn-d3)
-* [planning tool for remote teams srcclr/sapling](https://github.com/srcclr/sapling)
-* [Stanza - A Python NLP Library for Many Human Languages](https://stanfordnlp.github.io/stanza/)
-* [MVP.CSS andybrewer/mvp](https://github.com/andybrewer/mvp)
-* [cool markdown docs platform MkDocs](https://www.mkdocs.org/)
+64 links - Work 42 · Music 6 · Fun 8 · Life 8
 
-* [A directory of verified programs that offer grants + funding towards side projects/startups sakofchit
-/
-fund-my-project](https://github.com/sakofchit/fund-my-project)
-* [A directory of verified programs that offer grants sakofchit
-/
-fund-my-project](https://github.com/sakofchit/fund-my-project)
-* [Breathing and Exercise: Strength Training for Your Diaphragm](https://www.pennmedicine.org/updates/blogs/musculoskeletal-and-rheumatology/2018/october/breathing-exercises)
-* [A boilerplate for emergency information websites maxboeck
-/
-emergency-site](https://github.com/maxboeck/emergency-site)
-* [The Top Idea in Your Mind](http://www.paulgraham.com/top.html)
-* [Build stuff!](https://why.degree/motivation/)
-* [CQRS](https://martinfowler.com/bliki/CQRS.html)
-* **[things you can do with a browser luruke
-/
-browser-2020](https://github.com/luruke/browser-2020)**
-* [The Tyk Side Project Fund](https://tyk.io/fund/)
-* [Illustrated jq tutorial](https://mosermichael.github.io/jq-illustrated/dir/content.html)
-* [Announcing GraphQLize Alpha](https://www.graphqlize.org/blog/announcing-graphqlize-alpha/)
-* **[When to Copy Ideas, When to Steal Ideas](https://davnicwil.com/when-to-copy-ideas-when-to-steal-ideas/)**
-### * **[10x more seamless than Zoom](https://remotehour.co/)**
-* [A set of over 300 free MIT-licensed high-quality SVG icons for you to use in your web projects.  tabler/tabler-icons](https://github.com/tabler/tabler-icons)
-* [Helm is an app that gamifies stress/anxiety/depression management in an actionable manner to provide relief chuabingquan/helm](https://github.com/chuabingquan/helm)
-* [multi protocol IR library arduino](http://www.righto.com/2009/08/multi-protocol-infrared-remote-library.html)
-* [How I recorded an album on my own, in my room](https://medium.com/@rodrigo.m.mesquita/what-i-learned-recording-an-alternative-album-on-my-own-in-my-room-c440b8201c9)[[cool stuff]] [[music making]]
-* [the-future-of-design-tools Motion Blog](https://www.getmotion.io/blog/the-future-of-design-tools/)
-* [Series: Vive La Vida Bluetooth			](https://littlegreenviper.com/series/bluetooth/)
-* [CVBoard: new way to play with modular synths](https://www.element14.com/community/community/project14/backtoanalog/blog/2018/12/03/cvboard-new-way-to-play-with-modular-synths)[[electronics]]
-* [Arduino Control Voltage: CVBoard](https://www.artislab.it/en/arduino-control-voltage-cvboard/)[[electronics]]
-* [Sharp GP2Y0A02YK0F Analog Distance Sensor 20-150cm](https://www.pololu.com/product/1137) [[electronics]]
-* [Open Impulse](http://www.openimpulse.com/blog/products-page/product-category/hb100-microwave-sensor-module/) [[electronics]]
-* [Frequency to voltage converter](http://www.circuitstoday.com/frequency-to-voltage-converter) [[electronics]]
-* [Route. Schedule. Plan. Assign. Pack. Solve. OR-Tools](https://developers.google.com/optimization)
-* [Face Recognition Attendance System https://whoiscomingto.party natsu90/whoiscomingto.party](https://github.com/natsu90/whoiscomingto.party)
-* [norns shield](https://market.monome.org/collections/primary/products/norns-shield)
-* [Category: Aquaponics](https://www.arwenvaughan.com/category/aquaponics/)
-* [PlantText Video Tutorial](https://www.planttext.com/)
-* [Text to UML tools – Fastest way to create your models](https://modeling-languages.com/text-uml-tools-complete-list/)
-* [Curated list of UML tools – 2019 edition](https://modeling-languages.com/uml-tools/#textual)
-* [Chart Mage – Fast drawing of UML sequence diagrams with textual autocomplete](https://modeling-languages.com/chart-mage-uml-sequence-diagrams-textual-autocomplete/)
-* [MessagePack like json, but fast and small](https://msgpack.org/)
-* [THE CORE TEAM
-THE ECONOMY BOOK](https://core-econ.org/the-economy/index.html)
-* [Superimposer — combine presentation videos with slides jonhoo
-/
-superimposer](https://github.com/jonhoo/superimposer)
-* [Equipping a home office for your new remote job](https://medium.com/@colindean/equipping-a-home-office-for-your-new-remote-job-f5ef25c34f8d)
-* [Lagrangian Neural Networks](https://greydanus.github.io/2020/03/10/lagrangian-nns/)
-* [Accessibility links](https://www.bbc.com/worklife/article/20200306-the-surprising-truth-about-finding-your-passion-at-work)
-* [Peacetime CEO/Wartime CEO](https://a16z.com/2011/04/14/peacetime-ceowartime-ceo-2/)
-* [EventBuilder's webinar and events strategies, skills, and tools](https://www.eventbuilder.rocks/blog/10-tactics-for-better-interaction-when-the-webinar-audience-is-listen-only)
-* [The future of work requires a return to apprenticeships](https://www.weforum.org/agenda/2019/12/apprenticeships-future-work-4ir-training-reskilling)
-* [RedwoodJS](https://redwoodjs.com/)
-* [EvgenyKashin
-/
-stylegan2-distillation](https://github.com/EvgenyKashin/stylegan2-distillation) [[AI]]
-* [GitLab's Guide to All-Remote](https://about.gitlab.com/company/culture/all-remote/guide/)
-* [how to sell to 20m software developers with amazing onboarding experience](https://blog.garrytan.com/masterclass-with-algolia-how-to-capture-the-heart-of-20m-software-developers)
-* [akinomyoga
-/
-cxxmatrix](https://github.com/akinomyoga/cxxmatrix)
-* [aforensics/HiddenVM](https://github.com/aforensics/HiddenVM)
-* [TONE.JS CORE](https://tonejs.github.io/docs/13.8.25/AMOscillator) [[JS]] [[AUDIO]]
-* [The Illustrated Self-Supervised Learning](https://amitness.com/2020/02/illustrated-self-supervised-learning/)
-* [Little known features of iTerm2](https://banga.github.io/blog/2020/03/02/little-known-features-of-iterm2.html)
-* monotron http://picsynth.000space.com/monotron/index.html?i=1
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Fund My Project - Startup Grants Directory](https://github.com/sakofchit/fund-my-project) - Comprehensive directory of verified grant programs and funding opportunities for side projects.  · [#funding](Index-by-Tag#funding) [#grants](Index-by-Tag#grants) · [M](For-Maciek)
+* **B** [Browser 2020 - What's Possible in Modern Browsers](https://github.com/luruke/browser-2020) - Repository showcasing modern browser capabilities, APIs, and web technologies developers can leverage today.  · [#browser](Index-by-Tag#browser) [#webtech](Index-by-Tag#webtech) · [M](For-Maciek)
+* **B** [Stanza - Python NLP Library for Multiple Languages](https://stanfordnlp.github.io/stanza/) - Python natural language processing toolkit providing accurate multilingual text analysis and annotation.  · [#nlp](Index-by-Tag#nlp) [#python](Index-by-Tag#python) · [M](For-Maciek)
+* **B** [MkDocs - Markdown Documentation Generator](https://www.mkdocs.org/) - Python tool for building and publishing professional project documentation from Markdown source files.  · [#documentation](Index-by-Tag#documentation) [#tools](Index-by-Tag#tools) · [M](For-Maciek)
+* **B** [The Science Behind Predictive Software Engineering Interviews](https://www.qualified.io/blog/posts/truly-predictive-software-engineering-interviews) - Research-backed guide to building hiring processes that accurately predict engineer job performance.  · [#hiring](Index-by-Tag#hiring) [#research](Index-by-Tag#research)
+* **B** [Web Skills - Developer Roadmap Visualization](https://andreasbm.github.io/web-skills/) - Interactive visual roadmap of competencies and technologies web developers should learn and master.  · [#learning](Index-by-Tag#learning) [#webdev](Index-by-Tag#webdev) · [M](For-Maciek)
+* **B** [Illustrated jq tutorial](https://mosermichael.github.io/jq-illustrated/dir/content.html) - Visual guide to jq, the JSON query language with pipe-based composition for data transformation.  · [#json](Index-by-Tag#json) [#cli-tools](Index-by-Tag#cli-tools) [#tutorials](Index-by-Tag#tutorials)
+* **B** [StyleGAN2 model distillation research](https://github.com/EvgenyKashin/stylegan2-distillation) - Implementation of knowledge distillation techniques for compressing StyleGAN2 generative models.  · [#generative-models](Index-by-Tag#generative-models) [#machine-learning](Index-by-Tag#machine-learning) [#ai](Index-by-Tag#ai)
+* **B** [CQRS - Command Query Responsibility Segregation](https://martinfowler.com/bliki/CQRS.html) - Martin Fowler's explanation of CQRS architecture pattern separating read and write operations.  · [#architecture](Index-by-Tag#architecture) [#patterns](Index-by-Tag#patterns) · [M](For-Maciek)
+* **B** [Google OR-Tools: Operations Research](https://developers.google.com/optimization) - Comprehensive optimization library for constraint programming, routing, scheduling algorithms.  · [#algorithms](Index-by-Tag#algorithms) [#optimization](Index-by-Tag#optimization) [#open-source](Index-by-Tag#open-source)
+* **B** [Learn D3: Introduction](https://observablehq.com/@d3/learn-d3) - Official introduction and tutorial series for D3.js data visualization library on Observable.  · [#visualization](Index-by-Tag#visualization) [#d3js](Index-by-Tag#d3js)
+* **B** [RedwoodJS: full-stack React framework](https://redwoodjs.com/) - Modern JavaScript framework combining React frontend, Node.js backend, Cloudflare deployment.  · [#javascript](Index-by-Tag#javascript) [#frameworks](Index-by-Tag#frameworks) [#fullstack](Index-by-Tag#fullstack)
+* **B** [Little-known iTerm2 features](https://banga.github.io/blog/2020/03/02/little-known-features-of-iterm2.html) - Blog post revealing hidden productivity tricks and configuration options in iTerm2 terminal.  · [#terminal](Index-by-Tag#terminal) [#macos](Index-by-Tag#macos) [#productivity](Index-by-Tag#productivity)
+* **B** [Tabler Icons](https://github.com/tabler/tabler-icons) - 6100+ free MIT-licensed SVG icons for web projects with consistent design and customization.  · [#icons](Index-by-Tag#icons) [#design-tools](Index-by-Tag#design-tools) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **B** [Illustrated self-supervised learning](https://amitness.com/2020/02/illustrated-self-supervised-learning/) - Visual guide to self-supervised learning methods for training visual representation models.  · [#machine-learning](Index-by-Tag#machine-learning) [#self-supervised-learning](Index-by-Tag#self-supervised-learning) [#ai](Index-by-Tag#ai)
+* **B** [Selling to 20M software developers](https://blog.garrytan.com/masterclass-with-algolia-how-to-capture-the-heart-of-20m-software-developers) - Masterclass on developer product marketing and onboarding strategy from Algolia executives.  · [#sales](Index-by-Tag#sales) [#developer-marketing](Index-by-Tag#developer-marketing) [#strategy](Index-by-Tag#strategy)
+* **B** [Why You Should Build Personal Projects Beyond Your Degree](https://why.degree/motivation/) - Essay arguing independent projects and portfolio work matter more than formal CS education.  · [#career](Index-by-Tag#career) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **B** [GitLab's guide to all-remote work](https://about.gitlab.com/company/culture/all-remote/guide/) - Comprehensive handbook covering practices, culture, and tools for fully distributed teams.  · [#remote-work](Index-by-Tag#remote-work) [#culture](Index-by-Tag#culture) [#productivity](Index-by-Tag#productivity)
+* **B** [Lagrangian Neural Networks](https://greydanus.github.io/2020/03/10/lagrangian-nns/) - Blog post on physics-informed neural networks leveraging symmetries and conservation laws.  · [#neural-networks](Index-by-Tag#neural-networks) [#physics-ml](Index-by-Tag#physics-ml) [#research](Index-by-Tag#research)
+* **B** [PlantText: Online PlantUML editor](https://www.planttext.com/) - Browser-based editor for creating UML diagrams via PlantUML syntax without installation.  · [#uml](Index-by-Tag#uml) [#diagrams](Index-by-Tag#diagrams) [#plantuml](Index-by-Tag#plantuml)
+* **B** [Writing an SDK with Core Bluetooth](https://littlegreenviper.com/series/bluetooth/) - Comprehensive 24-part tutorial on iOS Bluetooth SDK development with practical examples.  · [#bluetooth](Index-by-Tag#bluetooth) [#ios](Index-by-Tag#ios) [#sdk](Index-by-Tag#sdk) · [M](For-Maciek)
+* **B** [MessagePack: compact binary serialization](https://msgpack.org/) - Efficient data serialization format faster and smaller than JSON for binary protocols.  · [#serialization](Index-by-Tag#serialization) [#data-formats](Index-by-Tag#data-formats) [#protocols](Index-by-Tag#protocols)
+* **B** [3 Steps to Add Tests to Existing Code Under Time Pressure](https://understandlegacycode.com/blog/3-steps-to-add-tests-on-existing-code-when-you-have-short-deadlines/) - Practical guide for adding test coverage to legacy code when facing tight deadlines.  · [#testing](Index-by-Tag#testing) [#legacy-code](Index-by-Tag#legacy-code) · [M](For-Maciek)
+* **B** [Superimposer: video + slides compositor](https://github.com/jonhoo/superimposer) - Tool to overlay slides onto presentation video recordings for polished online talks.  · [#presentations](Index-by-Tag#presentations) [#video](Index-by-Tag#video) [#tools](Index-by-Tag#tools) · [M](For-Maciek)
+* **B** [Open UI - W3C Component Standards Initiative](https://open-ui.org/) - W3C standards community group for styling and extending built-in web UI components.  · [#web-standards](Index-by-Tag#web-standards) [#ui-design](Index-by-Tag#ui-design) · [M](For-Maciek)
+* **B** [UML tools: curated selection 2019](https://modeling-languages.com/uml-tools/#textual) - Directory of free and commercial UML diagramming tools with filtering by platform.  · [#uml](Index-by-Tag#uml) [#diagrams](Index-by-Tag#diagrams) [#reference](Index-by-Tag#reference)
+* **B** [The Top Idea in Your Mind](http://www.paulgraham.com/top.html) - Paul Graham essay on the importance of main focus and mental priority management.  · [#startup](Index-by-Tag#startup) [#thinking](Index-by-Tag#thinking)
+* **B** [Text to UML tools: comprehensive guide](https://modeling-languages.com/text-uml-tools-complete-list/) - Curated comparison of text-based diagram-as-code tools for UML and modeling.  · [#uml](Index-by-Tag#uml) [#diagrams](Index-by-Tag#diagrams) [#reference](Index-by-Tag#reference)
+* **C** [MVP.css - Minimalist CSS Framework](https://github.com/andybrewer/mvp) - Lightweight classless CSS stylesheet providing professional styling for HTML elements without custom classes.  · [#css](Index-by-Tag#css) [#tools](Index-by-Tag#tools) · [M](For-Maciek)
+* **C** [Tough Call: Handling Difficult Remote Conversations](https://www.youtube.com/watch?v=XyM8FRIO0b0) - Video guide for managing challenging conversations and difficult discussions in remote team environments.  · [#communication](Index-by-Tag#communication) [#soft-skills](Index-by-Tag#soft-skills)
+* **C** [Emergency Site - Crisis Information Website Template](https://github.com/maxboeck/emergency-site) - HTML boilerplate template for quickly building emergency information and crisis communication websites.  · [#templates](Index-by-Tag#templates) [#web](Index-by-Tag#web)
+* **C** [AI Domain Search - Business Name Generator](https://aidomainsearch.com/business-name-generator) - AI-powered tool for generating unique business names and automatically checking domain availability.  · [#tools](Index-by-Tag#tools) [#naming](Index-by-Tag#naming)
+* **C** [Sapling - Planning Tool for Remote Teams](https://github.com/srcclr/sapling) - Open-source project management and planning tool designed for remote and distributed teams.  · [#tools](Index-by-Tag#tools) [#collaboration](Index-by-Tag#collaboration)
+* **C** [Future of work: return to apprenticeship](https://www.weforum.org/agenda/2019/12/apprenticeships-future-work-4ir-training-reskilling) - WEF article on reskilling and training for Fourth Industrial Revolution job transitions.  · [#training](Index-by-Tag#training) [#education](Index-by-Tag#education) [#career](Index-by-Tag#career)
+* **C** [Face Recognition Attendance System](https://github.com/natsu90/whoiscomingto.party) - Simple computer vision system using face recognition for automated attendance tracking.  · [#face-recognition](Index-by-Tag#face-recognition) [#computer-vision](Index-by-Tag#computer-vision) [#python](Index-by-Tag#python)
+* **C** [GraphQLize Alpha announcement](https://www.graphqlize.org/blog/announcing-graphqlize-alpha/) - Announcement of GraphQLize, a tool for automatic GraphQL API generation from databases.  · [#graphql](Index-by-Tag#graphql) [#databases](Index-by-Tag#databases) [#tools](Index-by-Tag#tools) · [archived](https://web.archive.org/web/20250321024709/https://graphqlize.org/blog/announcing-graphqlize-alpha/)
+* **C** [Chart Mage: textual sequence diagrams](https://modeling-languages.com/chart-mage-uml-sequence-diagrams-textual-autocomplete/) - Fast web-based UML sequence diagram editor with intelligent autocomplete suggestions.  · [#uml](Index-by-Tag#uml) [#sequence-diagrams](Index-by-Tag#sequence-diagrams) [#tools](Index-by-Tag#tools)
+* **C** [Free Software for Remote Work - Purism's List](https://puri.sm/posts/our-essential-list-of-free-software-for-remote-work/) - Curated list of free and open-source software tools suitable for remote work.  · [#tools](Index-by-Tag#tools) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **D** [Peacetime CEO/Wartime CEO](https://a16z.com/2011/04/14/peacetime-ceowartime-ceo-2/) - (unverified - page not reachable)  · [#leadership](Index-by-Tag#leadership) [#business](Index-by-Tag#business) [#strategy](Index-by-Tag#strategy) · [archived](https://web.archive.org/web/20211102071621/https://a16z.com/2011/04/14/peacetime-ceowartime-ceo-2/)
+* **D** [Tactics for engaging webinar audiences](https://www.eventbuilder.rocks/blog/10-tactics-for-better-interaction-when-the-webinar-audience-is-listen-only) - (unverified - page not reachable)  · [#events](Index-by-Tag#events) [#webinars](Index-by-Tag#webinars) [#speaking](Index-by-Tag#speaking) · `dead`
+* **D** [The future of design tools](https://www.getmotion.io/blog/the-future-of-design-tools/) - (unverified - page not reachable)  · [#design-tools](Index-by-Tag#design-tools)
+* **D** [The Tyk Side Project Fund](https://tyk.io/fund/) - (unverified - page not reachable)  · [#funding](Index-by-Tag#funding) [#grants](Index-by-Tag#grants) · [archived](https://web.archive.org/web/20251114233944/https://tyk.io/fund/)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **B** [Chromatron - WiFi LED Pixel Controller](http://chromatron.io/) - WiFi-controlled LED pixel controller for audio reactive lighting and music visualization effects.  · [#music-tech](Index-by-Tag#music-tech) [#hardware](Index-by-Tag#hardware) [#controllers](Index-by-Tag#controllers) · [M](For-Maciek)
+* **B** [Arduino Control Voltage CVBoard](https://www.artislab.it/en/arduino-control-voltage-cvboard/) - DIY Arduino-based control voltage signal generator for modulating modular synth parameters.  · [#modular-synths](Index-by-Tag#modular-synths) [#arduino](Index-by-Tag#arduino) [#cv](Index-by-Tag#cv) · [M](For-Maciek)
+* **B** [Tone.js AMOscillator documentation](https://tonejs.github.io/docs/13.8.25/AMOscillator) - Web Audio API synthesizer module with amplitude modulation oscillator for music generation.  · [#web-audio](Index-by-Tag#web-audio) [#synthesis](Index-by-Tag#synthesis) [#music-tech](Index-by-Tag#music-tech) · [M](For-Maciek)
+* **B** [Recording an album alone in my room](https://medium.com/@rodrigo.m.mesquita/what-i-learned-recording-an-alternative-album-on-my-own-in-my-room-c440b8201c9) - Detailed guide to independent album recording, production, and release from home studio.  · [#music-production](Index-by-Tag#music-production) [#diy-recording](Index-by-Tag#diy-recording) [#home-studio](Index-by-Tag#home-studio) · [M](For-Maciek)
+* **C** [Picsynth Monotron synthesizer](http://picsynth.000space.com/monotron/index.html?i=1) - Interactive web-based synthesizer accurately emulating the Korg Monotron analog synth characteristics.  · [#synth](Index-by-Tag#synth) [#web-audio](Index-by-Tag#web-audio) [#music-tech](Index-by-Tag#music-tech) · [M](For-Maciek)
+* **D** [CVBoard: Control Voltage for modular synths](https://www.element14.com/community/community/project14/backtoanalog/blog/2018/12/03/cvboard-new-way-to-play-with-modular-synths) - (unverified - page not reachable)  · [#modular-synths](Index-by-Tag#modular-synths) [#cv](Index-by-Tag#cv) [#diy-hardware](Index-by-Tag#diy-hardware) · [M](For-Maciek) · [archived](https://web.archive.org/web/20200927143527/https://www.element14.com/community/community/project14/backtoanalog/blog/2018/12/03/cvboard-new-way-to-play-with-modular-synths)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [Multi-protocol IR library for Arduino](http://www.righto.com/2009/08/multi-protocol-infrared-remote-library.html) - Infrared remote control library supporting multiple protocols for Arduino electronics projects.  · [#arduino](Index-by-Tag#arduino) [#electronics](Index-by-Tag#electronics) [#ir-remote](Index-by-Tag#ir-remote) · [M](For-Maciek)
+* **B** [Sharp GP2Y0A02YK0F distance sensor](https://www.pololu.com/product/1137) - Long-range analog distance sensor (20–150cm) ideal for robotics and Arduino projects.  · [#sensors](Index-by-Tag#sensors) [#electronics](Index-by-Tag#electronics) [#arduino](Index-by-Tag#arduino) · [M](For-Maciek)
+* **B** [Frequency to voltage converter circuit](http://www.circuitstoday.com/frequency-to-voltage-converter) - Analog circuit design using TC9400 IC for converting frequency signals to voltage.  · [#electronics](Index-by-Tag#electronics) [#circuits](Index-by-Tag#circuits) [#analog](Index-by-Tag#analog) · [M](For-Maciek)
+* **C** [Darling - Run macOS Applications on Linux](http://darlinghq.org/) - macOS translation layer enabling macOS software and applications to run on Linux systems.  · [#emulation](Index-by-Tag#emulation) [#cross-platform](Index-by-Tag#cross-platform) · [M](For-Maciek)
+* **C** [HB100 Microwave Sensor Module](http://www.openimpulse.com/blog/products-page/product-category/hb100-microwave-sensor-module/) - Microwave-based motion sensor module for detecting movement and presence in electronics.  · [#sensors](Index-by-Tag#sensors) [#electronics](Index-by-Tag#electronics) [#modules](Index-by-Tag#modules) · [M](For-Maciek)
+* **C** [HiddenVM: leave no OS trace](https://github.com/aforensics/HiddenVM) - System utility for running a desktop OS without persistent traces or forensic artifacts.  · [#security](Index-by-Tag#security) [#privacy](Index-by-Tag#privacy) [#systems](Index-by-Tag#systems) · [M](For-Maciek)
+* **C** [cxxmatrix: Matrix rain in terminals](https://github.com/akinomyoga/cxxmatrix) - Terminal art tool recreating Matrix effects using C++ (rain, banners, Conway's Game).  · [#terminal](Index-by-Tag#terminal) [#cpp](Index-by-Tag#cpp) [#retro-computing](Index-by-Tag#retro-computing) · [M](For-Maciek)
+* **C** [Anbox - Android in a Box](https://anbox.io/) - Android emulation layer allowing Android apps to run natively on Linux systems.  · [#emulation](Index-by-Tag#emulation) [#linux](Index-by-Tag#linux) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **C** [Agile Homeschool Update](https://agileforall.com/agile-homeschool-update/) - Personal case study applying agile methodology principles to homeschool curriculum planning and management.  · [#methodology](Index-by-Tag#methodology) [#education](Index-by-Tag#education)
+* **C** [Breathing Exercises: Diaphragm Strength Training](https://www.pennmedicine.org/updates/blogs/musculoskeletal-and-rheumatology/2018/october/breathing-exercises) - Medical guide to breathing exercises for diaphragm strengthening and overall respiratory system health.  · [#health](Index-by-Tag#health) [#exercise](Index-by-Tag#exercise)
+* **C** [Ask HN: How to Self-Study Physics?](https://news.ycombinator.com/item?id=22682837) - Hacker News discussion with curated recommendations for learning physics resources and study paths.  · [#learning](Index-by-Tag#learning) [#physics](Index-by-Tag#physics) · [M](For-Maciek)
+* **C** [The Economy 2.0: interactive textbook](https://core-econ.org/the-economy/index.html) - Free online textbook covering microeconomics, macroeconomics, and real-world policy fundamentals.  · [#economics](Index-by-Tag#economics) [#education](Index-by-Tag#education) [#learning](Index-by-Tag#learning)
+* **C** [Helm: gamified mental health app](https://github.com/chuabingquan/helm) - Mobile app that gamifies stress, anxiety, and depression management for actionable relief.  · [#mental-health](Index-by-Tag#mental-health) [#apps](Index-by-Tag#apps) [#wellness](Index-by-Tag#wellness)
+* **C** [Equipping a home office for remote work](https://medium.com/@colindean/equipping-a-home-office-for-your-new-remote-job-f5ef25c34f8d) - Practical guide to setting up productive home office space and equipment for remote work.  · [#remote-work](Index-by-Tag#remote-work) [#productivity](Index-by-Tag#productivity) [#home-office](Index-by-Tag#home-office) · [archived](https://web.archive.org/web/20200311233843/https://medium.com/@colindean/equipping-a-home-office-for-your-new-remote-job-f5ef25c34f8d)
+* **C** [Growth mindset and passion at work](https://www.bbc.com/worklife/article/20200306-the-surprising-truth-about-finding-your-passion-at-work) - BBC article exploring how mindset shapes career satisfaction and professional success.  · [#career](Index-by-Tag#career) [#mindset](Index-by-Tag#mindset) [#psychology](Index-by-Tag#psychology)
+* **D** [Aquaponics category](https://www.arwenvaughan.com/category/aquaponics/) - (unverified - page not reachable)  · [#aquaponics](Index-by-Tag#aquaponics) [#gardening](Index-by-Tag#gardening) · `dead`
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2020**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

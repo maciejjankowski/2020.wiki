@@ -1,79 +1,99 @@
-##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
-## Worth checking:
-* [Productivity](https://productive.fish/) [[productivity]]
-* [5 second feedback](https://critter.blog/2020/11/26/5-second-feedback/)
-* [Internet's largest collection of Online Sound Tests](https://stephanepigeon.com/websites.php)
-* [Raga and Electronics: A Brief Introduction](https://www.ableton.com/en/blog/raga-and-electronics-brief-introduction/)
-* [The Indian Drone Instrument, version 2.](https://mynoise.net/NoiseMachines/tanpuraDroneGenerator.php) [[sound]] indian drone
-* [Drones](https://mynoise.net/NoiseMachines/indianDroneGenerator.php) [[sound]] indian drone
-* [purring cat audio app](https://purrli.com/) [[sound]]
-* [wp-graphql/wp-graphql](https://github.com/wp-graphql/wp-graphql) [[wordpress]] [[graphql]]
-* [nuwave/lighthouse](https://github.com/nuwave/lighthouse) [[graphql]]
-* [unicodeveloper/laravel-hackathon-starter](https://github.com/unicodeveloper/laravel-hackathon-starter) [[hackathon]]
-* [opticdev/optic](https://github.com/opticdev/optic) APIs that Document & Test Themselves
-* [sahat/hackathon-starter](https://github.com/sahat/hackathon-starter) [[hackathon]]
-* [elit-altum/AuthExp-Express-Starter](https://github.com/elit-altum/AuthExp-Express-Starter) [[hackathon]]
-* [SaaS starter kit cedrickchee/saas-starter](https://github.com/cedrickchee/saas-starter) [[hackathon]]
-* [graphql api list APIs-guru/graphql-apis](https://github.com/APIs-guru/graphql-apis) [[graphql]]
-* [zauberware/gatsby-starter-redux-saas](https://github.com/zauberware/gatsby-starter-redux-saas) [[hackathon]]
-* [Gingernaut/microAuth](https://github.com/Gingernaut/microAuth) [[hackathon]]
-* [Introducing AutoScraper: A Smart, Fast and Lightweight Web Scraper For Python](https://medium.com/better-programming/introducing-autoscraper-a-smart-fast-and-lightweight-web-scraper-for-python-20987f52c749)
-* [web scraper autoscraper alirezamika/autoscraper](https://github.com/alirezamika/autoscraper/) [[scraping]]
-* [Joobsy - Job Listing HTML5 Template](https://wrapbootstrap.com/theme/joobsy-job-listing-html5-template-WB0X210S5)
-* [magicflow is AI powered copy machine](https://magicflow.io/showcase) [[AI]] [[marketing]]
-* [Azure Website's "Easy Authentication and Authorization" with Chris Gillum](https://azure.microsoft.com/en-us/resources/videos/azure-websites-easy-authentication-and-authorization-with-chris-gillum/)
-* [job sites india / pakistan rokonhaque/Sites](https://github.com/rokonhaque/Sites/blob/master/JOB-SITES.md)
-* [sandtr0ut/jobdeck](https://github.com/sandtr0ut/jobdeck)
-* [dsc-umass/project-matching](https://github.com/dsc-umass/project-matching)
-* [Business Videocall Advice like Clarity FM](https://turnkeyclone.com/business-videocall-advice-like-clarity-fm/)
-* [How would you re-develop Clarity's website? | Startups.com](https://www.startups.com/community/questions/2962/how-would-you-re-develop-clarity-s-website)
-* [(5) How much did it cost to build the first MVP for Clarity? - Quora](https://www.quora.com/How-much-did-it-cost-to-build-the-first-MVP-for-Clarity)
-* [The Offline First Javascript Backend](http://hood.ie/) [[backend]]
-* [GraphQL Server Specification](https://relay.dev/docs/en/graphql-server-specification) [[backend]]
-* [The Complete Application Stack](https://parseplatform.org/)  [[backend]] 
-* [Getting Started for Web](https://appwrite.io/docs/getting-started-for-web)  [[backend]] 
-* [Eloquent: Getting Started](https://laravel.com/docs/8.x/eloquent#defining-models) [[backend]] 
-* [simple website with target elements John Doe](https://john-doe.neocities.org/#home)
-* [web game engine Quick start](https://microstudio.dev/) [[web game engine]] [[game]]
-* [Engineer success with your own virtual team](https://www.peerbits.com/) [[virtual team]]
-* [photon smasher Make Music with Light!](https://www.clipsoundandmusic.uk/photonsmasher/) [[DIY]] [[electronics]]
-* [Entrepreneur Courses: The Best 31 (Free & Paid) in 2021](https://www.failory.com/blog/entrepreneur-courses)
-* [psychopy psychology experiments - Easy enough for teaching](https://www.psychopy.org/)
-* [path finding algorithm](https://nullprogram.com/blog/2020/11/24/)
-* [leetcode interview questions](https://leetcode.com/explore/interview/card/top-interview-questions-easy/) [[coding]] [[learn to code]]
-* [Learn programming while building complete applications](https://hyperskill.org/projects?track=1) [[learn to code]] [[coding]]
-* [15+ practical Python projects for beginners](https://www.codementor.io/@garethdwyer/15-practical-python-projects-with-full-walk-through-tutorials-19jfm19ymz)
-* [Use Netlify Functions and the Twitter API v2 as a CMS for your Gatsby blog](https://paulie.dev/posts/2020/11/gatsby-netlify-twitter/)
-* [timecat website recorder oct16/TimeCat](https://github.com/oct16/TimeCat)
-* [typescript performance tips microsoft/TypeScript](https://github.com/microsoft/TypeScript/wiki/Performance)
-* [geerlingguy/pi-webcam](https://github.com/geerlingguy/pi-webcam)
-* [Write Code Like You Write a Recipe](https://ahungry.com/blog/2020-11-17-Write-Code-Like-You-Write-a-Recipe.html) [[coding]]
-* [using ai to create fantastical creatures](https://ai.googleblog.com/2020/11/using-gans-to-create-fantastical.html) [[AI]]
-* [Software house. Dobre, bo w Polsce.](https://ppbit.pl/leksykon/) [[TODO]]
-* [[Kurs programowania]] - Kursy programowania, szkoły programowania
-* [ct.js game editor](https://ctjs.rocks/download/)
-* [KO2S punch out delete Korg Forums :: View topic - the New Kaossilator 2S](http://www.korgforums.com/forum/phpBB2/viewtopic.php?p=649322&sid=427f14810156f96897a7abf6f191fc26)
-* [python request stress test joshlk/many_requests](https://github.com/joshlk/many_requests)
-* [radekosmulski/aiquizzes-anki](https://github.com/radekosmulski/aiquizzes-anki) [[AI]]
-* [notion-clone](https://github.com/konstantinmuenster/notion-clone)
-* [Call Azure functions from Azure Logic Apps](https://docs.microsoft.com/en-us/azure/logic-apps/logic-apps-azure-functions)
-* [Create stateful or stateless workflows in Visual Studio Code with the Azure Logic Apps (Preview) extension](https://docs.microsoft.com/en-us/azure/logic-apps/create-stateful-stateless-workflows-visual-studio-code)
+# Nov 2020
 
-* [VC firms list](https://www.buymeacoffee.com/l/tOWosCm39) [[startup]] [[VC]] [[investment]]
-* [even more VC contacts *paid*](https://sites.google.com/projectstartups.com/vclist-online/home)
-* [Volca Sample – Unofficial Firmware](https://ranzee.com/volca-sample-unofficial-firmware/)
-* [WebGL Fluid Simulation](https://paveldogreat.github.io/WebGL-Fluid-Simulation/)
-* [cool machine learning books](http://matpalm.com/blog/cool_machine_learning_books/)
-* [linux audio effects wwmm
-/
-pulseeffects](https://github.com/wwmm/pulseeffects)
-* [AR/XR/ exokitxr
-/
-exokit](https://github.com/exokitxr/exokit)
-* [CALE Waveshare 7.5" v2 E-ink back-case by Movil - Thingiverse](https://www.thingiverse.com/thing:4126236)
-* ["waveshare epaper" 3D Models to Print - yeggi](https://www.yeggi.com/q/waveshare+epaper/)
-* [Waveshare 7.5" e-paper weather display by dimock - Thingiverse](https://www.thingiverse.com/thing:3996613)
-* [E-Paper (2.9") solar box by Skimmelsvampen - Thingiverse](https://www.thingiverse.com/thing:3012153)
-* [4.2" E-Paper Weather Station w/ ESP32 - Case by Wi_Zeus - Thingiverse](https://www.thingiverse.com/thing:2954579)
-* [Build a Collaborative Chatbot with Google Sheets and TensorFlow](https://jonathanbgn.com/nlp/2020/09/29/chatbot-universal-sentence-encoder.html)
+68 links - Work 49 · Music 8 · Fun 10 · Life 1
 
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **B** [Introducing AutoScraper web scraper](https://medium.com/better-programming/introducing-autoscraper-a-smart-fast-and-lightweight-web-scraper-for-python-20987f52c749) - Medium article introducing AutoScraper, a Python library that automates intelligent web scraping without regex.  · [#python](Index-by-Tag#python) [#web-scraping](Index-by-Tag#web-scraping) [#automation](Index-by-Tag#automation)
+* **B** [Parse Platform - open source backend](https://parseplatform.org/) - Open source backend-as-a-service platform providing database, auth, and APIs for rapid app development.  · [#backend](Index-by-Tag#backend) [#baas](Index-by-Tag#baas) [#open-source](Index-by-Tag#open-source)
+* **B** [Clarity FM clone - expert consultation platform](https://turnkeyclone.com/business-videocall-advice-like-clarity-fm/) - Turnkey SaaS template for expert consultation with video calls, paid sessions, and group conferencing.  · [#saas](Index-by-Tag#saas) [#consultation](Index-by-Tag#consultation) [#marketplace](Index-by-Tag#marketplace)
+* **B** [Laravel Hackathon Starter](https://github.com/unicodeveloper/laravel-hackathon-starter) - Pre-configured Laravel boilerplate with authentication and common features for rapid MVP development.  · [#laravel](Index-by-Tag#laravel) [#boilerplate](Index-by-Tag#boilerplate) [#mvp](Index-by-Tag#mvp)
+* **B** [Appwrite - Getting Started for Web](https://appwrite.io/docs/getting-started-for-web) - Documentation for Appwrite, an open source backend service with authentication and database tools.  · [#backend](Index-by-Tag#backend) [#open-source](Index-by-Tag#open-source) [#web-dev](Index-by-Tag#web-dev)
+* **B** [Lighthouse - GraphQL framework for Laravel](https://github.com/nuwave/lighthouse) - Laravel framework extension providing a GraphQL API server with schema composition and directives.  · [#graphql](Index-by-Tag#graphql) [#laravel](Index-by-Tag#laravel) [#backend](Index-by-Tag#backend)
+* **B** [You Might Not Need Machine Learning](https://nullprogram.com/blog/2020/11/24/) - Technical article arguing for simpler algorithms over ML for pathfinding and optimization problems  · [#algorithms](Index-by-Tag#algorithms) [#ml-critique](Index-by-Tag#ml-critique)
+* **B** [AutoScraper - intelligent Python web scraper](https://github.com/alirezamika/autoscraper/) - Python web scraper that learns patterns from examples instead of requiring manual rules or regex.  · [#python](Index-by-Tag#python) [#web-scraping](Index-by-Tag#web-scraping) [#automation](Index-by-Tag#automation)
+* **B** [Optic - OpenAPI linting and testing](https://github.com/opticdev/optic) - Tool for preventing breaking API changes through OpenAPI linting, diffing, and automated testing.  · [#openapi](Index-by-Tag#openapi) [#api-design](Index-by-Tag#api-design) [#testing](Index-by-Tag#testing)
+* **B** [Hackathon Starter - Node.js boilerplate](https://github.com/sahat/hackathon-starter) - Complete Node.js web app starter with auth, database, and common features for quick development.  · [#nodejs](Index-by-Tag#nodejs) [#boilerplate](Index-by-Tag#boilerplate) [#mvp](Index-by-Tag#mvp)
+* **B** [microAuth - Python API boilerplate](https://github.com/Gingernaut/microAuth) - Lightweight Python FastAPI boilerplate with authentication, testing, and documentation included.  · [#python](Index-by-Tag#python) [#api](Index-by-Tag#api) [#boilerplate](Index-by-Tag#boilerplate)
+* **B** [SaaS Starter Kit](https://github.com/cedrickchee/saas-starter) - Complete SaaS application template with payments, auth, database, and deployment configurations.  · [#saas](Index-by-Tag#saas) [#boilerplate](Index-by-Tag#boilerplate) [#startup](Index-by-Tag#startup)
+* **B** [Build Chatbot with Google Sheets & TensorFlow](https://jonathanbgn.com/nlp/2020/09/29/chatbot-universal-sentence-encoder.html) - NLP tutorial building collaborative chatbot using Universal Sentence Encoder and Google Sheets  · [#nlp](Index-by-Tag#nlp) [#tensorflow](Index-by-Tag#tensorflow)
+* **B** [5 Second Feedback](https://critter.blog/2020/11/26/5-second-feedback/) - Framework for delivering effective feedback in just 5-15 seconds using a four-step technique.  · [#feedback](Index-by-Tag#feedback) [#management](Index-by-Tag#management) [#leadership](Index-by-Tag#leadership)
+* **B** [TimeCat: Web Session Recorder & Replayer](https://github.com/oct16/TimeCat) - Open-source tool recording and replaying website interactions, DOM changes, and user sessions  · [#web-recorder](Index-by-Tag#web-recorder) [#testing](Index-by-Tag#testing)
+* **B** [wp-graphql - GraphQL API for WordPress](https://github.com/wp-graphql/wp-graphql) - WordPress plugin providing a complete GraphQL API layer for headless WordPress applications.  · [#graphql](Index-by-Tag#graphql) [#wordpress](Index-by-Tag#wordpress) [#backend](Index-by-Tag#backend)
+* **B** [Best Entrepreneur Courses (Free & Paid)](https://www.failory.com/blog/entrepreneur-courses) - Curated directory of 30+ courses covering entrepreneurship, business fundamentals, startups  · [#courses](Index-by-Tag#courses) [#entrepreneurship](Index-by-Tag#entrepreneurship)
+* **B** [Laravel Eloquent - ORM documentation](https://laravel.com/docs/8.x/eloquent#defining-models) - Laravel framework documentation for Eloquent, its expressive SQL abstraction and ORM layer.  · [#laravel](Index-by-Tag#laravel) [#orm](Index-by-Tag#orm) [#php](Index-by-Tag#php)
+* **B** [Netlify Functions & Twitter API v2 as CMS](https://paulie.dev/posts/2020/11/gatsby-netlify-twitter/) - Tutorial integrating serverless Netlify functions with Twitter API for dynamic blog content  · [#serverless](Index-by-Tag#serverless) [#api-integration](Index-by-Tag#api-integration)
+* **B** [Using GANs to Create Fantastical Creatures](https://ai.googleblog.com/2020/11/using-gans-to-create-fantastical.html) - Google Research article on generative adversarial networks for procedural creature design  · [#gan](Index-by-Tag#gan) [#generative-art](Index-by-Tag#generative-art)
+* **B** [GraphQL APIs Directory](https://github.com/APIs-guru/graphql-apis) - Curated directory of public GraphQL APIs for testing, integration, and learning GraphQL.  · [#graphql](Index-by-Tag#graphql) [#api](Index-by-Tag#api) [#reference](Index-by-Tag#reference)
+* **B** [LeetCode: Top Interview Questions - Easy](https://leetcode.com/explore/interview/card/top-interview-questions-easy/) - Coding interview prep platform with curated problems for technical interview preparation  · [#coding-interview](Index-by-Tag#coding-interview) [#practice](Index-by-Tag#practice)
+* **B** [AIQuizzes Anki: AI-Enhanced Flashcards](https://github.com/radekosmulski/aiquizzes-anki) - Anki spaced-repetition deck system with AI-generated or AI-enhanced learning flashcards  · [#anki](Index-by-Tag#anki) [#spaced-repetition](Index-by-Tag#spaced-repetition)
+* **B** [Exokit: JavaScript VR/AR/XR Engine](https://github.com/exokitxr/exokit) - Native VR/AR/XR runtime and framework for building immersive applications in JavaScript  · [#vr-ar](Index-by-Tag#vr-ar) [#javascript](Index-by-Tag#javascript) · [M](For-Maciek)
+* **B** [Notion Clone: Full-Stack Note Editor](https://github.com/konstantinmuenster/notion-clone) - React/Express full-stack application replicating Notion.so note-taking and organization  · [#react](Index-by-Tag#react) [#full-stack](Index-by-Tag#full-stack)
+* **B** [Write Code Like You Write a Recipe](https://ahungry.com/blog/2020-11-17-Write-Code-Like-You-Write-a-Recipe.html) - Article on structuring code with clear ingredients, ordered steps, and clean finishing  · [#coding-style](Index-by-Tag#coding-style) [#best-practices](Index-by-Tag#best-practices)
+* **B** [Hyperskill: Learn Programming Through Projects](https://hyperskill.org/projects?track=1) - Project-based programming learning platform teaching real-world applications hands-on  · [#learning](Index-by-Tag#learning) [#programming](Index-by-Tag#programming)
+* **B** [15+ Practical Python Projects for Beginners](https://www.codementor.io/@garethdwyer/15-practical-python-projects-with-full-walk-through-tutorials-19jfm19ymz) - Hands-on Python tutorials with complete walkthroughs for building real applications  · [#python](Index-by-Tag#python) [#tutorials](Index-by-Tag#tutorials)
+* **B** [TypeScript Performance Tips & Optimization](https://github.com/microsoft/TypeScript/wiki/Performance) - Official TypeScript wiki documenting performance optimization and best practices  · [#typescript](Index-by-Tag#typescript) [#performance](Index-by-Tag#performance)
+* **B** [Cool Machine Learning Books: Curated List](http://matpalm.com/blog/cool_machine_learning_books/) - Curated list of recommended ML and mathematics books for learning fundamentals  · [#ml-learning](Index-by-Tag#ml-learning) [#book-list](Index-by-Tag#book-list)
+* **C** [Clarity MVP cost discussion](https://www.quora.com/How-much-did-it-cost-to-build-the-first-MVP-for-Clarity) - Quora thread discussing development costs and specification process for building an expert consultation MVP.  · [#mvp](Index-by-Tag#mvp) [#cost-estimation](Index-by-Tag#cost-estimation) [#discussion](Index-by-Tag#discussion)
+* **C** [AuthExp - Express MVC starter with authentication](https://github.com/elit-altum/AuthExp-Express-Starter) - Express.js boilerplate with MVC architecture and pre-configured user authentication and authorization.  · [#express](Index-by-Tag#express) [#nodejs](Index-by-Tag#nodejs) [#auth](Index-by-Tag#auth)
+* **C** [How would you re-develop Clarity's website?](https://www.startups.com/community/questions/2962/how-would-you-re-develop-clarity-s-website) - Forum thread discussing technical architecture choices for rebuilding an expert consultation platform.  · [#web-design](Index-by-Tag#web-design) [#platform-architecture](Index-by-Tag#platform-architecture) [#discussion](Index-by-Tag#discussion)
+* **C** [Productive Fish – Productivity and well-being articles](https://productive.fish/) - Blog with articles on productivity systems, learning techniques, and well-being for professionals.  · [#productivity](Index-by-Tag#productivity) [#learning](Index-by-Tag#learning) [#wellbeing](Index-by-Tag#wellbeing)
+* **C** [Many-Requests: Python Async HTTP Library](https://github.com/joshlk/many_requests) - Python library simplifying concurrent HTTP requests for stress testing and parallel operations  · [#python](Index-by-Tag#python) [#async-http](Index-by-Tag#async-http)
+* **C** [Gatsby SaaS Starter with Redux](https://github.com/zauberware/gatsby-starter-redux-saas) - Gatsby-based template for SaaS products with Redux state management and GraphQL backend.  · [#gatsby](Index-by-Tag#gatsby) [#react](Index-by-Tag#react) [#saas](Index-by-Tag#saas)
+* **C** [Call Azure Functions from Logic Apps](https://docs.microsoft.com/en-us/azure/logic-apps/logic-apps-azure-functions) - Azure documentation on integrating serverless functions with visual workflow automation  · [#azure](Index-by-Tag#azure) [#serverless](Index-by-Tag#serverless)
+* **C** [VC List Online: Venture Capital Directory](https://sites.google.com/projectstartups.com/vclist-online/home) - Paid directory of venture capital firm contacts and investment information for founders  · [#vc-directory](Index-by-Tag#vc-directory) [#fundraising](Index-by-Tag#fundraising)
+* **C** [Joobsy - Job listing HTML template](https://wrapbootstrap.com/theme/joobsy-job-listing-html5-template-WB0X210S5) - Commercial HTML5 template for building job board and listing marketplace applications.  · [#html-template](Index-by-Tag#html-template) [#ui](Index-by-Tag#ui) [#job-board](Index-by-Tag#job-board)
+* **C** [PsychoPy: Free Psychology Experiment Builder](https://www.psychopy.org/) - Open-source software for designing and running psychology and neuroscience experiments  · [#research-tool](Index-by-Tag#research-tool) [#psychology](Index-by-Tag#psychology)
+* **C** [Job Sites directory (India/Pakistan)](https://github.com/rokonhaque/Sites/blob/master/JOB-SITES.md) - Curated list of job boards and employment platforms for Indian and Pakistani markets.  · [#job-boards](Index-by-Tag#job-boards) [#recruitment](Index-by-Tag#recruitment) [#reference](Index-by-Tag#reference)
+* **C** [project-matching - club member matching](https://github.com/dsc-umass/project-matching) - UMass DSC tool for matching club members to projects based on interests and skills.  · [#matching-algorithm](Index-by-Tag#matching-algorithm) [#community](Index-by-Tag#community) [#project-management](Index-by-Tag#project-management)
+* **C** [Azure Logic Apps: Workflows in VS Code](https://docs.microsoft.com/en-us/azure/logic-apps/create-stateful-stateless-workflows-visual-studio-code) - Azure documentation for building serverless workflows using Logic Apps extension  · [#azure](Index-by-Tag#azure) [#workflow](Index-by-Tag#workflow)
+* **C** [Peerbits - Virtual Development Teams](https://www.peerbits.com/) - Dev shop providing on-demand virtual engineering teams for projects and scaling  · [#staffing](Index-by-Tag#staffing) [#remote-teams](Index-by-Tag#remote-teams)
+* **D** [Azure Authentication and Authorization video](https://azure.microsoft.com/en-us/resources/videos/azure-websites-easy-authentication-and-authorization-with-chris-gillum/) - (unverified - page not reachable)  · [#azure](Index-by-Tag#azure) [#authentication](Index-by-Tag#authentication) [#video](Index-by-Tag#video)
+* **D** [Hoodie - Offline-first JavaScript backend](http://hood.ie/) - (unverified - page not reachable)  · [#offline-first](Index-by-Tag#offline-first) [#nodejs](Index-by-Tag#nodejs) [#backend](Index-by-Tag#backend)
+* **D** [MagicFlow - AI landing page copy](https://magicflow.io/showcase) - (unverified - page not reachable)  · [#ai](Index-by-Tag#ai) [#copywriting](Index-by-Tag#copywriting) [#marketing](Index-by-Tag#marketing) · [archived](https://web.archive.org/web/20201221064528/https://magicflow.io/showcase)
+* **D** [Relay - GraphQL Server Specification](https://relay.dev/docs/en/graphql-server-specification) - (unverified - page not reachable)  · [#graphql](Index-by-Tag#graphql) [#relay](Index-by-Tag#relay) [#specification](Index-by-Tag#specification) · [archived](https://web.archive.org/web/20210122085533/https://relay.dev/docs/en/graphql-server-specification)
+* **D** [VC Firms Contacts List](https://www.buymeacoffee.com/l/tOWosCm39) - (unverified - page not reachable)  · [#vc-contacts](Index-by-Tag#vc-contacts) [#fundraising](Index-by-Tag#fundraising) · `dead`
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Volca Sample: Unofficial Firmware Hacks](https://ranzee.com/volca-sample-unofficial-firmware/) - Community-made firmware improvements and enhancements for Korg Volca Sample hardware  · [#korg](Index-by-Tag#korg) [#firmware-hacks](Index-by-Tag#firmware-hacks) · [M](For-Maciek)
+* **B** [Raga and Electronics: A Brief Introduction](https://www.ableton.com/en/blog/raga-and-electronics-brief-introduction/) - Exploration of how Indian classical music raga concepts influenced electronic music from drones to acid house.  · [#music-theory](Index-by-Tag#music-theory) [#raga](Index-by-Tag#raga) [#electronic-music](Index-by-Tag#electronic-music) · [M](For-Maciek)
+* **B** [Tanpura Drone Generator](https://mynoise.net/NoiseMachines/tanpuraDroneGenerator.php) - Interactive Indian drone instrument generator for meditation, overtone singing, and musical improvisation.  · [#drones](Index-by-Tag#drones) [#indian-music](Index-by-Tag#indian-music) [#meditation](Index-by-Tag#meditation) · [M](For-Maciek)
+* **B** [Stéphane Pigeon's Audio Web Tools](https://stephanepigeon.com/websites.php) - Suite of online audio testing and generation tools: AudioCheck, myNoise, wavTones, hearingTest.online.  · [#audio](Index-by-Tag#audio) [#dsp](Index-by-Tag#dsp) [#testing](Index-by-Tag#testing) · [M](For-Maciek)
+* **B** [Indian Drone Generator](https://mynoise.net/NoiseMachines/indianDroneGenerator.php) - Generative Indian drone sound machine for meditation, relaxation, and musical background ambience.  · [#drones](Index-by-Tag#drones) [#meditation](Index-by-Tag#meditation) [#ambient](Index-by-Tag#ambient) · [M](For-Maciek)
+* **B** [Photon Smasher: Light-to-Audio Microphone](https://www.clipsoundandmusic.uk/photonsmasher/) - Musical instrument microphone converting light patterns into audio signals and compositions  · [#music-instrument](Index-by-Tag#music-instrument) [#light-audio](Index-by-Tag#light-audio) · [M](For-Maciek)
+* **B** [Kaossilator 2S Forum: Mods & Techniques](http://www.korgforums.com/forum/phpBB2/viewtopic.php?p=649322&sid=427f14810156f96897a7abf6f191fc26) - Korg forum discussion covering Kaossilator 2S features, modifications, and usage tips  · [#korg](Index-by-Tag#korg) [#synth-discussion](Index-by-Tag#synth-discussion) · [M](For-Maciek)
+* **B** [EasyEffects: Linux Audio Plugin Suite](https://github.com/wwmm/pulseeffects) - Linux audio effect processor with limiter, compressor, EQ, convolver for PipeWire  · [#linux-audio](Index-by-Tag#linux-audio) [#dsp](Index-by-Tag#dsp) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [microStudio - open source game engine](https://microstudio.dev/) - Lightweight open source game engine with sprite editor, map editor, and multiple programming languages.  · [#game-engine](Index-by-Tag#game-engine) [#open-source](Index-by-Tag#open-source) [#creative-tools](Index-by-Tag#creative-tools) · [M](For-Maciek)
+* **B** [4.2" E-Ink Weather Station Case (ESP32)](https://www.thingiverse.com/thing:2954579) - 3D-printable case for 4.2" e-ink display weather station with ESP32 microcontroller support  · [#3d-printing](Index-by-Tag#3d-printing) [#esp32](Index-by-Tag#esp32) · [M](For-Maciek)
+* **B** [Solar-Powered E-Ink Display Box](https://www.thingiverse.com/thing:3012153) - 3D-printable solar-powered enclosure for 2.9" e-ink display, visualizes solar panel output  · [#3d-printing](Index-by-Tag#3d-printing) [#solar](Index-by-Tag#solar) · [M](For-Maciek)
+* **B** [Waveshare E-Ink Weather Display Case](https://www.thingiverse.com/thing:3996613) - Wall-mount 3D-printed enclosure for 7.5" e-paper weather display with 4-month battery life  · [#3d-printing](Index-by-Tag#3d-printing) [#esp32](Index-by-Tag#esp32) · [M](For-Maciek)
+* **B** [CALE Waveshare E-Ink Display Case](https://www.thingiverse.com/thing:4126236) - 3D-printable case for 7.5" e-ink display with room for battery, board, and customization  · [#3d-printing](Index-by-Tag#3d-printing) [#e-ink](Index-by-Tag#e-ink) · [M](For-Maciek)
+* **B** [Yeggi: 3D Models for Waveshare E-Paper](https://www.yeggi.com/q/waveshare+epaper/) - Search aggregator for 3D-printable designs and enclosures for Waveshare e-ink displays  · [#3d-printing](Index-by-Tag#3d-printing) [#e-ink](Index-by-Tag#e-ink) · [M](For-Maciek)
+* **B** [ct.js: Free 2D Game Engine with Editor](https://ctjs.rocks/download/) - Open-source 2D game framework with visual editor, suitable for indie game development  · [#game-engine](Index-by-Tag#game-engine) [#gamedev](Index-by-Tag#gamedev) · [M](For-Maciek)
+* **B** [WebGL Fluid Simulation: Interactive Physics](https://paveldogreat.github.io/WebGL-Fluid-Simulation/) - Interactive browser-based fluid dynamics visualization using WebGL, works on mobile  · [#webgl](Index-by-Tag#webgl) [#visualization](Index-by-Tag#visualization) · [M](For-Maciek)
+* **B** [Pi-Webcam: Raspberry Pi USB Webcam Configuration](https://github.com/geerlingguy/pi-webcam) - Automation scripts configuring Raspberry Pi as USB OTG webcam via kernel modules  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **C** [John Doe's Neocities page](https://john-doe.neocities.org/#home) - Single-file HTML website demonstrating CSS-only page navigation using the :target selector without JavaScript.  · [#html](Index-by-Tag#html) [#css](Index-by-Tag#css) [#retro-web](Index-by-Tag#retro-web) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **C** [Purrli - Cat Purr Generator](https://purrli.com/) - Online tool that generates realistic cat purring sounds for relaxation and ambient background.  · [#ambient](Index-by-Tag#ambient) [#relaxation](Index-by-Tag#relaxation) [#audio](Index-by-Tag#audio)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2020**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

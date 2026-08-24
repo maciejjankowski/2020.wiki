@@ -1,65 +1,84 @@
-## [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+# Apr 2020
 
-## Worth checking:
-* [keuristics for effective management  sindi/managers-playbook](https://github.com/ksindi/managers-playbook)
-* [I could do that in a weekend!](https://danluu.com/sounds-easy/)
-* [A state-of-the-art open source chatbot](https://ai.facebook.com/blog/state-of-the-art-open-source-chatbot)
-* [Brian Eno’s 15 Essential Ambient Works](https://www.nytimes.com/2020/04/29/arts/music/brian-eno-ambient-songs.html)
-* [IPFS](https://blog.ipfs.io/2020-04-28-go-ipfs-0-5-0/)
-* [68 Bits of Unsolicited Advice](https://kk.org/thetechnium/68-bits-of-unsolicited-advice/)
-* [WHY STARTUPS SHOULD GENERATE ABSOLUTELY CRAZY IDEAS EVERY SINGLE DAY](https://builtin.com/product-management/startups-crazy-ideas)
-* [TMUX FOR MERE MORTALS](https://zserge.com/posts/tmux/)
-* [weird bugs - Software Folklore](http://beza1e1.tuxen.de/lore/index.html)
-* [good writing is a business advantage - Ad Aged](https://adaged.blogspot.com/2020/04/good-writing-is-business-advantage.html)
-* [Programming-Idioms](https://www.programming-idioms.org/about#about-block-all-idioms)
-* [Ask HN: Programs that saved you 100 hours? | Hacker News](https://news.ycombinator.com/item?id=22849208)
-* [tree2chunk What is it?](https://learnobit-36a54.web.app/)
-* [When writing too much code kills your business](https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975)
-* [Why Did Slack Win Out Over IRC, Anyway?](https://www.vice.com/en_us/article/xw5wvj/why-did-slack-win-out-over-irc-anyway)
-* [Liero online - Player Setup](https://www.webliero.com/)
-* [My Love And Hate Relationship With Hackathons](https://www.devsurvival.com/my-love-and-hate-relationship-with-hackathons/)
-* [Eloquent JavaScript
-3rd edition](https://eloquentjavascript.net/)
-* [William Braxton Irvine, A Guide to the Good Life](https://hoanhan101.github.io/2020/04/26/guide-to-the-good-life)
-* [Ask HN: Not smart enough to a programmer, where to take my life from here? | Hacker News](https://news.ycombinator.com/item?id=22988809)
-* [An introduction to Python and programming for wanna-be data scientists  webartifex/intro-to-python](https://github.com/webartifex/intro-to-python)
-* [Ask HN: Optimal cloud service to run tiny website with back end Python + SQLite? | Hacker News](https://news.ycombinator.com/item?id=22955260)
-* https://github.com/swiatchmury/aws-egzaminy
-* [ahkscript/awesome-AutoHotkey](https://github.com/ahkscript/awesome-AutoHotkey)
-* [The Day the Genius Died](https://www.theatlantic.com/entertainment/archive/2018/05/the-day-the-genius-died/561029/)
-* [Philip Roth’s Terrible Gift of Intimacy](https://www.theatlantic.com/magazine/archive/2020/05/being-friends-with-philip-roth/609106/)
-* [twitter ckone phoenix](https://www.phoenixframework.org/blog/build-a-real-time-twitter-clone-in-15-minutes-with-live-view-and-phoenix-1-5)
-* [Computer Sciencewithout a computer](https://csunplugged.org/en/)
-* [textual uml - Use Case Diagram](https://plantuml.com/use-case-diagram)
-* [Kurs Online - Python](https://elearning.akademiakodu.pl/product/kurs-python-od-podstaw/)
-* [Learn to Program by
-Creating Working Applications](https://www.jetbrains.com/academy/)
-* [Funding models and progress](https://rootsofprogress.org/funding-models-and-progress)
-* [Demystify and debug your sed scripts, from comfort of your terminal. SoptikHa2
-/
-desed](https://github.com/SoptikHa2/desed/)
-* [peer to peer database orbitdb
-/
-orbit-db](https://github.com/orbitdb/orbit-db)
-* [Cofounders - FoundersList](https://founderslist.com/cofounders)
-* [Free, open-source SQL client for Windows and Mac plotly/falcon](https://github.com/plotly/falcon)
-* [ Open-Source kanban](https://wekan.github.io/)
-* [Using VueJS alongside Django](https://tkainrad.dev/posts/use-vuejs-with-django/)
-* [hasura
-/
-automatic graphql-engine](https://github.com/hasura/graphql-engine/)
-* [make PCB at home with 3d printer STAVROS' STUFF](https://www.stavros.io/posts/make-pcbs-at-home/)
-* [Towards an ImageNet Moment for Speech-to-Text](https://thegradient.pub/towards-an-imagenet-moment-for-speech-to-text/)
-* [Uncommon Sense: Moving from a Problem-Focused to Solution-Focused Mindset | Mel Gill | TEDxVarna](https://www.youtube.com/watch?v=9jv4hIsNR1k)
-* [How Conflict can become Nonflict | Amir Kfir | TEDxMünchen](https://www.youtube.com/watch?time_continue=1&v=naHL3PVHYy4)
-* [Ask HN: How to rediscover the joy of programming? | Hacker News](https://news.ycombinator.com/item?id=22860682)
-* [People with low psychological well-being more likely to report positive outcomes after psychedelic use](https://www.psypost.org/2020/03/people-with-low-psychological-well-being-more-likely-to-report-positive-outcomes-after-psychedelic-use-56296)
-* [A humble guide to database schema design](https://www.mikealche.com/software-development/a-humble-guide-to-database-schema-design)
-* [Lessons Learned the Hard Way in Grad School (so far)](https://www.andreykurenkov.com/writing/life/lessons-learned-from-failures/#)
-* [ethical javascript obsessive facts blog](https://www.obsessivefacts.com/blog/2020-04-04-the-javascript-black-hole.html)
-* [Share your desktop from OBS as a webcam in Hangouts, Skype, Zoom etc. for educational and social purposes](https://lukespear.co.uk/blog/share-desktop-as-webcam-in-obs-loopback/)
-* [A Cold Outreach Strategy That Actually Works](https://www.patrickrivera.co/posts/cold-outreach)
-* [neural network audio restoration Blog](https://ai.googleblog.com/2020/04/improving-audio-quality-in-duo-with.html)
-* [WOrk from Home GoWFHTM](https://gowfh.com/)
-* [A collection of awesome projects, blog posts, books, and talks on quantifying risk  veeral-patel/awesome-risk-quantification](https://github.com/veeral-patel/awesome-risk-quantification)
-* [THE KUBERNETES IDEFOR MONITORING](https://k8slens.dev/)
+53 links - Work 40 · Music 1 · Fun 3 · Life 9
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Eloquent JavaScript (4th Edition)](https://eloquentjavascript.net/) - Comprehensive free online textbook on JavaScript fundamentals, advanced concepts, and programming.  · [#javascript](Index-by-Tag#javascript) [#programming](Index-by-Tag#programming) [#learning](Index-by-Tag#learning)
+* **A** [A Cold Outreach Strategy That Actually Works](https://www.patrickrivera.co/posts/cold-outreach) - Actionable guide on effective cold outreach tactics for business development and sales.  · [#sales](Index-by-Tag#sales) [#business-dev](Index-by-Tag#business-dev) [#outreach](Index-by-Tag#outreach)
+* **B** [Ask HN: Optimal Cloud Service for Python + SQLite](https://news.ycombinator.com/item?id=22955260) - Discussion on deploying minimal Python backend applications to cost-effective cloud platforms.  · [#python](Index-by-Tag#python) [#cloud-deployment](Index-by-Tag#cloud-deployment) [#backend](Index-by-Tag#backend)
+* **B** [OrbitDB - Peer-to-Peer Database](https://github.com/orbitdb/orbit-db) - Distributed database library enabling decentralized applications without centralized servers.  · [#p2p](Index-by-Tag#p2p) [#database](Index-by-Tag#database) [#decentralized](Index-by-Tag#decentralized)
+* **B** [BlenderBot: Open-Source Conversational AI](https://ai.facebook.com/blog/state-of-the-art-open-source-chatbot) - Facebook AI's large-scale open-domain chatbot improving engagement and human-like responses.  · [#llm](Index-by-Tag#llm) [#conversational-ai](Index-by-Tag#conversational-ai) [#nlp](Index-by-Tag#nlp)
+* **B** [Manager's Playbook: Heuristics for Effective Management](https://github.com/ksindi/managers-playbook) - Open-source collection of practical management heuristics and decision frameworks for teams.  · [#management](Index-by-Tag#management) [#leadership](Index-by-Tag#leadership) [#operations](Index-by-Tag#operations)
+* **B** [Why Did Slack Win Out Over IRC?](https://www.vice.com/en_us/article/xw5wvj/why-did-slack-win-out-over-irc-anyway) - Analysis of how Slack succeeded despite IRC's decades-long head start in team communication.  · [#communication-tools](Index-by-Tag#communication-tools) [#business](Index-by-Tag#business) [#history](Index-by-Tag#history)
+* **B** [Funding Models and Progress](https://rootsofprogress.org/funding-models-and-progress) - Essay examining how different funding mechanisms affect technological progress allocation.  · [#business](Index-by-Tag#business) [#strategy](Index-by-Tag#strategy) [#progress-studies](Index-by-Tag#progress-studies)
+* **B** [I Could Do That in a Weekend!](https://danluu.com/sounds-easy/) - Explores why people dramatically underestimate software complexity and engineering effort.  · [#software-engineering](Index-by-Tag#software-engineering) [#estimation](Index-by-Tag#estimation) [#business](Index-by-Tag#business)
+* **B** [Programming-Idioms](https://www.programming-idioms.org/about#about-block-all-idioms) - Cross-language reference for coding patterns with examples in C++, Go, Java, Python, Rust.  · [#programming-patterns](Index-by-Tag#programming-patterns) [#reference](Index-by-Tag#reference) [#multi-language](Index-by-Tag#multi-language)
+* **B** [Software Folklore: Weird Bug Stories](http://beza1e1.tuxen.de/lore/index.html) - Collection of bizarre real-world software bugs with unexpected symptoms and root causes.  · [#debugging](Index-by-Tag#debugging) [#stories](Index-by-Tag#stories) [#technical-lore](Index-by-Tag#technical-lore)
+* **B** [Why Startups Should Generate Crazy Ideas Daily](https://builtin.com/product-management/startups-crazy-ideas) - Argument that great products combine many wild ideas; systematic ideation is underrated.  · [#startup](Index-by-Tag#startup) [#product-management](Index-by-Tag#product-management) [#ideation](Index-by-Tag#ideation)
+* **B** [A Humble Guide to Database Schema Design](https://www.mikealche.com/software-development/a-humble-guide-to-database-schema-design) - Practical guide covering database design principles for building scalable applications.  · [#database-design](Index-by-Tag#database-design) [#backend](Index-by-Tag#backend) [#architecture](Index-by-Tag#architecture)
+* **B** [Tmux for Mere Mortals](https://zserge.com/posts/tmux/) - Practical guide to configuring and using tmux terminal multiplexer without frustration.  · [#tmux](Index-by-Tag#tmux) [#terminal](Index-by-Tag#terminal) [#productivity](Index-by-Tag#productivity)
+* **B** [Awesome AutoHotkey - Libraries and Scripts](https://github.com/ahkscript/awesome-AutoHotkey) - Curated collection of AutoHotkey tools, scripts, and libraries for Windows automation.  · [#autohotkey](Index-by-Tag#autohotkey) [#automation](Index-by-Tag#automation) [#windows-tools](Index-by-Tag#windows-tools) · [M](For-Maciek)
+* **B** [Towards an ImageNet Moment for Speech-to-Text](https://thegradient.pub/towards-an-imagenet-moment-for-speech-to-text/) - Analysis of paradigm shifts in speech recognition similar to ImageNet's vision impact.  · [#ai](Index-by-Tag#ai) [#speech-recognition](Index-by-Tag#speech-recognition) [#ml](Index-by-Tag#ml)
+* **B** [JetBrains Academy - Learn by Building Projects](https://www.jetbrains.com/academy/) - Programming courses integrated with JetBrains developer tools for hands-on learning.  · [#learning-platform](Index-by-Tag#learning-platform) [#programming](Index-by-Tag#programming) [#jetbrains](Index-by-Tag#jetbrains)
+* **B** [WaveNetEQ: Improving Audio in Google Duo](https://ai.googleblog.com/2020/04/improving-audio-quality-in-duo-with.html) - Google Research on neural network audio restoration for enhanced voice call quality.  · [#ai](Index-by-Tag#ai) [#audio-processing](Index-by-Tag#audio-processing) [#speech](Index-by-Tag#speech)
+* **B** [Good Writing as a Business Advantage](https://adaged.blogspot.com/2020/04/good-writing-is-business-advantage.html) - Explores how clear, effective writing skills provide competitive edge in business.  · [#writing](Index-by-Tag#writing) [#business](Index-by-Tag#business) [#communication](Index-by-Tag#communication)
+* **B** [The JavaScript Black Hole](https://www.obsessivefacts.com/blog/2020-04-04-the-javascript-black-hole.html) - Essay on ethical engineering practices reducing bloat and harm in web development.  · [#javascript](Index-by-Tag#javascript) [#web-dev](Index-by-Tag#web-dev) [#ethics](Index-by-Tag#ethics)
+* **B** [Ask HN: How to Rediscover Joy of Programming](https://news.ycombinator.com/item?id=22860682) - Community discussion on reigniting passion and enjoyment in software development.  · [#career](Index-by-Tag#career) [#programming](Index-by-Tag#programming) [#culture](Index-by-Tag#culture)
+* **B** [Build Real-Time Twitter Clone with Phoenix LiveView](https://www.phoenixframework.org/blog/build-a-real-time-twitter-clone-in-15-minutes-with-live-view-and-phoenix-1-5) - Tutorial building interactive real-time web apps in 15 minutes using Phoenix 1.5.  · [#elixir](Index-by-Tag#elixir) [#web-dev](Index-by-Tag#web-dev) [#real-time](Index-by-Tag#real-time)
+* **B** [Falcon - Free Open-Source SQL Client](https://github.com/plotly/falcon) - Cross-platform SQL client from Plotly for database querying and data exploration.  · [#sql](Index-by-Tag#sql) [#databases](Index-by-Tag#databases) [#tools](Index-by-Tag#tools)
+* **B** [K8s Lens - Kubernetes IDE for AI Agents](https://k8slens.dev/) - IDE for Kubernetes cluster management now with AI agent access and audit trails.  · [#kubernetes](Index-by-Tag#kubernetes) [#devops](Index-by-Tag#devops) [#ai-agents](Index-by-Tag#ai-agents)
+* **B** [Ask HN: Programs That Saved You 100 Hours](https://news.ycombinator.com/item?id=22849208) - Hacker News thread collecting developer recommendations for productivity tools.  · [#tools](Index-by-Tag#tools) [#productivity](Index-by-Tag#productivity) [#community-wisdom](Index-by-Tag#community-wisdom)
+* **B** [Awesome Risk Quantification](https://github.com/veeral-patel/awesome-risk-quantification) - Curated collection of projects, books, talks on quantifying and modeling risk.  · [#risk-analysis](Index-by-Tag#risk-analysis) [#decision-making](Index-by-Tag#decision-making) [#strategy](Index-by-Tag#strategy)
+* **B** [WeKan - Open Source Kanban Board](https://wekan.github.io/) - Self-hosted Kanban board replacing Trello for private team project management.  · [#kanban](Index-by-Tag#kanban) [#open-source](Index-by-Tag#open-source) [#project-management](Index-by-Tag#project-management) · [M](For-Maciek)
+* **B** [Hasura - Instant GraphQL APIs on Databases](https://github.com/hasura/graphql-engine/) - Tool auto-generating real-time GraphQL APIs with access control and webhooks.  · [#graphql](Index-by-Tag#graphql) [#database-tools](Index-by-Tag#database-tools) [#api-dev](Index-by-Tag#api-dev)
+* **B** [Using Vue.js Alongside Django](https://tkainrad.dev/posts/use-vuejs-with-django/) - Tutorial integrating Vue.js frontend with Django backend Python applications.  · [#vue](Index-by-Tag#vue) [#django](Index-by-Tag#django) [#python](Index-by-Tag#python)
+* **B** [PlantUML - Use Case Diagram Syntax](https://plantuml.com/use-case-diagram) - Reference for PlantUML syntax, enabling UML diagram creation as plain text.  · [#uml](Index-by-Tag#uml) [#documentation](Index-by-Tag#documentation) [#dev-tools](Index-by-Tag#dev-tools)
+* **B** [desed - Debugger for Sed Scripts](https://github.com/SoptikHa2/desed/) - Terminal debugger for demystifying and testing sed scripts interactively.  · [#sed](Index-by-Tag#sed) [#cli-tools](Index-by-Tag#cli-tools) [#debugging](Index-by-Tag#debugging) · [M](For-Maciek)
+* **C** [IPFS 0.5.0 Release – Major Upgrade](https://blog.ipfs.io/2020-04-28-go-ipfs-0-5-0/) - Announcement of significant improvements in InterPlanetary File System distributed storage.  · [#ipfs](Index-by-Tag#ipfs) [#distributed-systems](Index-by-Tag#distributed-systems) [#p2p](Index-by-Tag#p2p)
+* **C** [GoWFH - Remote Jobs in Tech and Services](https://gowfh.com/) - Job board listing remote positions across programming, writing, accounting, marketing.  · [#remote-jobs](Index-by-Tag#remote-jobs) [#job-board](Index-by-Tag#job-board) [#careers](Index-by-Tag#careers)
+* **C** [My Love and Hate Relationship with Hackathons](https://www.devsurvival.com/my-love-and-hate-relationship-with-hackathons/) - Personal reflection on hackathon experiences: building, networking, rapid development.  · [#hackathons](Index-by-Tag#hackathons) [#personal-reflection](Index-by-Tag#personal-reflection) [#community](Index-by-Tag#community)
+* **C** [Intro to Python & Programming for Data Scientists](https://github.com/webartifex/intro-to-python) - Beginner Python course teaching programming fundamentals to aspiring data scientists.  · [#python](Index-by-Tag#python) [#programming](Index-by-Tag#programming) [#learning](Index-by-Tag#learning)
+* **C** [AWS Egzaminy - Polish AWS Certification Guide](https://github.com/swiatchmury/aws-egzaminy) - Polish-language repository with AWS certification exam info and prep resources.  · [#aws](Index-by-Tag#aws) [#certifications](Index-by-Tag#certifications) [#polish](Index-by-Tag#polish)
+* **C** [FoundersList - Find Your Startup Cofounder](https://founderslist.com/cofounders) - Platform with 320+ cofounder listings for startup matching, free and worldwide.  · [#startups](Index-by-Tag#startups) [#networking](Index-by-Tag#networking) [#cofounders](Index-by-Tag#cofounders)
+* **D** [CS Unplugged - Computer Science Without Computer](https://csunplugged.org/en/) - (unverified - page not reachable)  · [#education](Index-by-Tag#education) [#computer-science](Index-by-Tag#computer-science) [#learning](Index-by-Tag#learning) · [archived](https://web.archive.org/web/20260812010411/https://www.csunplugged.org/en/)
+* **D** [Kurs Python od Podstaw - Akademia Kodu](https://elearning.akademiakodu.pl/product/kurs-python-od-podstaw/) - (unverified - page not reachable)  · [#python](Index-by-Tag#python) [#polish-content](Index-by-Tag#polish-content) [#course](Index-by-Tag#course)
+* **D** [When Writing Too Much Code Kills Your Business](https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975) - (unverified - page not reachable)  · [#startup](Index-by-Tag#startup) [#product](Index-by-Tag#product) [#engineering](Index-by-Tag#engineering) · [archived](https://web.archive.org/web/20240211215749/https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **B** [Brian Eno's 15 Essential Ambient Works](https://www.nytimes.com/2020/04/29/arts/music/brian-eno-ambient-songs.html) - Curated guide to Eno's most influential ambient compositions with context and listening recommendations.  · [#ambient](Index-by-Tag#ambient) [#brian-eno](Index-by-Tag#brian-eno) [#music-curation](Index-by-Tag#music-curation) · [M](For-Maciek) · [archived](https://web.archive.org/web/20250806165004/https://www.nytimes.com/2020/04/29/arts/music/brian-eno-ambient-songs.html)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [Make Your Own PCBs With a 3D Printer](https://www.stavros.io/posts/make-pcbs-at-home/) - Guide for manufacturing printed circuit boards at home using 3D printer techniques.  · [#pcb](Index-by-Tag#pcb) [#electronics](Index-by-Tag#electronics) [#3d-printing](Index-by-Tag#3d-printing) · [M](For-Maciek)
+* **B** [WebLiero – Browser-Based Multiplayer Game](https://www.webliero.com/) - Web-based multiplayer clone of the classic 1998 Liero worm game playable in browser.  · [#game](Index-by-Tag#game) [#retro](Index-by-Tag#retro) [#browser](Index-by-Tag#browser) · [M](For-Maciek)
+* **D** [Share Desktop as Webcam in OBS](https://lukespear.co.uk/blog/share-desktop-as-webcam-in-obs-loopback/) - (unverified - page not reachable)  · [#obs](Index-by-Tag#obs) [#streaming](Index-by-Tag#streaming) [#video](Index-by-Tag#video) · [M](For-Maciek) · `dead`
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **A** [68 Bits of Unsolicited Advice](https://kk.org/thetechnium/68-bits-of-unsolicited-advice/) - Kevin Kelly's personal life wisdom covering learning, disagreement, and practical principles.  · [#life-advice](Index-by-Tag#life-advice) [#philosophy](Index-by-Tag#philosophy) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **B** [A Guide to the Good Life: Notes on Stoic Philosophy](https://hoanhan101.github.io/2020/04/26/guide-to-the-good-life) - Summary of William Irvine's stoic approach to finding meaning and contentment.  · [#stoicism](Index-by-Tag#stoicism) [#philosophy](Index-by-Tag#philosophy) [#self-improvement](Index-by-Tag#self-improvement)
+* **C** [Psychedelics and Low Psychological Well-Being](https://www.psypost.org/2020/03/people-with-low-psychological-well-being-more-likely-to-report-positive-outcomes-after-psychedelic-use-56296) - Research study on positive mood outcomes from psychedelics in low well-being populations.  · [#mental-health](Index-by-Tag#mental-health) [#psychedelics](Index-by-Tag#psychedelics) [#research](Index-by-Tag#research)
+* **C** [Ask HN: Not Smart Enough to Be a Programmer?](https://news.ycombinator.com/item?id=22988809) - Hacker News thread discussing alternative career paths and encouragement for self-doubt.  · [#career](Index-by-Tag#career) [#self-doubt](Index-by-Tag#self-doubt) [#community-wisdom](Index-by-Tag#community-wisdom)
+* **C** [Lessons Learned From Failures in Grad School](https://www.andreykurenkov.com/writing/life/lessons-learned-from-failures/#) - Personal reflection on hard-learned lessons from graduate school research and career.  · [#learning](Index-by-Tag#learning) [#academia](Index-by-Tag#academia) [#career](Index-by-Tag#career)
+* **C** [How Conflict Can Become Nonflict - TEDx](https://www.youtube.com/watch?time_continue=1&v=naHL3PVHYy4) - TEDx talk by Amir Kfir exploring methods to transform conflict into cooperation.  · [#conflict-resolution](Index-by-Tag#conflict-resolution) [#communication](Index-by-Tag#communication) [#tedx](Index-by-Tag#tedx)
+* **C** [LearnObit – Cognitive Learning Tool](https://learnobit-36a54.web.app/) - Web app for organizing, chunking, memorizing, and retaining learned information.  · [#learning](Index-by-Tag#learning) [#tools](Index-by-Tag#tools) [#cognitive-science](Index-by-Tag#cognitive-science)
+* **C** [Philip Roth's Terrible Gift of Intimacy](https://www.theatlantic.com/magazine/archive/2020/05/being-friends-with-philip-roth/609106/) - Personal memoir of deep friendship with novelist Philip Roth over two decades.  · [#memoir](Index-by-Tag#memoir) [#literature](Index-by-Tag#literature) [#friendship](Index-by-Tag#friendship)
+* **C** [The Day the Genius Died - Philip Roth](https://www.theatlantic.com/entertainment/archive/2018/05/the-day-the-genius-died/561029/) - Atlantic essay reflecting on Philip Roth's death and his literary legacy.  · [#literature](Index-by-Tag#literature) [#obituary](Index-by-Tag#obituary) [#philip-roth](Index-by-Tag#philip-roth)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2020**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

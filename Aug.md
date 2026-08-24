@@ -1,63 +1,76 @@
-# [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+# Aug 2020
 
-Worth checking:
+45 links - Work 29 · Music 6 · Fun 5 · Life 5
 
-* [fundacja rozwoju społeczeństwa informacyjnego O NAS](https://frsi.org.pl/o-nas/)
-* [Find a Python Programming tutor](https://www.chegg.com/tutors/Python-Programming-online-tutoring/)
-* [Online Python Tutors](https://www.universitytutor.com/online_python-tutoring)
-* [The Best Python Tutoring Online](https://www.wyzant.com/Python_tutors.aspx)
-* [ Online Python tutors](https://www.teacheron.com/online-python-tutors)
-* [Apply to Become a Codementor](https://www.codementor.io/mentor/apply)
-* [Find Python tutor online - Python classes and lessons](https://preply.com/en/skype/python-tutors?priceRange=125-170&cf=3.72)
-* [places to post your startup ryeboard](https://app.ryeboard.com/card/92672dba-a4a8-4be0-88db-b4feca771afa)
-* [places to post your startup mmccaff
-/
-PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup) [[Startup]]
-* [Second Order Thinking](https://models.substack.com/p/second-order-thinking)
-* [Digitakt modified with internal battery](https://www.elektronauts.com/t/digitakt-modified-with-internal-battery/91600) [[Music]]
-* [Digitone/Digitakt Internal Battery Frame by thosepeoples - Thingiverse](https://www.thingiverse.com/thing:4122683) [[Music]]
-* [Elektron Digitakt 3S2P 18650 Battery holder by Xoliul - Thingiverse](https://www.thingiverse.com/thing:4295923) [[Music]]
-* [elektron overbridge droelfdroelf
-/
-dtdump](https://github.com/droelfdroelf/dtdump) [[Music]]
-* [Guide: Make money building Shopify micro-SaaS apps](https://www.preetamnath.com/blog/building-your-first-micro-saas-app-on-shopify)
-* 8 bit samples https://woolyss.com/chipmusic-samples.php?s=LITTLE-SCALE%20-%20Free%208%20Bit%20Samples%20Packs&fbclid=IwAR0iGrEfG7TN90rruQqs1Vh8HJzQy8J7_relFaUiNrQ-kB-TObRyqRPP1Mc
-* marka osobista w it https://aiflops.com/marka-osobista-w-it-wywiad-programistka-ola-kunysz/
-* Chakra tuner https://glitch.com/edit/#!/mercury-earthquake
-* glamorous toolkit for development https://gtoolkit.com/
-* e paper.js https://github.com/samsonmking/epaper.js
-* Unix moreutils https://joeyh.name/code/moreutils/
-* [RetinaFace on tensorflow StanislasBertrand
-/
-RetinaFace-tf2](https://github.com/StanislasBertrand/RetinaFace-tf2)
-* [handwritten text in js alias-rahil
-/
-handwritten.js](https://github.com/alias-rahil/handwritten.js#README.md)
-* [karpathy
-/
-minGPT](https://github.com/karpathy/minGPT)
-* [600PLN XFM2 synthesizer module](https://www.futur3soundz.com/xfm2)
-* [35 Honest Low-Budget Startup Tips & Advice from an Entrepreneur
-Here's a massive list of 35 must-read startup tips for low-budget and bootstrapped startups and entrepreneurs out there.](https://xaviesteve.com/3579/35-honest-low-budget-startup-tips-advice-from-an-entrepreneur/) [[Startups]]
-* [View of Simulation of in-plane vibrations of 2D structural solids with singularities using an efficient wave based prediction technique](https://cames.ippt.pan.pl/index.php/cames/article/view/97/90)[[DML]]
-* [simulation of in plane vibrations](http://31.186.81.235:8080/api/files/view/42572.pdf) [[DML]]
-* [OpenModal first steps](http://www.openmodal.com/manual.html) [[DML]]
-* [List of finite element software packages](https://en.wikipedia.org/wiki/List_of_finite_element_software_packages) [[DML]]
-* [deep RL - Introduction](https://spinningup.openai.com/en/latest/user/introduction.html) [[AI]]
-* [Meet ct.js,
-your new 2D game editor](https://ctjs.rocks/) [[Games]]
-* [A college student used GPT-3 to write fake blog posts and ended up at the top of Hacker News](https://www.theverge.com/2020/8/16/21371049/gpt3-hacker-news-ai-blog) [[AI]]
-* [MicroPython](https://micropython.org/)
-* [The Phoenix Effect: Reversing Mental Age With Psychedelics](https://mad.science.blog/2020/08/16/the-phoenix-effect-reversing-mental-age-with-psychedelics/)
-* [stenography - Art of Chording](https://www.artofchording.com/)
-* https://en.wikipedia.org/wiki/Modal_analysis vibrations of a plane 
-* [bowtie risk assessment tools](https://www.juliantalbot.com/post/risk-bow-tie-method)
-* [digiKam](https://www.digikam.org/news/2020-07-19-7.0.0_release_announcement/)
-* [Forgivenss](https://www.npr.org/2020/07/28/896245305/why-forgiving-someone-else-is-really-about-you)
-* [How one hour of slow breathing changed my life](https://www.theguardian.com/lifeandstyle/2020/jul/26/every-breath-you-take-the-lost-art-of-breathing)
-* [How to stop procrastinating by using the Fogg Behavior Model](https://www.deprocrastination.co/blog/how-to-stop-procrastinating-by-using-the-fogg-behavior-model)
-* [3 classic books for tech leads](https://sourcelevel.io/blog/3-classic-books-for-tech-leads-or-those-aspiring-to-be)
-* [Browser Extensions I Can't Live Without](https://blog.maskys.com/my-best-chrome-extensions/)
-* [Ask HN: What are some good books for a new CTO to read? | Hacker News](https://news.ycombinator.com/item?id=24126065)
-* [Ask HN: Diamond cutting – any other industries using optimization software? | Hacker News](https://news.ycombinator.com/item?id=24126723)
-* [THE WEB-FIRST GAME ENGINE](https://playcanvas.com/)
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [minGPT: Minimal PyTorch GPT Implementation](https://github.com/karpathy/minGPT) - Educational PyTorch implementation of GPT training from scratch, stripped to essentials for learning transformer architecture.  · [#llm](Index-by-Tag#llm) [#gpt](Index-by-Tag#gpt) [#pytorch](Index-by-Tag#pytorch) [#learning](Index-by-Tag#learning)
+* **A** [Spinning Up in Deep RL: OpenAI Guide](https://spinningup.openai.com/en/latest/user/introduction.html) - OpenAI's educational introduction to deep reinforcement learning concepts, algorithms, and hands-on coding exercises.  · [#reinforcement-learning](Index-by-Tag#reinforcement-learning) [#deep-rl](Index-by-Tag#deep-rl) [#learning](Index-by-Tag#learning)
+* **A** [Second Order Thinking - Strategy Deep Dive](https://models.substack.com/p/second-order-thinking) - Essay on second-order thinking: seeing consequences beyond immediate outcomes in decisions.  · [#strategy](Index-by-Tag#strategy) [#decision-making](Index-by-Tag#decision-making) [#systems-thinking](Index-by-Tag#systems-thinking)
+* **B** [Art of Chording: Stenography Learning Guide](https://www.artofchording.com/) - Free learning resource for stenography using Plover; teaches chord-based typing for higher speed and ergonomic efficiency.  · [#stenography](Index-by-Tag#stenography) [#typing](Index-by-Tag#typing) [#plover](Index-by-Tag#plover)
+* **B** [moreutils: Extended Unix Tools](https://joeyh.name/code/moreutils/) - Collection of modern Unix utilities extending the core toolbox for parallel processing, text manipulation, and automation.  · [#unix-tools](Index-by-Tag#unix-tools) [#cli](Index-by-Tag#cli) [#productivity](Index-by-Tag#productivity)
+* **B** [Glamorous Toolkit: Moldable Development Environment](https://gtoolkit.com/) - Development environment enabling custom analytical tools and live coding for deeper code understanding and exploration.  · [#dev-tools](Index-by-Tag#dev-tools) [#ide](Index-by-Tag#ide) [#moldable-dev](Index-by-Tag#moldable-dev)
+* **B** [List of Finite Element Software Packages](https://en.wikipedia.org/wiki/List_of_finite_element_software_packages) - Comprehensive Wikipedia reference listing FEM software packages, features, developers, and engineering applications.  · [#fem](Index-by-Tag#fem) [#simulation](Index-by-Tag#simulation) [#engineering-tools](Index-by-Tag#engineering-tools)
+* **B** [RetinaFace TensorFlow 2.0 Implementation](https://github.com/StanislasBertrand/RetinaFace-tf2) - TensorFlow 2.0 reimplementation of RetinaFace single-stage face detector with pretrained weights for production use.  · [#face-detection](Index-by-Tag#face-detection) [#tensorflow](Index-by-Tag#tensorflow) [#computer-vision](Index-by-Tag#computer-vision)
+* **B** [35 Honest Low-Budget Startup Tips](https://xaviesteve.com/3579/35-honest-low-budget-startup-tips-advice-from-an-entrepreneur/) - Practical advice collection covering costs, marketing, fundraising, and team building for bootstrapped startups.  · [#startup](Index-by-Tag#startup) [#bootstrapping](Index-by-Tag#bootstrapping) [#entrepreneurship](Index-by-Tag#entrepreneurship)
+* **B** [Codementor - Apply to Become a Mentor](https://www.codementor.io/mentor/apply) - Application portal for software developers to become paid mentors on Codementor.  · [#mentoring](Index-by-Tag#mentoring) [#freelance](Index-by-Tag#freelance) [#community](Index-by-Tag#community)
+* **B** [PlacesToPostYourStartup - Launch Your Product](https://github.com/mmccaff/PlacesToPostYourStartup) - GitHub curated list of sites for posting startups to find beta users.  · [#startups](Index-by-Tag#startups) [#launch](Index-by-Tag#launch) [#marketing](Index-by-Tag#marketing)
+* **C** [Building Your First Micro-SaaS App on Shopify](https://www.preetamnath.com/blog/building-your-first-micro-saas-app-on-shopify) - Step-by-step guide to building and monetizing micro-SaaS applications using Shopify platform as distribution channel.  · [#saas](Index-by-Tag#saas) [#shopify](Index-by-Tag#shopify) [#entrepreneurship](Index-by-Tag#entrepreneurship)
+* **C** [OpenModal: Modal Analysis Software Manual](http://www.openmodal.com/manual.html) - Modal analysis software documentation covering experimental procedures for structural vibration testing and analysis.  · [#modal-analysis](Index-by-Tag#modal-analysis) [#vibration](Index-by-Tag#vibration) [#engineering](Index-by-Tag#engineering)
+* **C** [Ask HN: Best Books for New CTOs](https://news.ycombinator.com/item?id=24126065) - Hacker News discussion with community recommendations for essential books for newly-promoted CTOs and tech leaders.  · [#cto](Index-by-Tag#cto) [#books](Index-by-Tag#books) [#tech-leadership](Index-by-Tag#tech-leadership)
+* **C** [handwritten.js: Text to Handwriting Converter](https://github.com/alias-rahil/handwritten.js#README.md) - JavaScript library converting typed text into realistic handwritten-style output using canvas rendering techniques.  · [#handwriting](Index-by-Tag#handwriting) [#canvas](Index-by-Tag#canvas) [#text-generation](Index-by-Tag#text-generation)
+* **C** [Modal Analysis: Vibration Study Methods](https://en.wikipedia.org/wiki/Modal_analysis) - Technical overview of modal analysis methodology for studying structural vibration and resonance characteristics.  · [#modal-analysis](Index-by-Tag#modal-analysis) [#vibration](Index-by-Tag#vibration) [#engineering](Index-by-Tag#engineering)
+* **C** [digiKam 7.0.0 Release Announcement](https://www.digikam.org/news/2020-07-19-7.0.0_release_announcement/) - Open-source photo management and editing suite release with improved tools for photographers and image curators.  · [#photo-management](Index-by-Tag#photo-management) [#digikam](Index-by-Tag#digikam) [#open-source](Index-by-Tag#open-source)
+* **C** [How GPT-3 Generated Content Topped Hacker News](https://www.theverge.com/2020/8/16/21371049/gpt3-hacker-news-ai-blog) - News report on GPT-3's ability to generate convincing blog posts that fooled Hacker News and ranked organically.  · [#gpt3](Index-by-Tag#gpt3) [#generative-ai](Index-by-Tag#generative-ai) [#media](Index-by-Tag#media)
+* **C** [Wave-Based Simulation of Structural Vibrations](https://cames.ippt.pan.pl/index.php/cames/article/view/97/90) - Peer-reviewed research on efficient simulation techniques for in-plane vibrations in 2D structural systems.  · [#vibration](Index-by-Tag#vibration) [#simulation](Index-by-Tag#simulation) [#structural-analysis](Index-by-Tag#structural-analysis)
+* **C** [Wyzant - Highest Rated Python Tutors](https://www.wyzant.com/Python_tutors.aspx) - Tutoring marketplace connecting learners with top-rated Python tutors nationwide.  · [#tutoring](Index-by-Tag#tutoring) [#python](Index-by-Tag#python) [#education](Index-by-Tag#education)
+* **C** [University Tutor - Find Online Python Tutors](https://www.universitytutor.com/online_python-tutoring) - Directory for finding and comparing online Python tutors by rating and price.  · [#tutoring](Index-by-Tag#tutoring) [#python](Index-by-Tag#python) [#education](Index-by-Tag#education)
+* **C** [TeacherOn - Online Python Tutors Globally](https://www.teacheron.com/online-python-tutors) - Platform connecting learners with 20,000 Python tutors across 125 countries.  · [#tutoring](Index-by-Tag#tutoring) [#python](Index-by-Tag#python) [#global](Index-by-Tag#global)
+* **D** [3 Classic Books for Tech Leads](https://sourcelevel.io/blog/3-classic-books-for-tech-leads-or-those-aspiring-to-be) - (unverified - page not reachable)  · [#tech-leadership](Index-by-Tag#tech-leadership) [#books](Index-by-Tag#books)
+* **D** [Bow-Tie Method for Risk Assessment](https://www.juliantalbot.com/post/risk-bow-tie-method) - (unverified - page not reachable)  · [#risk-management](Index-by-Tag#risk-management) [#bow-tie](Index-by-Tag#bow-tie)
+* **D** [Chegg - Find Python Tutors Online](https://www.chegg.com/tutors/Python-Programming-online-tutoring/) - (unverified - page not reachable)  · [#tutoring](Index-by-Tag#tutoring) [#python](Index-by-Tag#python) [#education](Index-by-Tag#education) · [archived](https://web.archive.org/web/20210201112114/https://www.chegg.com/tutors/Python-Programming-online-tutoring/)
+* **D** [PDF - Vibration Simulation](http://31.186.81.235:8080/api/files/view/42572.pdf) - (unverified - page not reachable)  · [#simulation](Index-by-Tag#simulation) [#vibration](Index-by-Tag#vibration)
+* **D** [Personal Brand in IT - Interview with Ola Kunysz](https://aiflops.com/marka-osobista-w-it-wywiad-programistka-ola-kunysz/) - (unverified - page not reachable)  · [#personal-brand](Index-by-Tag#personal-brand) [#career](Index-by-Tag#career) · [archived](https://web.archive.org/web/20210421013414/https://aiflops.com/marka-osobista-w-it-wywiad-programistka-ola-kunysz/)
+* **D** [Preply - Find Online Python Tutors](https://preply.com/en/skype/python-tutors?priceRange=125-170&cf=3.72) - (unverified - page not reachable)  · [#tutoring](Index-by-Tag#tutoring) [#python](Index-by-Tag#python) [#education](Index-by-Tag#education)
+* **D** [Ryeboard - Places to Post Your Startup](https://app.ryeboard.com/card/92672dba-a4a8-4be0-88db-b4feca771afa) - (unverified - page not reachable)  · [#startups](Index-by-Tag#startups) [#launch](Index-by-Tag#launch) [#marketing](Index-by-Tag#marketing)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [XFM2: 64-Voice FM Synthesizer on FPGA](https://www.futur3soundz.com/xfm2) - Hardware FM synthesizer with 64 voices, 6 operators per voice, effects processor built on FPGA; Polish product at 600 PLN.  · [#synthesizer](Index-by-Tag#synthesizer) [#fm-synthesis](Index-by-Tag#fm-synthesis) [#fpga](Index-by-Tag#fpga) · [M](For-Maciek)
+* **A** [Digitakt Internal Battery Modification](https://www.elektronauts.com/t/digitakt-modified-with-internal-battery/91600) - Forum post on adding internal battery to Elektron Digitakt for 5+ hours unplugged.  · [#hardware-mod](Index-by-Tag#hardware-mod) [#elektron](Index-by-Tag#elektron) [#digitakt](Index-by-Tag#digitakt) · [M](For-Maciek)
+* **A** [Digitone/Digitakt Battery Frame - Thingiverse](https://www.thingiverse.com/thing:4122683) - 3D printable frame design for internal battery mod in Elektron Digitone/Digitakt.  · [#hardware-mod](Index-by-Tag#hardware-mod) [#3d-printing](Index-by-Tag#3d-printing) [#elektron](Index-by-Tag#elektron) · [M](For-Maciek)
+* **B** [dtdump: Overbridge Protocol Implementation](https://github.com/droelfdroelf/dtdump) - Open-source reverse-engineered implementation of Elektron's Overbridge protocol for DAW integration and hardware control.  · [#protocol](Index-by-Tag#protocol) [#elektron](Index-by-Tag#elektron) [#daw](Index-by-Tag#daw) · [M](For-Maciek)
+* **B** [Woolyss Chipmusic Samples and Loops](https://woolyss.com/chipmusic-samples.php?s=LITTLE-SCALE%20-%20Free%208%20Bit%20Samples%20Packs&fbclid=IwAR0iGrEfG7TN90rruQqs1Vh8HJzQy8J7_relFaUiNrQ-kB-TObRyqRPP1Mc) - Free repository of chiptune and 8-bit music samples, loops, and retro music resources for tracking and lo-fi production.  · [#chiptune](Index-by-Tag#chiptune) [#samples](Index-by-Tag#samples) [#8-bit-music](Index-by-Tag#8-bit-music) · [M](For-Maciek)
+* **B** [Elektron Digitakt 3S2P 18650 Battery Holder](https://www.thingiverse.com/thing:4295923) - 3D-printable battery enclosure for Elektron Digitakt drum computer; extends runtime to 7000mAh versus 5000mAh stock.  · [#hardware](Index-by-Tag#hardware) [#battery](Index-by-Tag#battery) [#3d-print](Index-by-Tag#3d-print) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [MicroPython: Python for Microcontrollers](https://micropython.org/) - Lean Python implementation optimized for microcontrollers and embedded systems; enables Pythonic firmware on constrained hardware.  · [#micropython](Index-by-Tag#micropython) [#microcontroller](Index-by-Tag#microcontroller) [#embedded](Index-by-Tag#embedded) · [M](For-Maciek)
+* **A** [epaper.js: E-Paper Display Driver for Raspberry Pi](https://github.com/samsonmking/epaper.js) - Node.js library for controlling e-ink displays on Raspberry Pi; render UI via HTML/JavaScript without custom firmware.  · [#epaper](Index-by-Tag#epaper) [#raspberrypi](Index-by-Tag#raspberrypi) [#hardware](Index-by-Tag#hardware) [#nodejs](Index-by-Tag#nodejs) · [M](For-Maciek)
+* **B** [Ct.js: Free 2D Game Engine](https://ctjs.rocks/) - Browser-based 2D game engine with visual editor, solid documentation, and modular architecture for learning game development.  · [#game-engine](Index-by-Tag#game-engine) [#javascript](Index-by-Tag#javascript) [#2d-games](Index-by-Tag#2d-games) · [M](For-Maciek)
+* **B** [PlayCanvas: Web-First Game Engine](https://playcanvas.com/) - Open-source browser-based game engine supporting AR/VR and interactive ads; requires no downloads for development.  · [#game-engine](Index-by-Tag#game-engine) [#webgl](Index-by-Tag#webgl) [#3d-graphics](Index-by-Tag#3d-graphics) · [M](For-Maciek)
+* **C** [Optimization Software: Diamond Cutting and Beyond](https://news.ycombinator.com/item?id=24126723) - Hacker News thread exploring optimization techniques used in diamond cutting and cross-industry applications.  · [#optimization](Index-by-Tag#optimization) [#algorithms](Index-by-Tag#algorithms)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Stopping Procrastination With the Fogg Behavior Model](https://www.deprocrastination.co/blog/how-to-stop-procrastinating-by-using-the-fogg-behavior-model) - Application of Stanford professor BJ Fogg's behavior model to understand motivation and overcome procrastination triggers.  · [#procrastination](Index-by-Tag#procrastination) [#behavior-model](Index-by-Tag#behavior-model) [#productivity](Index-by-Tag#productivity)
+* **C** [The Phoenix Effect: Psychedelics and Cognitive Reversal](https://mad.science.blog/2020/08/16/the-phoenix-effect-reversing-mental-age-with-psychedelics/) - Exploration of how serotonergic psychedelics may restore cognitive flexibility and reverse psychological aging patterns.  · [#psychedelics](Index-by-Tag#psychedelics) [#psychology](Index-by-Tag#psychology) [#consciousness](Index-by-Tag#consciousness)
+* **C** [Why Forgiving Someone Is Really About You](https://www.npr.org/2020/07/28/896245305/why-forgiving-someone-else-is-really-about-you) - NPR guide explaining how practicing forgiveness benefits your own mental health by processing hurt and finding peace.  · [#psychology](Index-by-Tag#psychology) [#forgiveness](Index-by-Tag#forgiveness) [#mental-health](Index-by-Tag#mental-health)
+* **C** [Slow Breathing: The Lost Art of Breathing](https://www.theguardian.com/lifeandstyle/2020/jul/26/every-breath-you-take-the-lost-art-of-breathing) - Personal account of how deliberate slow-breathing practice improved sleep quality and overall sense of calm.  · [#breathing](Index-by-Tag#breathing) [#health](Index-by-Tag#health) [#wellness](Index-by-Tag#wellness)
+* **C** [FRSI - Polish Information Society Foundation](https://frsi.org.pl/o-nas/) - Polish nonprofit founded 2008 promoting digital society and information access.  · [#poland](Index-by-Tag#poland) [#civic-org](Index-by-Tag#civic-org) [#digital](Index-by-Tag#digital)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2020**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

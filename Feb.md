@@ -1,94 +1,106 @@
-## [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
-## Worth checking:
-* [JavaScript: What the heck is a Callback?](https://codeburst.io/javascript-what-the-heck-is-a-callback-aba4da2deced) [[JS]]
-* [Beginner’s Guide to Retrain GPT-2 (117M) to Generate Custom Text Content](https://medium.com/@ngwaifoong92/beginners-guide-to-retrain-gpt-2-117m-to-generate-custom-text-content-8bb5363d8b7f) [[AI]]
-* [Better Language Models
-and Their Implications](https://openai.com/blog/better-language-models/) [[AI]]
-* [A beginner’s guide to training and generating text using GPT2](https://medium.com/@stasinopoulos.dimitrios/a-beginners-guide-to-training-and-generating-text-using-gpt2-c2f2e1fbd10a) [[AI]]
-* [How to deal with nested callbacks and avoid “callback hell”](https://www.freecodecamp.org/news/how-to-deal-with-nested-callbacks-and-avoid-callback-hell-1bc8dc4a2012/)
-* [Callback Hell](http://callbackhell.com/)
-* [selenium alternative mherrmann
-/
-helium](https://github.com/mherrmann/helium)
-* [Spout](https://spout.zeal.co/)
-* [REALTIME MUSIC VISUALIZER](http://nestimmersion.ca/nestdrop.html)
-* [short intro to NODE maxogden/art-of-node](https://github.com/maxogden/art-of-node#callbacks)
-* [google NLP T5](https://ai.googleblog.com/2020/02/exploring-transfer-learning-with-t5.html)
-* [How To Design Mobile Apps For One-Hand Usage](https://www.smashingmagazine.com/2020/02/design-mobile-apps-one-hand-usage/)
-* [paper-clay-air-humidifier](https://maximelouis.com/paper-clay-air-humidifier)
-* [THE HOLLOWAY GUIDE TO
-Equity Compensation](https://www.holloway.com/g/equity-compensation)
-* [Sign up for my personal mailing list](https://www.behaviormodel.org/)
-* [MEVN ecommerce solution](https://github.com/Viveckh/Veniqa)
-* [UNIVERSALHARMONY.INFO](https://universalharmony.info/?fbclid=IwAR3-voryxWh6BfXt2-h2T0pReHpIpZHXDLpFhbIWqbIr0LCpaKq_m1GTZW0)
-* [Unix Toolbox](http://cb.vu/unixtoolbox.xhtml)
-* [How to Write Usefully](http://paulgraham.com/useful.html)
-* [wysiwyg scripting language scraper syscolabs/kasaya](https://github.com/syscolabs/kasaya)
-* [Learn Authentication The Hard Way: Part Three](https://www.andrew-best.com/posts/learn-auth-the-hard-way-part-three/)
-* [Explorable Explanations](https://explorabl.es/)
-* [Create a First-Person Shooter In Godot – Part 1](https://godottutorials.pro/fps-godot-tutorial/)
-* [remote work - Asynchronous Meetings](https://www.yac.chat/blog/the-shifting-state-of-remote-work)
-* [ An interactive demo walk-through tagspace/trevor-demo](https://github.com/tagspace/trevor-demo)
-* [How to Collaborate with People You Don’t Like](https://hbr.org/2018/12/how-to-collaborate-with-people-you-dont-like)
-* [Jak junior developer powinien przygotować się do szukania pracy](https://geek.justjoin.it/junior-developer-przygotowac-sie-szukania-pracy/)
-* [GIRL INTO THE CODE](http://www.girlintothecode.pl/praca/cv-junior-front-end-developera/)
-* [CV programisty. Jak powinno wyglądać?](https://bulldogjob.pl/news/56-cv-programisty-jak-powinno-wygladac)
-* [CV junior java developera](https://4programmers.net/Forum/Kariera/310158-cv_junior_java_developera)
-* [Recenzja CV młodego programisty](https://devstyle.pl/2016/05/16/recenzja-cv-mlodego-programisty/)
-* [CV programisty - Jak napisać dobre CV do IT?](https://kodilla.com/pl/blog/cv-programisty)
-* [Wyzwanie Junior Developer: Jak napisać CV i przygotować się do rozmowy rekrutacyjnej](https://www.wakeupandcode.pl/jak-napisac-cv-junior-developer/)
-* [angular starter kit - ngx-rocket/starter-kit](https://github.com/ngx-rocket/starter-kit)
-* [Dopamine and temporal difference learning: A fruitful relationship between neuroscience and AI](https://deepmind.com/blog/article/Dopamine-and-temporal-difference-learning-A-fruitful-relationship-between-neuroscience-and-AI)
-* [HOW TO TALK TO YOUR CUSTOMERS](http://howtomarketagame.com/2020/02/17/how-to-talk-to-your-customers/)
-* [What 8 years of side projects has taught me](https://www.junglecoder.com/blog/idea-chain-themes)
-* [How To Take Smart Notes: 10 Principles to Revolutionize Your Note-Taking and Writing](https://praxis.fortelabs.co/how-to-take-smart-notes/)
-* [23 rules to run a software startup with minimum hassle](https://www.joisig.com/rules-software-startup-minimum-hassle)
-* [productivity in one text file - One file to rule them all](https://jeffhuang.com/productivity_text_file/)
-* [How To Grip A Pen???](https://mlu.red/muse/52609266310.html)
-* [Ask HN: What automation tools have you used to replace mundane activities? | Hacker News](https://news.ycombinator.com/item?id=22345150)
-* [Sherbet: an ergonomic gaming keypad](https://www.billiam.org/2019/05/29/sherbet-an-ergonomic-keypad)
-* [The New Business of AI (and How It’s Different From Traditional Software)](https://a16z.com/2020/02/16/the-new-business-of-ai-and-how-its-different-from-traditional-software/)
-* [Building a static serverless website using S3 and CloudFront](https://sanderknape.com/2020/02/building-a-static-serverless-website-using-s3-cloudfront/)
-* [on design thinking - Spectacle of Participation](https://nplusonemag.com/issue-35/reviews/on-design-thinking/)
-null
-* [How I Learned French in 12 Months](http://www.runwes.com/2020/02/11/howilearnedfrench.html)
-* [sweat equity ventures - VALUE IS EARNED](https://www.sweatequity.vc/)
-* [static site hosting Clodui](https://www.clodui.com/)
-* [jasonmayes/Real-Time-Person-Removal](https://github.com/jasonmayes/Real-Time-Person-Removal)
-* [google
-/
-trax AI deep learning](https://github.com/google/trax)
-* [Nothing Changes Until You Do](https://www.armory.io/blog/nothing-changes-until-you-do/)
-* [Bot detection 101: How to detect web bots?](https://antoinevastel.com/javascript/2020/02/09/detecting-web-bots.html)
-* [Rollerball Pens That Use Fountain Pen Ink](https://unsharpen.com/rollerball-pen-fountain-pen-ink/)
-* [VGraupera
-/
-1on1-questions](https://github.com/VGraupera/1on1-questions)
-* [SEO Case Study - 0 To 200,000 Monthly Organic Traffic](https://apollodigital.io/blog/seo-case-study)
-* [Real love stories](https://aeon.co/essays/how-emotionally-focused-couple-therapy-can-help-love-last)
-* **https://tonejs.github.io/docs/13.8.25/AMOscillator**
-* [School
-for The Work](https://thework.com/school-for-the-work-byron-katie/)
-* [How do you have deep, written discussions with your teams? | Hacker News](https://news.ycombinator.com/item?id=22081399)
-* [3 tricks to start working despite not feeling like it](https://www.deprocrastination.co/blog/3-tricks-to-start-working-despite-not-feeling-like-it)
-* [Kids do program - Experiences from the course](https://sar3.ch/en/blog/kinder-programmieren-erfahrungen)
-* **[ideas list](https://samsquire.github.io/ideas/)**
-* [ageitgey
-/
-face_recognition](https://github.com/ageitgey/face_recognition)
-* [Setting Up Your Webcam, Lights, and Audio for Remote Work, Podcasting, Videos, and Streaming](https://mattstauffer.com/blog/setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming/)
-* [Why procrastination is about managing emotions not time](https://www.bbc.com/worklife/article/20200121-why-procrastination-is-about-managing-emotions-not-time)
-* [Barons of Crap](https://thebaffler.com/latest/barons-of-crap-kaiser-schatzlein)
-* [‘McMillions’: How ex-cop orchestrated $24 million McDonald’s Monopoly scam](https://nypost.com/2020/02/01/mcmillions-how-ex-cop-orchestrated-24-million-mcdonalds-monopoly-scam/)
-* [GAME AI Welcome! It's all free!](http://www.gameaipro.com/)
-* [Seneca on The Shortness of Time](https://fs.blog/2017/03/seneca-on-the-shortness-of-time/)
-* [fuzzy notepad](https://eev.ee/blog/2017/10/07/javascript-got-better-while-i-wasnt-looking/)
-* [5-MeO-DMT: The 20-Minute Psychoactive Toad Experience That’s Transforming Lives](https://www.forbes.com/sites/davidcarpenter/2020/02/02/5-meo-dmt-the-20-minute-psychoactive-toad-experience-thats-transforming-lives/#5e890ffd38a1)
-* [Hard Negotiations: Why a Softer Approach Yields Better Outcomes](https://knowledge.wharton.upenn.edu/article/hard-negotiations-why-a-softer-approach-yields-better-outcomes/)
-* [Tips from Poland on
-Old-School Zero Waste](https://culture.pl/en/article/tips-from-poland-on-old-school-zero-waste)
-* [mgschwan
-/
-VRWorkout](https://github.com/mgschwan/VRWorkout/)
+# Feb 2020
 
-* [Ask HN: Where do you find software development freelance work? | Hacker News](https://news.ycombinator.com/item?id=22215941)
+75 links - Work 52 · Music 2 · Fun 7 · Life 14
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [1on1-questions: Mega list of meeting questions](https://github.com/VGraupera/1on1-questions) - Curated conversation starters and discussion prompts for effective one-on-one meetings across contexts.  · [#1on1-meetings](Index-by-Tag#1on1-meetings) [#coaching](Index-by-Tag#coaching) [#management](Index-by-Tag#management)
+* **A** [Exploring Transfer Learning with T5](https://ai.googleblog.com/2020/02/exploring-transfer-learning-with-t5.html) - Google's research blog introducing T5, a unified text-to-text transformer for multiple NLP tasks.  · [#llm](Index-by-Tag#llm) [#nlp](Index-by-Tag#nlp) [#transfer-learning](Index-by-Tag#transfer-learning)
+* **A** [The Holloway Guide to Equity Compensation](https://www.holloway.com/g/equity-compensation) - Comprehensive reference on stock options, RSUs, and tax implications for startup stakeholders.  · [#equity](Index-by-Tag#equity) [#compensation](Index-by-Tag#compensation) [#startup](Index-by-Tag#startup)
+* **A** [Better Language Models and Their Implications](https://openai.com/blog/better-language-models/) - OpenAI's research blog announcing GPT-2 and discussing implications of large language models.  · [#llm](Index-by-Tag#llm) [#gpt-2](Index-by-Tag#gpt-2) [#ai-research](Index-by-Tag#ai-research)
+* **B** [Hard Negotiations: Why a Softer Approach Yields Better Outcomes](https://knowledge.wharton.upenn.edu/article/hard-negotiations-why-a-softer-approach-yields-better-outcomes/) - Research on negotiation strategies showing softer, collaborative approaches outperform more aggressive tactics.  · [#negotiation](Index-by-Tag#negotiation) [#business](Index-by-Tag#business) [#communication](Index-by-Tag#communication)
+* **B** [Dopamine and temporal difference learning in AI](https://deepmind.com/blog/article/Dopamine-and-temporal-difference-learning-A-fruitful-relationship-between-neuroscience-and-AI) - DeepMind research linking neuroscience of dopamine to temporal-difference learning in reinforcement learning.  · [#ai](Index-by-Tag#ai) [#reinforcement-learning](Index-by-Tag#reinforcement-learning) [#neuroscience](Index-by-Tag#neuroscience)
+* **B** [How do you have deep, written discussions with teams?](https://news.ycombinator.com/item?id=22081399) - Hacker News discussion on asynchronous communication and collaborative decision-making for distributed teams.  · [#communication](Index-by-Tag#communication) [#remote-work](Index-by-Tag#remote-work) [#team-building](Index-by-Tag#team-building)
+* **B** [ngx-rocket starter kit: Angular 14+ enterprise projects](https://github.com/ngx-rocket/starter-kit) - Enterprise-grade Angular starter kit with pre-configured tools and development best practices for teams.  · [#angular](Index-by-Tag#angular) [#starter-kit](Index-by-Tag#starter-kit) [#frontend](Index-by-Tag#frontend)
+* **B** [JavaScript: What the heck is a Callback?](https://codeburst.io/javascript-what-the-heck-is-a-callback-aba4da2deced) - Beginner-friendly explanation of JavaScript callbacks with practical, easy-to-understand code examples.  · [#javascript](Index-by-Tag#javascript) [#callbacks](Index-by-Tag#callbacks) [#async](Index-by-Tag#async)
+* **B** [Unix Toolbox](http://cb.vu/unixtoolbox.xhtml) - Authoritative reference for Linux/Unix commands, networking, server security, and sysadmin techniques.  · [#linux](Index-by-Tag#linux) [#unix](Index-by-Tag#unix) [#sysadmin](Index-by-Tag#sysadmin)
+* **B** [How to Write Usefully](http://paulgraham.com/useful.html) - Paul Graham's essay on principles for writing substantive, useful essays rather than pure persuasion.  · [#writing](Index-by-Tag#writing) [#essays](Index-by-Tag#essays) [#communication](Index-by-Tag#communication)
+* **B** [How To Design Mobile Apps For One-Hand Usage](https://www.smashingmagazine.com/2020/02/design-mobile-apps-one-hand-usage/) - UX design guidelines for optimizing mobile interfaces for accessibility and single-hand operation.  · [#mobile-ux](Index-by-Tag#mobile-ux) [#design](Index-by-Tag#design) [#accessibility](Index-by-Tag#accessibility)
+* **B** [Veniqa - MEVN E-Commerce Platform](https://github.com/Viveckh/Veniqa) - Full-stack e-commerce boilerplate using MongoDB, Express, Vue.js, Node.js with cloud integration.  · [#mevn](Index-by-Tag#mevn) [#ecommerce](Index-by-Tag#ecommerce) [#full-stack](Index-by-Tag#full-stack)
+* **B** [google/trax: Deep Learning with Clear Code and Speed](https://github.com/google/trax) - Google's deep learning library emphasizing clear code and performance for rapid experimentation.  · [#deep-learning](Index-by-Tag#deep-learning) [#tensorflow](Index-by-Tag#tensorflow) [#python](Index-by-Tag#python)
+* **B** [23 rules to run a software startup with minimum hassle](https://www.joisig.com/rules-software-startup-minimum-hassle) - Bootstrapper's rules for lean startup operations, eliminating waste and maintaining team focus.  · [#startup](Index-by-Tag#startup) [#bootstrapping](Index-by-Tag#bootstrapping) [#business-ops](Index-by-Tag#business-ops)
+* **B** [Callback Hell](http://callbackhell.com/) - Educational resource explaining callback hell and demonstrating solutions for async JavaScript.  · [#javascript](Index-by-Tag#javascript) [#callbacks](Index-by-Tag#callbacks) [#async](Index-by-Tag#async)
+* **B** [On Design Thinking](https://nplusonemag.com/issue-35/reviews/on-design-thinking/) - Critical analysis of design thinking methodology and its claims to epistemological superiority.  · [#design-thinking](Index-by-Tag#design-thinking) [#critique](Index-by-Tag#critique) [#methodology](Index-by-Tag#methodology)
+* **B** [Art of Node](https://github.com/maxogden/art-of-node#callbacks) - Concise, beginner-friendly introduction to Node.js fundamentals, core concepts, and patterns.  · [#nodejs](Index-by-Tag#nodejs) [#javascript](Index-by-Tag#javascript) [#tutorial](Index-by-Tag#tutorial)
+* **B** [Explorable Explanations](https://explorabl.es/) - Hub of interactive, explorable learning experiences designed to teach concepts through play.  · [#education](Index-by-Tag#education) [#interactive-learning](Index-by-Tag#interactive-learning) [#visualization](Index-by-Tag#visualization)
+* **B** [Jak junior developer powinien przygotować się do szukania pracy](https://geek.justjoin.it/junior-developer-przygotowac-sie-szukania-pracy/) - Polish guide on job search preparation for junior developers: resume, portfolio, interviews.  · [#junior-dev](Index-by-Tag#junior-dev) [#career](Index-by-Tag#career) [#job-search](Index-by-Tag#job-search)
+* **B** [What 8 years of side projects has taught me](https://www.junglecoder.com/blog/idea-chain-themes) - Developer's reflections on sustained side projects: lessons on focus, shipping, and growth.  · [#side-projects](Index-by-Tag#side-projects) [#career](Index-by-Tag#career) · [M](For-Maciek)
+* **B** [Ask HN: What automation tools have you used?](https://news.ycombinator.com/item?id=22345150) - Hacker News thread collecting automation tools and techniques for replacing mundane tasks.  · [#automation](Index-by-Tag#automation) [#productivity](Index-by-Tag#productivity) [#tools](Index-by-Tag#tools)
+* **B** [How to Deal with Nested Callbacks and Avoid Callback Hell](https://www.freecodecamp.org/news/how-to-deal-with-nested-callbacks-and-avoid-callback-hell-1bc8dc4a2012/) - Guide to refactoring deeply nested JavaScript callbacks using Promises and async patterns.  · [#javascript](Index-by-Tag#javascript) [#callbacks](Index-by-Tag#callbacks) [#async](Index-by-Tag#async)
+* **B** [Recenzja CV młodego programisty](https://devstyle.pl/2016/05/16/recenzja-cv-mlodego-programisty/) - Polish article reviewing and critiquing young programmer resumes with actionable feedback.  · [#cv](Index-by-Tag#cv) [#career](Index-by-Tag#career) [#job-search](Index-by-Tag#job-search)
+* **B** [How to Collaborate with People You Don't Like](https://hbr.org/2018/12/how-to-collaborate-with-people-you-dont-like) - Harvard Business Review framework for collaborating productively with people you dislike.  · [#collaboration](Index-by-Tag#collaboration) [#leadership](Index-by-Tag#leadership) [#people-management](Index-by-Tag#people-management)
+* **B** [Fogg Behavior Model](https://www.behaviormodel.org/) - BJ Fogg's foundational framework for understanding and designing human behavior change.  · [#behavior-change](Index-by-Tag#behavior-change) [#product-design](Index-by-Tag#product-design) [#psychology](Index-by-Tag#psychology)
+* **B** [Learn Authentication The Hard Way: Part Three](https://www.andrew-best.com/posts/learn-auth-the-hard-way-part-three/) - Deep-dive series on modern authentication standards, OAuth specs, and security details.  · [#authentication](Index-by-Tag#authentication) [#security](Index-by-Tag#security) [#oauth](Index-by-Tag#oauth)
+* **B** [Beginner's Guide to Retrain GPT-2 for Custom Text](https://medium.com/@ngwaifoong92/beginners-guide-to-retrain-gpt-2-117m-to-generate-custom-text-content-8bb5363d8b7f) - Step-by-step tutorial for fine-tuning GPT-2 on custom datasets using accessible tools.  · [#llm](Index-by-Tag#llm) [#gpt-2](Index-by-Tag#gpt-2) [#fine-tuning](Index-by-Tag#fine-tuning)
+* **B** [Beginner's Guide to Training GPT-2](https://medium.com/@stasinopoulos.dimitrios/a-beginners-guide-to-training-and-generating-text-using-gpt2-c2f2e1fbd10a) - Practical tutorial for training GPT-2 text models using GPT2-simple on Google Colab.  · [#llm](Index-by-Tag#llm) [#gpt-2](Index-by-Tag#gpt-2) [#google-colab](Index-by-Tag#google-colab)
+* **B** [Real-Time-Person-Removal with TensorFlow.js](https://github.com/jasonmayes/Real-Time-Person-Removal) - TensorFlow.js library for real-time removal of people from images in web browsers.  · [#tensorflow](Index-by-Tag#tensorflow) [#computer-vision](Index-by-Tag#computer-vision) [#javascript](Index-by-Tag#javascript)
+* **B** [CV programisty - jak powinno wyglądać?](https://bulldogjob.pl/news/56-cv-programisty-jak-powinno-wygladac) - Polish guide on crafting effective developer resumes to impress Polish employers.  · [#cv](Index-by-Tag#cv) [#career](Index-by-Tag#career) [#job-search](Index-by-Tag#job-search)
+* **B** [Helium - Python Web Automation](https://github.com/mherrmann/helium) - Lightweight Python library for web automation, a simpler alternative to Selenium.  · [#python](Index-by-Tag#python) [#web-automation](Index-by-Tag#web-automation) [#selenium-alternative](Index-by-Tag#selenium-alternative)
+* **B** [SEO Case Study: 0 to 197,514 Monthly Visitors](https://apollodigital.io/blog/seo-case-study) - Step-by-step SEO strategy that grew a SaaS site to 200K monthly organic visitors.  · [#seo](Index-by-Tag#seo) [#case-study](Index-by-Tag#case-study) [#growth](Index-by-Tag#growth)
+* **B** [ageitgey/face_recognition: simplest facial recognition API](https://github.com/ageitgey/face_recognition) - Simple Python and CLI library for facial recognition and face detection tasks.  · [#face-recognition](Index-by-Tag#face-recognition) [#computer-vision](Index-by-Tag#computer-vision) [#python](Index-by-Tag#python)
+* **B** [Bot detection 101: How to detect web bots?](https://antoinevastel.com/javascript/2020/02/09/detecting-web-bots.html) - Techniques and methods for detecting automated bots and fraud in web traffic.  · [#bot-detection](Index-by-Tag#bot-detection) [#security](Index-by-Tag#security) [#javascript](Index-by-Tag#javascript)
+* **C** [How to talk to your customers](http://howtomarketagame.com/2020/02/17/how-to-talk-to-your-customers/) - Guide on customer communication strategies and building lasting relationships through personal interaction.  · [#customer-communication](Index-by-Tag#customer-communication) [#business](Index-by-Tag#business)
+* **C** [Nothing Changes Until You Do](https://www.armory.io/blog/nothing-changes-until-you-do/) - Article on personal responsibility and organizational change implementation in software delivery context.  · [#change-management](Index-by-Tag#change-management) [#devops](Index-by-Tag#devops)
+* **C** [Trevor Demo - Interactive Data Platform](https://github.com/tagspace/trevor-demo) - Open-source interactive demo showcasing Trevor.io's data analytics, intelligence, and visualizations.  · [#analytics](Index-by-Tag#analytics) [#data-tools](Index-by-Tag#data-tools) [#visualization](Index-by-Tag#visualization)
+* **C** [Building a static serverless website with S3 and CloudFront](https://sanderknape.com/2020/02/building-a-static-serverless-website-using-s3-cloudfront/) - Guide to AWS-based static site hosting for speed, scalability, and reduced operational complexity.  · [#aws](Index-by-Tag#aws) [#static-sites](Index-by-Tag#static-sites) [#devops](Index-by-Tag#devops)
+* **C** [Ask HN: Where do you find software development freelance work?](https://news.ycombinator.com/item?id=22215941) - Hacker News thread on freelance platforms, networks, and strategies for finding development work.  · [#freelancing](Index-by-Tag#freelancing) [#career](Index-by-Tag#career) [#remote-work](Index-by-Tag#remote-work)
+* **C** [JavaScript got better while I wasn't looking](https://eev.ee/blog/2017/10/07/javascript-got-better-while-i-wasnt-looking/) - Developer's perspective on improvements in JavaScript language features and modern web tooling.  · [#javascript](Index-by-Tag#javascript) [#programming](Index-by-Tag#programming) [#web-dev](Index-by-Tag#web-dev)
+* **C** [Sweat Equity Ventures](https://www.sweatequity.vc/) - Alternative venture model trading expertise and time for equity with experienced operators.  · [#venture](Index-by-Tag#venture) [#startup-funding](Index-by-Tag#startup-funding) [#business](Index-by-Tag#business)
+* **C** [CV junior java developera](https://4programmers.net/Forum/Kariera/310158-cv_junior_java_developera) - Polish forum discussion reviewing and providing feedback on junior Java developer resumes.  · [#cv](Index-by-Tag#cv) [#career](Index-by-Tag#career) [#java](Index-by-Tag#java)
+* **C** [Wyzwanie Junior Developer: CV i rozmowy rekrutacyjne](https://www.wakeupandcode.pl/jak-napisac-cv-junior-developer/) - Polish guide for junior devs: writing CVs, interview prep, bootcamp-to-job transitions.  · [#cv](Index-by-Tag#cv) [#junior-dev](Index-by-Tag#junior-dev) [#interview-prep](Index-by-Tag#interview-prep)
+* **C** [Jak napisać dobre CV do IT?](https://kodilla.com/pl/blog/cv-programisty) - Polish guide on writing developer CVs with tips on structure and content presentation.  · [#cv](Index-by-Tag#cv) [#job-hunting](Index-by-Tag#job-hunting) [#polish](Index-by-Tag#polish)
+* **C** [The Shifting State of Remote Work](https://www.yac.chat/blog/the-shifting-state-of-remote-work) - Analysis of asynchronous collaboration tools and trends in remote work environments.  · [#remote-work](Index-by-Tag#remote-work) [#async](Index-by-Tag#async) [#collaboration](Index-by-Tag#collaboration)
+* **D** [CV Junior Front-End Developer](http://www.girlintothecode.pl/praca/cv-junior-front-end-developera/) - (unverified - page not reachable)  · [#career](Index-by-Tag#career) [#frontend](Index-by-Tag#frontend) [#cv](Index-by-Tag#cv)
+* **D** [ideas list](https://samsquire.github.io/ideas/) - (unverified - page not reachable)  · [#ideas](Index-by-Tag#ideas) [#projects](Index-by-Tag#projects) · [archived](https://web.archive.org/web/20240518075949/https://samsquire.github.io/ideas/)
+* **D** [Kasaya](https://github.com/syscolabs/kasaya) - (unverified - page not reachable)  · [#web-automation](Index-by-Tag#web-automation) [#browser-automation](Index-by-Tag#browser-automation) · [archived](https://web.archive.org/web/20201216115716/https://github.com/syscolabs/kasaya)
+* **D** [Kids do program - Experiences from the course](https://sar3.ch/en/blog/kinder-programmieren-erfahrungen) - (unverified - page not reachable)  · [#teaching](Index-by-Tag#teaching) [#kids](Index-by-Tag#kids) [#programming](Index-by-Tag#programming) · [archived](https://web.archive.org/web/20220924050216/https://sar3.ch/en/blog/kinder-programmieren-erfahrungen/)
+* **D** [The New Business of AI (and How It's Different)](https://a16z.com/2020/02/16/the-new-business-of-ai-and-how-its-different-from-traditional-software/) - (unverified - page not reachable)  · [#ai](Index-by-Tag#ai) [#business-models](Index-by-Tag#business-models) · [archived](https://web.archive.org/web/20211021155956/https://a16z.com/2020/02/16/the-new-business-of-ai-and-how-its-different-from-traditional-software/)
+* **F** [Clodui](https://www.clodui.com/) - (unverified - page not reachable)  · [#hosting](Index-by-Tag#hosting) [#webdev](Index-by-Tag#webdev)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **B** [NestDrop - Audio-Reactive VJ Visualizer](http://nestimmersion.ca/nestdrop.html) - Free advanced VJ tool creating real-time audio-reactive visuals using Milkdrop technology.  · [#vj](Index-by-Tag#vj) [#audio-reactive](Index-by-Tag#audio-reactive) [#visualization](Index-by-Tag#visualization) · [M](For-Maciek)
+* **D** [Tone.js AMOscillator Documentation](https://tonejs.github.io/docs/13.8.25/AMOscillator**) - (unverified - page not reachable)  · [#web-audio](Index-by-Tag#web-audio) [#synthesis](Index-by-Tag#synthesis) [#javascript](Index-by-Tag#javascript) · [M](For-Maciek) · `dead`
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [Setting Up Webcam, Lights, and Audio for Remote Work and Streaming](https://mattstauffer.com/blog/setting-up-your-webcam-lights-and-audio-for-remote-work-podcasting-videos-and-streaming/) - Comprehensive hardware setup guide for remote work, podcasting, video production and streaming.  · [#audio](Index-by-Tag#audio) [#streaming](Index-by-Tag#streaming) [#hardware-setup](Index-by-Tag#hardware-setup) · [M](For-Maciek)
+* **B** [Game AI Pro](http://www.gameaipro.com/) - Free online resource and book chapters on game AI techniques, algorithms and best practices.  · [#game-ai](Index-by-Tag#game-ai) [#game-development](Index-by-Tag#game-development) · [M](For-Maciek)
+* **B** [Sherbet: an ergonomic gaming keypad](https://www.billiam.org/2019/05/29/sherbet-an-ergonomic-keypad) - Design and build process for custom one-handed gaming keypad including fabrication details.  · [#keyboard](Index-by-Tag#keyboard) [#ergonomics](Index-by-Tag#ergonomics) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [Spout](https://spout.zeal.co/) - Free, open-source software for ultra-low-latency real-time video routing on Windows.  · [#video](Index-by-Tag#video) [#real-time](Index-by-Tag#real-time) [#vj-tools](Index-by-Tag#vj-tools) · [M](For-Maciek)
+* **C** [VRWorkout: High-intensity virtual reality workout game](https://github.com/mgschwan/VRWorkout/) - VR fitness game combining high-intensity workouts with virtual reality gaming for exercise.  · [#vr](Index-by-Tag#vr) [#fitness](Index-by-Tag#fitness) [#game-development](Index-by-Tag#game-development) · [M](For-Maciek)
+* **D** [Create a First-Person Shooter in Godot – Part 1](https://godottutorials.pro/fps-godot-tutorial/) - (unverified - page not reachable)  · [#godot](Index-by-Tag#godot) [#game-development](Index-by-Tag#game-development) [#fps](Index-by-Tag#fps) · [M](For-Maciek)
+* **D** [Paper Clay Air Humidifier](https://maximelouis.com/paper-clay-air-humidifier) - (unverified - page not reachable)  · [#product-design](Index-by-Tag#product-design) [#industrial-design](Index-by-Tag#industrial-design) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **A** [My productivity app is a never-ending .txt file](https://jeffhuang.com/productivity_text_file/) - A 14-year single-file productivity system demonstrating minimalist text-based todo and life tracking.  · [#productivity](Index-by-Tag#productivity) [#note-taking](Index-by-Tag#note-taking) [#text-based-tools](Index-by-Tag#text-based-tools)
+* **B** [3 tricks to start working despite not feeling like it](https://www.deprocrastination.co/blog/3-tricks-to-start-working-despite-not-feeling-like-it) - Practical techniques for overcoming procrastination and emotional barriers to starting productive work.  · [#procrastination](Index-by-Tag#procrastination) [#productivity](Index-by-Tag#productivity) [#psychology](Index-by-Tag#psychology)
+* **B** [Seneca on The Shortness of Time](https://fs.blog/2017/03/seneca-on-the-shortness-of-time/) - Ancient philosophy on time's invisibility and human regret, emphasizing intentional time allocation.  · [#philosophy](Index-by-Tag#philosophy) [#time-management](Index-by-Tag#time-management) [#stoicism](Index-by-Tag#stoicism)
+* **B** [How To Take Smart Notes: 10 Principles](https://praxis.fortelabs.co/how-to-take-smart-notes/) - Ten principles for effective note-taking and writing based on Zettelkasten smart notes methodology.  · [#note-taking](Index-by-Tag#note-taking) [#learning](Index-by-Tag#learning) [#productivity](Index-by-Tag#productivity)
+* **B** [Why procrastination is about managing emotions, not time](https://www.bbc.com/worklife/article/20200121-why-procrastination-is-about-managing-emotions-not-time) - BBC article on procrastination as emotional regulation problem rather than time management issue.  · [#procrastination](Index-by-Tag#procrastination) [#psychology](Index-by-Tag#psychology) [#emotions](Index-by-Tag#emotions)
+* **C** [5-MeO-DMT: The 20-Minute Psychoactive Toad Experience](https://www.forbes.com/sites/davidcarpenter/2020/02/02/5-meo-dmt-the-20-minute-psychoactive-toad-experience-thats-transforming-lives/#5e890ffd38a1) - Article on 5-MeO-DMT experiences, facilitators, and anecdotal reports of personal life transformation.  · [#psychedelics](Index-by-Tag#psychedelics) [#consciousness](Index-by-Tag#consciousness) [#wellness](Index-by-Tag#wellness)
+* **C** [Tips from Poland on Old-School Zero Waste](https://culture.pl/en/article/tips-from-poland-on-old-school-zero-waste) - Polish traditional practices of frugality and waste reduction recognized as sustainable living.  · [#sustainability](Index-by-Tag#sustainability) [#zero-waste](Index-by-Tag#zero-waste) [#poland](Index-by-Tag#poland)
+* **C** [The School for The Work](https://thework.com/school-for-the-work-byron-katie/) - Byron Katie's program and community for learning The Work self-inquiry meditation methodology.  · [#personal-development](Index-by-Tag#personal-development) [#therapy](Index-by-Tag#therapy) [#inquiry](Index-by-Tag#inquiry)
+* **C** [McMillions: How ex-cop orchestrated $24 million McDonald's Monopoly scam](https://nypost.com/2020/02/01/mcmillions-how-ex-cop-orchestrated-24-million-mcdonalds-monopoly-scam/) - True crime story of decade-long manipulation of McDonald's Monopoly game promotion scheme.  · [#true-crime](Index-by-Tag#true-crime) [#scam](Index-by-Tag#scam) [#documentary](Index-by-Tag#documentary)
+* **D** [Barons of Crap](https://thebaffler.com/latest/barons-of-crap-kaiser-schatzlein) - (unverified - page not reachable)  · [#critique](Index-by-Tag#critique) [#culture](Index-by-Tag#culture) · [archived](https://web.archive.org/web/20260421164035/https://thebaffler.com/latest/barons-of-crap-kaiser-schatzlein)
+* **D** [How I Learned French in 12 Months](http://www.runwes.com/2020/02/11/howilearnedfrench.html) - (unverified - page not reachable)  · [#language-learning](Index-by-Tag#language-learning) [#french](Index-by-Tag#french)
+* **D** [How To Grip A Pen???](https://mlu.red/muse/52609266310.html) - (unverified - page not reachable)  · [#pens](Index-by-Tag#pens) [#writing-tools](Index-by-Tag#writing-tools)
+* **D** [Rollerball Pens That Use Fountain Pen Ink](https://unsharpen.com/rollerball-pen-fountain-pen-ink/) - (unverified - page not reachable)  · [#pens](Index-by-Tag#pens) [#writing-tools](Index-by-Tag#writing-tools) · [archived](https://web.archive.org/web/20260115030820/https://unsharpen.com/rollerball-pen-fountain-pen-ink/)
+* **D** [Universal Harmony](https://universalharmony.info/?fbclid=IwAR3-voryxWh6BfXt2-h2T0pReHpIpZHXDLpFhbIWqbIr0LCpaKq_m1GTZW0) - (unverified - page not reachable)  · [#music](Index-by-Tag#music) [#spirituality](Index-by-Tag#spirituality)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2020**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

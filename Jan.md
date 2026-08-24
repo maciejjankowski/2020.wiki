@@ -1,129 +1,124 @@
-# [Project Map](https://github.com/maciejjankowski/2019/wiki/Project-Map)
-# [[Learning materials]]
-# [pet projects](https://github.com/maciejjankowski/pizzadreams/wiki/Projects)
-## [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
-## Worth checking:
-* [Table Detection, Information Extraction and Structuring using Deep Learning](https://nanonets.com/blog/table-extraction-deep-learning/)
-* [PSL Studio Kill: Xylo](https://www.psl.com/feed-posts/psl-studio-kill-xylo)
-* [Why Learn AWK?](https://blog.jpalardy.com/posts/why-learn-awk/)
-* [60 GHz phased array](https://www.hscott.net/a-60-ghz-phased-array-for-10/)
-* [Meet your Artificial Self](https://colab.research.google.com/drive/1iHcQ8_K0cfRE3v8QX6FMKAzdSSGtf5IX)
-* [Analogous Colors: Definition, Examples and Schemes](https://www.colorpsychology.org/analogous-colors/)
-* [Show HN: Neon – Generative art piece made using 2D vector field | Hacker News](https://news.ycombinator.com/item?id=22106412)
-* [Show HN: Train a language model to talk like you | Hacker News](https://news.ycombinator.com/item?id=22107144)
-* [Dark Horse Discord](https://mule.substack.com/p/dark-horse-discord)
-* [How I write backends  fpereiro/backendlore](https://github.com/fpereiro/backendlore)
-* [A list of awesome web animation libraries, books, apps etc.  sergey-pimenov/awesome-web-animation](https://github.com/sergey-pimenov/awesome-web-animation)
-* [My story as a self-taught AI researcher | Hacker News](https://news.ycombinator.com/item?id=22101066)
-* [Emil’s Story as a Self-Taught AI Researcher](https://blog.floydhub.com/emils-story-as-a-self-taught-ai-researcher/)
-* [1,000 Free Audio Books: Download Great Books for Free](http://www.openculture.com/freeaudiobooks)
-* [Roam: Why I Love It and How I Use It](https://www.nateliason.com/blog/roam)
-* [A small DIY air purifier using off-the-shelf components for under $100  Kels316/DIY-Air-Purifier](https://github.com/Kels316/DIY-Air-Purifier)
-* [3 tricks to start working despite not feeling like it](https://www.deprocrastination.co/blog/3-tricks-to-start-working-despite-not-feeling-like-it)
-* [The Ultimate Guide to Remote Work](https://zapier.com/learn/remote-work/)
+# Jan 2020
 
-### python store fronts
-* [ecommerce for python - Satchless](http://satchless.com/)
-* [A modular, high performance, headless e-commerce storefront mirumee
-/
-saleor](https://github.com/mirumee/saleor)
-* [Modern open source
-online store](https://www.odoo.com/page/open-source-ecommerce)
-* [Django-SHOP documentation](https://django-shop.readthedocs.io/en/latest/)
-* [ecommerce python shuup
-/
-shuup](https://github.com/shuup/shuup)
+93 links - Work 59 · Music 3 · Fun 12 · Life 19
 
-***
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Train a Language Model to Talk Like You](https://news.ycombinator.com/item?id=22107144) - Colab notebook for fine-tuning language models on personal writing for personalized text generation.  · [#llm](Index-by-Tag#llm) [#fine-tuning](Index-by-Tag#fine-tuning) [#nlp](Index-by-Tag#nlp)
+* **A** [Dive into Deep Learning](https://d2l.ai/) - Comprehensive interactive textbook on deep learning with code and math.  · [#deep-learning](Index-by-Tag#deep-learning) [#machine-learning](Index-by-Tag#machine-learning) [#textbook](Index-by-Tag#textbook)
+* **B** [pizzadreams Projects](https://github.com/maciejjankowski/pizzadreams/wiki/Projects) - Personal GitHub repository with MJ's programming projects, coding experiments, and development initiatives.  · [#github](Index-by-Tag#github) [#pet-projects](Index-by-Tag#pet-projects) [#coding](Index-by-Tag#coding) · [M](For-Maciek)
+* **B** [A Brief Guide To Startup Pivots](http://blog.eladgil.com/2019/05/a-brief-guide-to-startup-pivots-4-types.html) - Strategic framework identifying four distinct pivot types for startups facing product-market fit issues.  · [#startup-strategy](Index-by-Tag#startup-strategy) [#pivots](Index-by-Tag#pivots) [#business](Index-by-Tag#business)
+* **B** [Understanding Machine Learning: From Theory to Algorithms](https://www.cse.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html) - Complete textbook bridging machine learning theory, algorithms, and practical implementation techniques.  · [#machine-learning](Index-by-Tag#machine-learning) [#algorithms](Index-by-Tag#algorithms) [#theory](Index-by-Tag#theory)
+* **B** [How I Write Backends](https://github.com/fpereiro/backendlore) - Personal guide to backend architecture patterns, design philosophy, and practical coding techniques.  · [#backend](Index-by-Tag#backend) [#architecture](Index-by-Tag#architecture) [#coding](Index-by-Tag#coding)
+* **B** [Introduction to FaceNet: A Unified Embedding for Face Recognition](https://medium.com/analytics-vidhya/introduction-to-facenet-a-unified-embedding-for-face-recognition-and-clustering-dbdac8e6f02) - Medium article explaining FaceNet embeddings, algorithm details, and practical application patterns.  · [#computer-vision](Index-by-Tag#computer-vision) [#face-recognition](Index-by-Tag#face-recognition) [#deep-learning](Index-by-Tag#deep-learning)
+* **B** [Milvus: Vector Database for ANN Search](https://github.com/milvus-io/milvus/) - Cloud-native vector database optimized for fast similarity search in AI and embedding applications.  · [#vector-db](Index-by-Tag#vector-db) [#llm](Index-by-Tag#llm) [#infrastructure](Index-by-Tag#infrastructure)
+* **B** [Managing My Personal Knowledge Base](https://tkainrad.dev/posts/managing-my-personal-knowledge-base/) - Workflow for organizing and maintaining personal knowledge base across Notion, GitLab, and tools.  · [#knowledge-management](Index-by-Tag#knowledge-management) [#note-taking](Index-by-Tag#note-taking) [#productivity](Index-by-Tag#productivity)
+* **B** [Django-SHOP Documentation](https://django-shop.readthedocs.io/en/latest/) - Technical reference for Django-SHOP e-commerce framework with setup tutorials and architecture.  · [#django](Index-by-Tag#django) [#ecommerce](Index-by-Tag#ecommerce) [#python](Index-by-Tag#python)
+* **B** [Why Learn AWK?](https://blog.jpalardy.com/posts/why-learn-awk/) - Argument for learning AWK: Unix text processing language with powerful patterns for developers.  · [#awk](Index-by-Tag#awk) [#unix](Index-by-Tag#unix) [#programming](Index-by-Tag#programming)
+* **B** [I Wrote a Book for Engineers Becoming Managers](https://news.ycombinator.com/item?id=22033129) - Hacker News discussion on engineering management guide for IC-to-leadership career transition.  · [#management](Index-by-Tag#management) [#career](Index-by-Tag#career) [#leadership](Index-by-Tag#leadership)
+* **B** [TensorFlow Face Recognition: Three Quick Tutorials](https://missinglink.ai/guides/tensorflow/tensorflow-face-recognition-three-quick-tutorials/) - Practical TensorFlow tutorials teaching face recognition implementation using neural networks.  · [#computer-vision](Index-by-Tag#computer-vision) [#tensorflow](Index-by-Tag#tensorflow) [#face-recognition](Index-by-Tag#face-recognition)
+* **B** [Awesome Web Animation](https://github.com/sergey-pimenov/awesome-web-animation) - Curated list of web animation libraries, tools, books, and resources for frontend developers.  · [#animation](Index-by-Tag#animation) [#frontend](Index-by-Tag#frontend) [#resources](Index-by-Tag#resources) · [M](For-Maciek)
+* **B** [My Story as a Self-Taught AI Researcher](https://news.ycombinator.com/item?id=22101066) - Career narrative on learning AI without formal education through online courses and practice.  · [#ai](Index-by-Tag#ai) [#self-learning](Index-by-Tag#self-learning) [#career](Index-by-Tag#career)
+* **B** [Saleor: High Performance Headless E-Commerce API](https://github.com/mirumee/saleor) - Open-source Python/GraphQL e-commerce platform with composable architecture for storefronts.  · [#ecommerce](Index-by-Tag#ecommerce) [#graphql](Index-by-Tag#graphql) [#python](Index-by-Tag#python)
+* **B** [An Idea From Physics Helps AI See in Higher Dimensions](https://www.quantamagazine.org/an-idea-from-physics-helps-ai-see-in-higher-dimensions-20200109/) - ML research using physics principles to detect features in curved higher-dimensional space.  · [#machine-learning](Index-by-Tag#machine-learning) [#physics](Index-by-Tag#physics) [#deep-learning](Index-by-Tag#deep-learning)
+* **B** [Dark Horse Discord](https://mule.substack.com/p/dark-horse-discord) - Essay on Discord's role as communication backbone for internet culture and future-of-work.  · [#community](Index-by-Tag#community) [#remote-work](Index-by-Tag#remote-work) [#platforms](Index-by-Tag#platforms)
+* **B** [How To Read an Unlabeled Sales Chart](https://www.evanmiller.org/how-to-read-an-unlabeled-sales-chart.html) - Guide to inferring data patterns and growth drivers from sales charts without axis labels.  · [#analytics](Index-by-Tag#analytics) [#data-visualization](Index-by-Tag#data-visualization) [#business](Index-by-Tag#business)
+* **B** [Letting Tools Make Choices](https://www.jackfranklin.co.uk/blog/letting-tools-make-choices/) - Essay on delegating technical decisions to tools and frameworks for improved productivity.  · [#productivity](Index-by-Tag#productivity) [#tooling](Index-by-Tag#tooling) [#philosophy](Index-by-Tag#philosophy)
+* **B** [The Hacker Classics](http://jsomers.net/hn/) - Curated collection of timeless essays from Hacker News spanning years of internet culture.  · [#hacker-news](Index-by-Tag#hacker-news) [#tech-essays](Index-by-Tag#tech-essays) [#classics](Index-by-Tag#classics) · [M](For-Maciek)
+* **B** [Face Recognition Using TensorFlow](https://github.com/davidsandberg/facenet) - Mature TensorFlow implementation of the FaceNet deep neural architecture for recognition.  · [#computer-vision](Index-by-Tag#computer-vision) [#tensorflow](Index-by-Tag#tensorflow) [#face-recognition](Index-by-Tag#face-recognition)
+* **B** [The Ultimate Guide to Remote Work](https://zapier.com/learn/remote-work/) - Zapier guide covering remote work practices, tools, and strategies for distributed teams.  · [#remote-work](Index-by-Tag#remote-work) [#productivity](Index-by-Tag#productivity)
+* **B** [Odoo: Open Source E-Commerce Website Builder](https://www.odoo.com/page/open-source-ecommerce) - Integrated e-commerce platform with built-in inventory, marketing, and order management.  · [#ecommerce](Index-by-Tag#ecommerce) [#crm](Index-by-Tag#crm) [#business](Index-by-Tag#business)
+* **B** [ALBERT: A Lite BERT for Self-Supervised Learning](https://ai.googleblog.com/2019/12/albert-lite-bert-for-self-supervised.html) - Efficient variant of BERT designed for training language models with limited resources.  · [#llm](Index-by-Tag#llm) [#nlp](Index-by-Tag#nlp) [#language-models](Index-by-Tag#language-models)
+* **B** [Automate the Boring Stuff with Python, 2nd Edition](https://automatetheboringstuff.com/2e/) - Free online Python book teaching automation and scripting for practical everyday tasks.  · [#python](Index-by-Tag#python) [#automation](Index-by-Tag#automation) [#learning](Index-by-Tag#learning)
+* **B** [CleverCSV: Python Package for Messy CSV Files](https://github.com/alan-turing-institute/CleverCSV) - Python library for CSV parsing with automatic dialect detection and command-line tools.  · [#data-processing](Index-by-Tag#data-processing) [#python](Index-by-Tag#python) [#csv](Index-by-Tag#csv)
+* **B** [Roam: Why I Love It and How I Use It](https://www.nateliason.com/blog/roam) - Personal review of Roam Research note-taking tool with workflow examples and use cases.  · [#note-taking](Index-by-Tag#note-taking) [#productivity](Index-by-Tag#productivity) [#roam](Index-by-Tag#roam)
+* **B** [Products I Wish Existed, 2020 Edition](http://blog.eladgil.com/2020/01/products-i-wish-existed-2020-edition.html) - Curated list of promising startup and product ideas from experienced venture investor.  · [#startup-ideas](Index-by-Tag#startup-ideas) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#products](Index-by-Tag#products)
+* **B** [Shuup: E-Commerce Platform](https://github.com/shuup/shuup) - Python-based e-commerce platform with modular architecture for building online stores.  · [#ecommerce](Index-by-Tag#ecommerce) [#python](Index-by-Tag#python) [#framework](Index-by-Tag#framework)
+* **B** [Table Extraction OCR with Deep Learning](https://nanonets.com/blog/table-extraction-deep-learning/) - OCR tool for detecting and extracting tables from images and PDFs using deep learning.  · [#ocr](Index-by-Tag#ocr) [#deep-learning](Index-by-Tag#deep-learning) [#ml](Index-by-Tag#ml)
+* **B** [Work on These Things](https://marginalrevolution.com/marginalrevolution/2019/12/work-on-these-things.html) - Tyler Cowen's curated list of high-impact projects and research areas worth pursuing.  · [#entrepreneurship](Index-by-Tag#entrepreneurship) [#strategy](Index-by-Tag#strategy) [#ideas](Index-by-Tag#ideas)
+* **B** [How To Invest In Startups](https://blog.samaltman.com/how-to-invest-in-startups) - Sam Altman guide to startup investment strategy, due diligence, and decision-making.  · [#investing](Index-by-Tag#investing) [#startups](Index-by-Tag#startups) [#business](Index-by-Tag#business)
+* **B** [Notes on Algorithms](https://dev.to/hexangel616/notes-on-algorithms-36pi) - Study notes on algorithm fundamentals from CS50: sorting, searching, and complexity.  · [#algorithms](Index-by-Tag#algorithms) [#cs50](Index-by-Tag#cs50) [#learning](Index-by-Tag#learning)
+* **B** [Idle Words - Maciej Cegłowski](https://idlewords.com/) - Long-form essays on tech culture, space exploration, internet history, and society.  · [#essays](Index-by-Tag#essays) [#tech-criticism](Index-by-Tag#tech-criticism) [#cultural-commentary](Index-by-Tag#cultural-commentary)
+* **B** [Working for Someone vs. Doing Your Own Thing](https://tik.dev/dilemma) - Personal decision framework comparing employment vs. entrepreneurship career paths.  · [#career](Index-by-Tag#career) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#business](Index-by-Tag#business)
+* **B** [Building a Facial Recognition System With FaceNet](https://medium.com/@athul929/building-a-facial-recognition-system-with-facenet-b9c249c2388a) - Step-by-step tutorial on building a working face recognition system with FaceNet.  · [#computer-vision](Index-by-Tag#computer-vision) [#face-recognition](Index-by-Tag#face-recognition) [#tutorial](Index-by-Tag#tutorial)
+* **B** [Z0F Reverse Engineering Course](https://github.com/0xZ0F/Z0FCourse_ReverseEngineering) - Open-source course on x86-64 reverse engineering and binary analysis for Windows.  · [#reverse-engineering](Index-by-Tag#reverse-engineering) [#security](Index-by-Tag#security) [#assembly](Index-by-Tag#assembly)
+* **B** [Karate Club: Community Detection and Network Embedding](https://github.com/benedekrozemberczki/karateclub) - Python library for detecting communities and learning graph network embeddings.  · [#machine-learning](Index-by-Tag#machine-learning) [#graph-learning](Index-by-Tag#graph-learning) [#networks](Index-by-Tag#networks)
+* **B** [Face Recognition With Deep Neural Networks](https://github.com/cmusatyalab/openface) - Deep learning framework with tools and code for face recognition applications.  · [#computer-vision](Index-by-Tag#computer-vision) [#deep-learning](Index-by-Tag#deep-learning) [#face-recognition](Index-by-Tag#face-recognition)
+* **B** [Rhasspy: Open-Source Offline Voice Assistant](https://rhasspy.readthedocs.io/en/latest/) - Complete open-source offline voice assistant with support for many languages.  · [#voice-assistant](Index-by-Tag#voice-assistant) [#nlp](Index-by-Tag#nlp) [#offline](Index-by-Tag#offline) · [M](For-Maciek)
+* **B** [Machine Learning for Artists](https://ml4a.github.io/) - Complete collection of free resources teaching machine learning for artists.  · [#machine-learning](Index-by-Tag#machine-learning) [#creative-coding](Index-by-Tag#creative-coding) [#education](Index-by-Tag#education) · [M](For-Maciek)
+* **B** [RQ: Simple Job Queues for Python](https://github.com/rq/rq) - Simple Python job queue library for asynchronous background task processing.  · [#backend](Index-by-Tag#backend) [#python](Index-by-Tag#python) [#infrastructure](Index-by-Tag#infrastructure)
+* **B** [Neural Style Transfer: Creating Art With Deep Learning](https://medium.com/tensorflow/neural-style-transfer-creating-art-with-deep-learning-using-tf-keras-and-eager-execution-7d541ac31398) - Complete TensorFlow tutorial on neural style transfer for image generation.  · [#deep-learning](Index-by-Tag#deep-learning) [#neural-style-transfer](Index-by-Tag#neural-style-transfer) [#creative](Index-by-Tag#creative) · [M](For-Maciek)
+* **B** [I Wasted $40k on a Fantastic Startup Idea](https://tjcx.me/posts/i-wasted-40k-on-a-fantastic-startup-idea/) - Author's case study of investing in a startup with good idea that failed.  · [#startup-lessons](Index-by-Tag#startup-lessons) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#failure](Index-by-Tag#failure)
+* **B** [Event Sourcing](https://arkwright.github.io/event-sourcing.html) - Architecture pattern for tracking and managing state changes in systems.  · [#architecture](Index-by-Tag#architecture) [#backend](Index-by-Tag#backend) [#microservices](Index-by-Tag#microservices)
+* **B** [Good Times Create Weak Men](https://tonsky.me/blog/good-times-weak-men/) - Essay on how excessive software abstraction leads to weak systems.  · [#software-architecture](Index-by-Tag#software-architecture) [#abstraction](Index-by-Tag#abstraction) [#philosophy](Index-by-Tag#philosophy)
+* **C** [Boiling React Down to Few Lines in jQuery](http://hackflow.com/blog/2015/03/08/boiling-react-down-to-few-lines-in-jquery/) - Educational implementation showing how React's core concepts can reduce to basic jQuery patterns.  · [#frontend](Index-by-Tag#frontend) [#react](Index-by-Tag#react) [#javascript](Index-by-Tag#javascript)
+* **C** [Ask HN: Lessons From Your Work](https://news.ycombinator.com/item?id=22018946) - Hacker News discussion sharing unexpected professional insights and domain-specific knowledge.  · [#career](Index-by-Tag#career) [#wisdom](Index-by-Tag#wisdom) [#learning](Index-by-Tag#learning)
+* **C** [What Will Happen In The 2020s](https://avc.com/2020/01/what-will-happen-in-the-2020s/) - Prominent venture capitalist's strategic analysis and market predictions for the 2020s decade.  · [#strategy](Index-by-Tag#strategy) [#trends](Index-by-Tag#trends) [#predictions](Index-by-Tag#predictions)
+* **C** [Basic Face Recognition System](https://github.com/athulpn/face-authenication) - Simplified face recognition system implementation useful for learning and reference purposes.  · [#computer-vision](Index-by-Tag#computer-vision) [#face-recognition](Index-by-Tag#face-recognition) [#implementation](Index-by-Tag#implementation)
+* **C** [Ask HN: Making Something of Free Time at Work](https://news.ycombinator.com/item?id=22074948) - Hacker News discussion on productivity and side projects during slow work periods.  · [#productivity](Index-by-Tag#productivity) [#side-projects](Index-by-Tag#side-projects) [#career](Index-by-Tag#career)
+* **C** [Amazon Kinesis Video Streams WebRTC SDK](https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-c) - AWS WebRTC SDK for real-time secure video and audio streaming.  · [#aws](Index-by-Tag#aws) [#webrtc](Index-by-Tag#webrtc) [#streaming](Index-by-Tag#streaming)
+* **D** [Emil's Story as a Self-Taught AI Researcher](https://blog.floydhub.com/emils-story-as-a-self-taught-ai-researcher/) - (unverified - page not reachable)  · [#ai](Index-by-Tag#ai) [#self-learning](Index-by-Tag#self-learning) [#career](Index-by-Tag#career) · `dead`
+* **D** [Lessons From Six Years as a Solo Consultant](https://www.embeddeduse.com/2019/06/26/lessons-from-six-years-as-a-solo-consultant/) - (unverified - page not reachable)  · [#consulting](Index-by-Tag#consulting) [#career](Index-by-Tag#career) [#lessons](Index-by-Tag#lessons) · [archived](https://web.archive.org/web/20251014094156/https://embeddeduse.com/2019/06/26/lessons-from-six-years-as-a-solo-consultant/)
+* **D** [Online Speech Recognition with wav2letter@anywhere](https://ai.facebook.com/blog/online-speech-recognition-with-wav2letteranywhere/) - (unverified - page not reachable)  · [#speech-recognition](Index-by-Tag#speech-recognition) [#audio-ml](Index-by-Tag#audio-ml)
+* **D** [Satchless: E-Commerce for Python](http://satchless.com/) - (unverified - page not reachable)  · [#ecommerce](Index-by-Tag#ecommerce) [#python](Index-by-Tag#python)
+* **D** [Seven Ways to Think Like a Programmer](http://third-bit.com/2018/03/16/seven-ways.html) - (unverified - page not reachable)  · [#programming](Index-by-Tag#programming) [#thinking](Index-by-Tag#thinking) [#learning](Index-by-Tag#learning) · [archived](https://web.archive.org/web/20201214155817/https://third-bit.com/2018/03/16/seven-ways.html)
+* **D** [The Comprehensive Guide to Speaking at Technology Conferences](https://www.cfpland.com/guides/speaking/) - (unverified - page not reachable)  · [#speaking](Index-by-Tag#speaking) [#conferences](Index-by-Tag#conferences) [#career](Index-by-Tag#career)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [DDSP: Differentiable Digital Signal Processing](https://github.com/magenta/ddsp) - Google Magenta library combining differentiable DSP with neural audio synthesis and ML.  · [#dsp](Index-by-Tag#dsp) [#audio-synthesis](Index-by-Tag#audio-synthesis) [#ml](Index-by-Tag#ml) · [M](For-Maciek)
+* **B** [A Unified Theory Of Music And Dreaming](https://whatismusic.info/blog/AUnifiedTheoryOfMusicAndDreaming.html) - Music theory exploring deep connections between dreams, consciousness, and the structure of musical experience.  · [#music-theory](Index-by-Tag#music-theory) [#consciousness](Index-by-Tag#consciousness) [#dreams](Index-by-Tag#dreams) · [M](For-Maciek)
+* **D** [PSL Studio Kill: Xylo](https://www.psl.com/feed-posts/psl-studio-kill-xylo) - (unverified - insufficient metadata to determine content)  · [#music](Index-by-Tag#music) [#studio](Index-by-Tag#studio) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [Computer-Designed Organisms](https://cdorgs.github.io/) - Xenobots and organism design framework for creating novel biological structures via computer-guided engineering.  · [#bioengineering](Index-by-Tag#bioengineering) [#xenobots](Index-by-Tag#xenobots) [#synthetic-biology](Index-by-Tag#synthetic-biology) · [M](For-Maciek)
+* **B** [A 60 GHz Phased Array for $10](https://www.hscott.net/a-60-ghz-phased-array-for-10/) - DIY guide to building millimeter-wave phased array antenna on budget with accessible components.  · [#hardware](Index-by-Tag#hardware) [#rf-engineering](Index-by-Tag#rf-engineering) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [BeOS: The Alternate Universe's Mac OS X](https://hackaday.com/2020/01/09/beos-the-alternate-universes-mac-os-x/) - Historical overview of BeOS as alternative OS that competed with early Macintosh systems.  · [#retro-computing](Index-by-Tag#retro-computing) [#os-history](Index-by-Tag#os-history) [#computing](Index-by-Tag#computing) · [M](For-Maciek)
+* **B** [DIY Air Purifier Under $100](https://github.com/Kels316/DIY-Air-Purifier) - Home electronics project to build functional air purifier using off-the-shelf components.  · [#diy](Index-by-Tag#diy) [#hardware](Index-by-Tag#hardware) [#home](Index-by-Tag#home) · [M](For-Maciek)
+* **B** [13.3-inch E-Paper Monitor with HDMI](https://www.waveshare.com/eink-disp-103.htm?sku=17660) - External e-ink display for Mac/Windows with anti-glare coating and minimal blue light.  · [#hardware](Index-by-Tag#hardware) [#display](Index-by-Tag#display) [#eink](Index-by-Tag#eink) · [M](For-Maciek)
+* **B** [Backcam: Low Power Backscatter Camera](https://github.com/cjosephson/backcam) - Research hardware platform for ultra-low-power camera using backscatter RF techniques.  · [#hardware](Index-by-Tag#hardware) [#rf-engineering](Index-by-Tag#rf-engineering) [#research](Index-by-Tag#research) · [M](For-Maciek)
+* **B** [Neon: Generative Art with 2D Vector Fields](https://news.ycombinator.com/item?id=22106412) - Interactive generative art piece using vector field algorithms for visual exploration.  · [#generative-art](Index-by-Tag#generative-art) [#visualization](Index-by-Tag#visualization) · [M](For-Maciek)
+* **B** [Selectric Bug: Cold War Espionage Device](https://www.cryptomuseum.com/covert/bugs/selectric/) - Fascinating history of typewriter containing hidden microphone for Cold War espionage.  · [#espionage](Index-by-Tag#espionage) [#hardware](Index-by-Tag#hardware) [#retro-tech](Index-by-Tag#retro-tech) · [M](For-Maciek)
+* **B** [Analogous Colors for Design](https://www.colorpsychology.org/analogous-colors/) - Color theory reference: harmonious schemes using adjacent colors on the color wheel.  · [#color-theory](Index-by-Tag#color-theory) [#design](Index-by-Tag#design) · [M](For-Maciek)
+* **B** [Terrain Rendering Algorithm in Less Than 20 Lines of Code](https://github.com/s-macke/VoxelSpace) - Voxel-based terrain rendering algorithm with elegant implementation in minimal code.  · [#graphics](Index-by-Tag#graphics) [#gamedev](Index-by-Tag#gamedev) [#algorithms](Index-by-Tag#algorithms) · [M](For-Maciek)
+* **B** [Confusing Coleopterists: Training Neural Networks to Generate Beetle Species](https://www.cunicode.com/works/confusing-coleopterists/#StyleGAN) - Generative art project using StyleGAN to create novel beetle species.  · [#generative-ai](Index-by-Tag#generative-ai) [#art](Index-by-Tag#art) [#neural-networks](Index-by-Tag#neural-networks) · [M](For-Maciek)
+* **C** [isocity - JavaScript Isometric City Builder](https://github.com/victorqribeiro/isocity) - Interactive browser tool to design and explore isometric city layouts and environments.  · [#javascript](Index-by-Tag#javascript) [#game-dev](Index-by-Tag#game-dev) [#creative-coding](Index-by-Tag#creative-coding) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Non Violent Communication Workshop](https://www.youtube.com/playlist?list=PLr4ekRTWekfCumxOcwhOVZqZeu9OM3Goz) - Complete video workshop series teaching Nonviolent Communication framework for better conflict resolution.  · [#communication](Index-by-Tag#communication) [#nvc](Index-by-Tag#nvc) [#personal-development](Index-by-Tag#personal-development)
+* **B** [The Cornell Note-Taking System](http://lsc.cornell.edu/study-skills/cornell-note-taking-system/) - Study-tested note-taking system organizing information by topics, questions, and review for retention.  · [#note-taking](Index-by-Tag#note-taking) [#study-skills](Index-by-Tag#study-skills) [#learning](Index-by-Tag#learning)
+* **B** [An Ant Colony Has Memories Its Members Don't Have](https://aeon.co/ideas/an-ant-colony-has-memories-that-its-individual-members-dont-have) - Essay on collective intelligence: emergent properties in ant colonies as neural network metaphor.  · [#collective-intelligence](Index-by-Tag#collective-intelligence) [#biology](Index-by-Tag#biology) [#systems](Index-by-Tag#systems)
+* **B** [How The CIA Overthrew Iran's Democracy In 4 Days](https://www.npr.org/2019/01/31/690363402/how-the-cia-overthrew-irans-democracy-in-four-days?t=1578139137988) - Fred Wilson's detailed NPR historical investigation into the CIA-orchestrated 1953 coup in Iran.  · [#history](Index-by-Tag#history) [#politics](Index-by-Tag#politics) [#iran](Index-by-Tag#iran)
+* **B** [Free Research-Backed Brain Training Games](http://www.nyu.edu/about/news-publications/news/2020/january/train-your-brain.html) - Digital games by NYU Steinhardt designed to improve cognitive skills for children and adults.  · [#games](Index-by-Tag#games) [#learning](Index-by-Tag#learning) [#neuroscience](Index-by-Tag#neuroscience)
+* **B** [1,000 Free Audio Books](http://www.openculture.com/freeaudiobooks) - Archive of 1,000+ free classic audiobooks downloadable for portable devices and computers.  · [#audiobooks](Index-by-Tag#audiobooks) [#books](Index-by-Tag#books) [#learning](Index-by-Tag#learning)
+* **B** [Three Theories for Why You Have No Time](https://www.theatlantic.com/ideas/archive/2019/12/why-you-never-have-time/603937/) - Atlantic essay on time scarcity: technology increases expectations, creating work paradox.  · [#productivity](Index-by-Tag#productivity) [#time-management](Index-by-Tag#time-management) [#philosophy](Index-by-Tag#philosophy)
+* **C** [How to Promote a Book When You're Not Tim Ferriss](https://www.creativindie.com/how-to-promote-a-book-when-youre-not-tim-ferriss-book-marketing-for-regular-people/) - Actionable book marketing strategies for independent authors working without bestseller-scale resources or platform.  · [#book-marketing](Index-by-Tag#book-marketing) [#author](Index-by-Tag#author) [#publishing](Index-by-Tag#publishing)
+* **C** [The Medications That Change Who We Are](https://www.bbc.com/future/article/20200108-the-medications-that-change-who-we-are) - Research on how common medications inadvertently alter personality, behavior, and decision-making.  · [#pharmacology](Index-by-Tag#pharmacology) [#neuroscience](Index-by-Tag#neuroscience) [#behavior](Index-by-Tag#behavior)
+* **C** [The Tokyo Job: Inside Carlos Ghosn's Escape to Beirut](https://www.bloomberg.com/news/features/2020-01-14/how-nissan-s-carlos-ghosn-was-smuggled-out-of-japan) - Bloomberg investigation into former Nissan CEO's clandestine extraction via security logistics.  · [#security](Index-by-Tag#security) [#investigation](Index-by-Tag#investigation) [#news](Index-by-Tag#news) · [archived](https://web.archive.org/web/20260409144955/https://www.bloomberg.com/news/features/2020-01-14/how-nissan-s-carlos-ghosn-was-smuggled-out-of-japan)
+* **C** [Ghosts, Visions and Near-Death Experiences Can Be Therapeutic](https://aeon.co/ideas/ghosts-visions-and-near-death-experiences-can-be-therapeutic) - Psychology study on therapeutic value of paranormal experiences instead of pathologizing them.  · [#consciousness](Index-by-Tag#consciousness) [#psychology](Index-by-Tag#psychology) [#wellness](Index-by-Tag#wellness)
+* **C** [T.S. Eliot Letters Show Love for Muse But Poet Downplays It](https://www.washingtonpost.com/national/ts-eliot-letters-show-love-for-muse-but-poet-downplays-it/2020/01/04/280f1698-2f63-11ea-bffe-020c88b3f120_story.html) - Unpublished letters reveal Eliot's private passion for his muse despite public minimization.  · [#literature](Index-by-Tag#literature) [#poetry](Index-by-Tag#poetry) [#biography](Index-by-Tag#biography)
+* **C** [Why Japan Is So Successful at Returning Lost Property](https://www.bbc.com/future/article/20200114-why-japan-is-so-successful-at-returning-lost-property) - BBC analysis of cultural norms and social practices enabling high lost-item recovery rates.  · [#culture](Index-by-Tag#culture) [#japan](Index-by-Tag#japan) [#society](Index-by-Tag#society)
+* **C** [Why Physics Has Made No Progress in 50 Years](https://iai.tv/articles/why-physics-has-made-no-progress-in-50-years-auid-1292) - Essay arguing foundational physics stagnation stems from dismissing philosophy-of-science.  · [#physics](Index-by-Tag#physics) [#philosophy](Index-by-Tag#philosophy) [#academia](Index-by-Tag#academia)
+* **C** [beepb00p - Personal Wiki & Essays](https://beepb00p.xyz/) - Eclectic personal knowledge base and blog covering tech, health, productivity, interests.  · [#personal-wiki](Index-by-Tag#personal-wiki) [#essays](Index-by-Tag#essays) [#learning](Index-by-Tag#learning)
+* **C** [Granola Shotgun - Urbanism & Resilience](https://granolashotgun.com/) - Essays on urban design, societal adaptation, sustainability, and resilient communities.  · [#urbanism](Index-by-Tag#urbanism) [#essays](Index-by-Tag#essays) [#resilience](Index-by-Tag#resilience)
+* **C** [Alexey Guzey - Essays & Projects](https://guzey.com/) - Personal blog by technologist exploring science, philosophy, AI, and building systems.  · [#essays](Index-by-Tag#essays) [#philosophy](Index-by-Tag#philosophy) [#science](Index-by-Tag#science)
+* **D** [Most Frequently Checked-Out Books in NYPL](https://www.wsj.com/articles/these-are-the-most-frequently-checked-out-books-in-the-history-of-the-new-york-public-library-11578891661) - (unverified - page not reachable)  · [#books](Index-by-Tag#books) [#library](Index-by-Tag#library) · `dead`
+* **D** [The Bread Code: Sourdough](https://github.com/hendricius/the-bread-code/blob/master/basics/sourdough.md) - (unverified - page not reachable)  · [#cooking](Index-by-Tag#cooking) [#sourdough](Index-by-Tag#sourdough) [#bread](Index-by-Tag#bread) · [M](For-Maciek) · [archived](https://web.archive.org/web/20201113170736/https://github.com/hendricius/the-bread-code/blob/master/basics/sourdough.md)
 
 
-* [Professors Create Free Research-Backed Games to Train Your Brain](http://www.nyu.edu/about/news-publications/news/2020/january/train-your-brain.html)
-* [Ask HN: Make something of the free time at work | Hacker News](https://news.ycombinator.com/item?id=22074948)
-* [tools that make decisions make me more productive Jack Franklin](https://www.jackfranklin.co.uk/blog/letting-tools-make-choices/)
-* [An ant colony has memories that its individual members don’t have](https://aeon.co/ideas/an-ant-colony-has-memories-that-its-individual-members-dont-have)
-* [10.3inch E-paper Monitor, HDMI Display Interface, Eye Care](https://www.waveshare.com/eink-disp-103.htm?sku=17660)
-* [Why Japan is so successful at returning lost property](https://www.bbc.com/future/article/20200114-why-japan-is-so-successful-at-returning-lost-property)
-* [The Tokyo Job: Inside Carlos Ghosn’s Escape to Beirut](https://www.bloomberg.com/news/features/2020-01-14/how-nissan-s-carlos-ghosn-was-smuggled-out-of-japan)
-* [DDSP: Differentiable Digital Signal Processing  magenta/ddsp](https://github.com/magenta/ddsp)
-* [ Reverse engineering course by Z0F 0xZ0F/Z0FCourse_ReverseEngineering](https://github.com/0xZ0F/Z0FCourse_ReverseEngineering)
-* [The fundraising CRM for startup founders](https://signal.nfx.com/login)
-* [Working for someone vs. doing your own thing](https://tik.dev/dilemma)
-* [How To Read an Unlabeled Sales Chart](https://www.evanmiller.org/how-to-read-an-unlabeled-sales-chart.html)
-* [Notes on algorithms](https://dev.to/hexangel616/notes-on-algorithms-36pi)
-* [Three Theories for Why You Have No Time](https://www.theatlantic.com/ideas/archive/2019/12/why-you-never-have-time/603937/)
-* [Show HN: I wrote a book for engineers that want to become Engineering Managers | Hacker News](https://news.ycombinator.com/item?id=22033129)
-* [Ask HN: What has your work taught you that other people don't realize? | Hacker News](https://news.ycombinator.com/item?id=22018946)
-* [A low power backscatter camera platform cjosephson
-/
-backcam](https://github.com/cjosephson/backcam)
-* [How To Invest In Startups Sam Altman](https://blog.samaltman.com/how-to-invest-in-startups)
-* [Why the foundations of physics have not progressed for 40 years](https://iai.tv/articles/why-physics-has-made-no-progress-in-50-years-auid-1292)
-* [Online speech recognition with wav2letter@anywhere](https://ai.facebook.com/blog/online-speech-recognition-with-wav2letteranywhere/)
-* [These Are the Most Frequently Checked-Out Books in the History of the New York Public Library](https://www.wsj.com/articles/these-are-the-most-frequently-checked-out-books-in-the-history-of-the-new-york-public-library-11578891661)
-* [CleverCSV is a Python package for handling messy CSV files alan-turing-institute
-/
-CleverCSV](https://github.com/alan-turing-institute/CleverCSV)
-* [Computer-Designed Organisms](https://cdorgs.github.io/)
-* [A Unified Theory Of Music And Dreaming](https://whatismusic.info/blog/AUnifiedTheoryOfMusicAndDreaming.html) #casual_read
-* [How to promote a book when you’re not Tim Ferriss: book marketing for regular people.](https://www.creativindie.com/how-to-promote-a-book-when-youre-not-tim-ferriss-book-marketing-for-regular-people/)
-* [Milvus -- the world's fastest vector search engine milvus-io
-/
-milvus](https://github.com/milvus-io/milvus/)
-* [T.S. Eliot letters show love for muse but poet downplays it](https://www.washingtonpost.com/national/ts-eliot-letters-show-love-for-muse-but-poet-downplays-it/2020/01/04/280f1698-2f63-11ea-bffe-020c88b3f120_story.html)
-* [Reasons not to scoff at ghosts, visions and near-death experiences](https://aeon.co/ideas/ghosts-visions-and-near-death-experiences-can-be-therapeutic)
-* [Understanding Machine Learning: From Theory to Algorithms](https://www.cse.huji.ac.il/~shais/UnderstandingMachineLearning/copy.html)
-* [the medications that change who we are ](https://www.bbc.com/future/article/20200108-the-medications-that-change-who-we-are)
-* [brief guide to startup pivots Elad Blog](http://blog.eladgil.com/2019/05/a-brief-guide-to-startup-pivots-4-types.html)
-* [HACKADAY](https://hackaday.com/2020/01/09/beos-the-alternate-universes-mac-os-x/)
-* [The Hacker Classics](http://jsomers.net/hn/)
-* [An Idea From Physics Helps AI See in Higher Dimensions](https://www.quantamagazine.org/an-idea-from-physics-helps-ai-see-in-higher-dimensions-20200109/)
-* [boiling-react-down-to-few-lines-in-jquery Hackflow](http://hackflow.com/blog/2015/03/08/boiling-react-down-to-few-lines-in-jquery/)
-* [Managing my personal knowledge base](https://tkainrad.dev/posts/managing-my-personal-knowledge-base/)
-* [bread HOWTO hendricius
-/
-the-bread-code](https://github.com/hendricius/the-bread-code/blob/master/basics/sourdough.md)
-* [Non Violent Communication workshop](https://www.youtube.com/playlist?list=PLr4ekRTWekfCumxOcwhOVZqZeu9OM3Goz)
-* [Work on these things](https://marginalrevolution.com/marginalrevolution/2019/12/work-on-these-things.html)
-* [Embedded Use](https://www.embeddeduse.com/2019/06/26/lessons-from-six-years-as-a-solo-consultant/)
-* [The Learning Strategies Center - note taking system](http://lsc.cornell.edu/study-skills/cornell-note-taking-system/)
-* [TensorFlow Face Recognition: Three Quick Tutorials](https://missinglink.ai/guides/tensorflow/tensorflow-face-recognition-three-quick-tutorials/)
-* [Face recognition using Tensorflow davidsandberg
-/
-facenet](https://github.com/davidsandberg/facenet)
-* [Face recognition with deep neural networks cmusatyalab
-/
-openface](https://github.com/cmusatyalab/openface)
-* [Introduction to FaceNet: A Unified Embedding for Face Recognition and Clustering](https://medium.com/analytics-vidhya/introduction-to-facenet-a-unified-embedding-for-face-recognition-and-clustering-dbdac8e6f02)
-* [Basic Face Recognition System athulpn
-/
-face-authenication](https://github.com/athulpn/face-authenication)
-* [Building a face recognition system with FaceNet](https://medium.com/@athul929/building-a-facial-recognition-system-with-facenet-b9c249c2388a)
-* [unsupervised learning tool from google](https://ai.googleblog.com/2019/12/albert-lite-bert-for-self-supervised.html)
-* [A resource cloud scanner that analyzes and reports wasteful and unused resources to cut unwanted expenses.  similarweb/finala](https://github.com/similarweb/finala)
-* [product I wish existed in 2020 Elad Blog](http://blog.eladgil.com/2020/01/products-i-wish-existed-2020-edition.html)
-* [A general purpose community detection and network embedding library for research built on NetworkX. benedekrozemberczki/karateclub](https://github.com/benedekrozemberczki/karateclub)
-* [typing game shooter](https://zty.pe/)
-* [lessons from several years in consulting Embedded Use](https://www.embeddeduse.com/2019/06/26/lessons-from-six-years-as-a-solo-consultant/)
-* [How The CIA Overthrew Iran's Democracy In 4 Days](https://www.npr.org/2019/01/31/690363402/how-the-cia-overthrew-irans-democracy-in-four-days?t=1578139137988)
-* [historia szpiegowska z czasów zimnej wojny Selectric bug](https://www.cryptomuseum.com/covert/bugs/selectric/)
-* [Amazon Kinesis Video Streams Webrtc awslabs/amazon-kinesis-video-streams-webrtc-sdk-c](https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-c)
-* [I wasted $40k on a fantastic startup idea](https://tjcx.me/posts/i-wasted-40k-on-a-fantastic-startup-idea/)
-* [Dive into Deep Learning¶](https://d2l.ai/)
-* [Simple job queues for Python rq/rq](https://github.com/rq/rq)
-* [Terrain rendering algorithm in less than 20 lines of code s-macke/VoxelSpace](https://github.com/s-macke/VoxelSpace)
-* [Any way to find a lost Kindle inside a house?](https://ebooks.stackexchange.com/questions/7357/any-way-to-find-a-lost-kindle-inside-a-house)
-* [training a neural network to create new beetle species](https://www.cunicode.com/works/confusing-coleopterists/#StyleGAN)
-* [Seven Ways to Think Like a Programmer](http://third-bit.com/2018/03/16/seven-ways.html)
-* [ ] [Machine Learning for Artists](https://ml4a.github.io/)
-* [[AI]] [Neural Style Transfer: Creating Art with Deep Learning using tf.keras and eager execution](https://medium.com/tensorflow/neural-style-transfer-creating-art-with-deep-learning-using-tf-keras-and-eager-execution-7d541ac31398)
-* [The Comprehensive Guide to Speaking at Technology Conferences in 2020](https://www.cfpland.com/guides/speaking/)
-* [Event Sourcing](https://arkwright.github.io/event-sourcing.html)
-* [What Will Happen In The 2020s](https://avc.com/2020/01/what-will-happen-in-the-2020s/)
-* [Good times create weak men](https://tonsky.me/blog/good-times-weak-men/)
-* [rhasspy voice assistant Getting Started](https://rhasspy.readthedocs.io/en/latest/)
-* [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/2e/)
-* [Home | Mildly entertainingᵝ](https://beepb00p.xyz/)
-* [Alexey Guzey](https://guzey.com/)
-* [Idle Words](https://idlewords.com/)
-* [Granola Shotgun](https://granolashotgun.com/)
-* [victorqribeiro/isocity](https://github.com/victorqribeiro/isocity)
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2020**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

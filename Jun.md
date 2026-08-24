@@ -1,146 +1,139 @@
-##  [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
-## Worth checking:
+# Jun 2020
+
+108 links - Work 84 · Music 4 · Fun 7 · Life 13
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Growing a Shopify SaaS to $25k MRR in 14 Months](https://www.preetamnath.com/blog/grow-shopify-micro-saas-to-25k-mrr-in-14-months) - Case study with lessons from scaling a micro-SaaS product to significant revenue using Shopify.  · [#saas](Index-by-Tag#saas) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#growth-strategy](Index-by-Tag#growth-strategy) [#business](Index-by-Tag#business)
+* **A** [$100k/Year on GitHub Sponsors: How I Did It](https://calebporzio.com/i-just-hit-dollar-100000yr-on-github-sponsors-heres-how-i-did-it) - Case study on monetizing open source software through GitHub Sponsors and sponsorware model.  · [#open-source](Index-by-Tag#open-source) [#monetization](Index-by-Tag#monetization) [#github-sponsors](Index-by-Tag#github-sponsors) [#business](Index-by-Tag#business)
+* **B** [Building A Second Brain](https://www.buildingasecondbrain.com/) - Personal knowledge management course on organizing digital life using proven capture-organize-distill-express methodology.  · [#knowledge-management](Index-by-Tag#knowledge-management) [#productivity](Index-by-Tag#productivity) [#learning](Index-by-Tag#learning)
+* **B** [Nodesign.dev – Tools & Resources for Non-Artistic Developers](https://nodesign.dev/) - Curated collection of design assets: illustrations, fonts, icons, CSS frameworks for developers without design training.  · [#design-tools](Index-by-Tag#design-tools) [#ui-resources](Index-by-Tag#ui-resources) [#css](Index-by-Tag#css)
+* **B** [Delivery Drones That Charge via Public Transit](https://venturebeat.com/2020/06/03/stanford-lab-envisions-delivery-drones-that-save-energy-by-taking-the-bus/) - Stanford research on reducing drone delivery energy consumption by using buses and trams as moving charge platforms.  · [#robotics](Index-by-Tag#robotics) [#drones](Index-by-Tag#drones) [#energy-efficiency](Index-by-Tag#energy-efficiency) · [M](For-Maciek)
+* **B** [The Path Toward Mastery – How to Become an Expert](https://iuliangulea.com/blog/the-path-toward-mastery-how-to-become-an-expert/) - Framework for expertise development using guild system model; structured approach to professional skill progression.  · [#learning](Index-by-Tag#learning) [#expertise](Index-by-Tag#expertise) [#mastery](Index-by-Tag#mastery)
+* **B** [Zettelkasten Note-Taking in 10 Minutes](https://blog.viktomas.com/posts/slip-box/) - Introduction to Zettelkasten method: atomic linked notes for knowledge retention, research, and long-term recall.  · [#knowledge-management](Index-by-Tag#knowledge-management) [#note-taking](Index-by-Tag#note-taking) [#learning](Index-by-Tag#learning)
+* **B** [Dear Freelancer, Protect Yourself](https://cyberomin.github.io/tech/2020/05/30/dear-freelancer-protect-yourself.html) - Practical advice on legal and business protection for independent contractors; contract and liability awareness.  · [#freelancing](Index-by-Tag#freelancing) [#business-law](Index-by-Tag#business-law) [#contracts](Index-by-Tag#contracts)
+* **B** [Krisp: AI Voice Processing for Meetings](https://krisp.ai/) - AI tool for meeting quality: removes background noise, auto-records, transcribes, and summarizes conversations.  · [#ai-tools](Index-by-Tag#ai-tools) [#productivity](Index-by-Tag#productivity) [#meetings](Index-by-Tag#meetings)
+* **B** [Doing One Thing at a Time](https://thenuka.io/doing-one-thing-at-a-time/) - Essay on single-tasking and focus; cognitive science of attention, interruptions, and deep work effectiveness.  · [#productivity](Index-by-Tag#productivity) [#focus](Index-by-Tag#focus) [#deep-work](Index-by-Tag#deep-work)
+* **B** [How to Make Sure to Fail Your Startup](https://blog.luap.info/how-to-make-sure-to-fail-your-startup.html) - Startup failure modes and antipatterns guide; humorous reverse-advice on avoiding common early-stage mistakes.  · [#startups](Index-by-Tag#startups) [#business](Index-by-Tag#business) [#strategy](Index-by-Tag#strategy)
+* **B** [Synced – AI Technology & Industry Review](https://syncedreview.com/) - News aggregator analyzing AI/ML breakthroughs, research papers, and industry trends with technical commentary.  · [#ai-news](Index-by-Tag#ai-news) [#ml-research](Index-by-Tag#ml-research) [#industry](Index-by-Tag#industry)
+* **B** [Why Your Programmers Just Want to Code](https://medium.com/swlh/why-your-programmers-just-want-to-code-36da9973388e) - Essay on developer motivation and management culture; argues against process overhead in engineering teams.  · [#management](Index-by-Tag#management) [#engineering-culture](Index-by-Tag#engineering-culture) [#career](Index-by-Tag#career)
+* **B** [DeepFaceDrawing: Photorealistic Portraits from Freehand Sketches](https://syncedreview.com/2020/06/04/deepfacedrawing-generates-photorealistic-portraits-from-freehand-sketches/) - AI model generating lifelike human faces from rudimentary sketches; image-to-image translation research.  · [#ai-image](Index-by-Tag#ai-image) [#deep-learning](Index-by-Tag#deep-learning) [#generative](Index-by-Tag#generative) · [M](For-Maciek)
+* **B** [How I Built an IPFS Crawler with libp2p](https://adlrocha.substack.com/p/adlrocha-how-i-built-an-ipfs-crawler) - Technical deep-dive building IPFS crawler using libp2p; distributed systems lessons from implementation.  · [#ipfs](Index-by-Tag#ipfs) [#libp2p](Index-by-Tag#libp2p) [#distributed-systems](Index-by-Tag#distributed-systems) · [M](For-Maciek)
+* **B** [How to Actually Grow Your Podcast](https://colinkeeley.com/blog/how-to-actually-grow-your-podcast) - Practical guide to increasing podcast audience reach through growth strategies and listener engagement.  · [#podcasting](Index-by-Tag#podcasting) [#content-strategy](Index-by-Tag#content-strategy) [#audience-growth](Index-by-Tag#audience-growth)
+* **B** [Never-Ending Niches – Stratechery](https://stratechery.com/2020/never-ending-niches/) - Business strategy analysis of internet fragmentation creating infinite market niches; media economics.  · [#business-strategy](Index-by-Tag#business-strategy) [#media](Index-by-Tag#media) [#markets](Index-by-Tag#markets)
+* **B** [Why Do You Forget Most of What You Read?](https://blog.viktomas.com/posts/reading-is-hard/) - Cognitive psychology explaining why reading comprehension doesn't guarantee retention; memory science.  · [#learning](Index-by-Tag#learning) [#memory](Index-by-Tag#memory) [#psychology](Index-by-Tag#psychology)
+* **B** [CS 330: Deep Multi-Task and Meta Learning (Stanford)](https://cs330.stanford.edu/) - Stanford graduate course on meta-learning and multi-task learning; lectures and curriculum materials.  · [#meta-learning](Index-by-Tag#meta-learning) [#ml-education](Index-by-Tag#ml-education) [#stanford](Index-by-Tag#stanford)
+* **B** [A Gentle Introduction to Pointers in C](https://www.brainstobytes.com/a-gentle-introduction-to-pointers-in-c/) - Clear tutorial explaining pointer concepts in C programming for beginners and intermediate learners.  · [#c](Index-by-Tag#c) [#programming](Index-by-Tag#programming) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **B** [Recent Database Technology Worth Watching – Part 1](https://lucperkins.dev/blog/new-db-tech-1/) - Overview of emerging database technologies and tools reshaping modern data infrastructure landscape.  · [#databases](Index-by-Tag#databases) [#tools](Index-by-Tag#tools) [#technology](Index-by-Tag#technology)
+* **B** [Grid.js – Advanced JavaScript Table Plugin](https://gridjs.io/?hn) - Lightweight open-source JavaScript library for creating interactive data grids and advanced tables.  · [#javascript](Index-by-Tag#javascript) [#ui-components](Index-by-Tag#ui-components) [#tables](Index-by-Tag#tables)
+* **B** [Here's What I Didn't Know About 'Content' (CSS)](https://www.matuzo.at/blog/heres-what-i-didnt-know-about-content/) - CSS technical deep-dive on the content property; part of learning series about modern CSS features.  · [#css](Index-by-Tag#css) [#web-dev](Index-by-Tag#web-dev)
+* **B** [Carrd – Simple One-Page Site Builder](https://carrd.co/) - Lightweight no-code platform for building responsive single-page websites and portfolios quickly.  · [#no-code](Index-by-Tag#no-code) [#web-tools](Index-by-Tag#web-tools) [#landing-pages](Index-by-Tag#landing-pages)
+* **B** [Excalidraw – Collaborative Hand-Drawn Diagram Tool](https://excalidraw.com/) - Web-based collaborative whiteboard for creating hand-drawn style diagrams and sketches instantly.  · [#design-tools](Index-by-Tag#design-tools) [#collaboration](Index-by-Tag#collaboration) [#whiteboard](Index-by-Tag#whiteboard) · [M](For-Maciek)
+* **B** [What I Learned From 200 Machine Learning Tools](https://huyenchip.com/2020/06/22/mlops.html) - Survey and analysis of MLOps landscape and tools for machine learning development and deployment.  · [#mlops](Index-by-Tag#mlops) [#ml](Index-by-Tag#ml) [#tools](Index-by-Tag#tools)
+* **B** [Indie.vc: Unicorns Are Out, Profits Are In](https://marker.medium.com/indie-vc-unicorns-are-out-profits-are-in-648d2576319) - Article on alternative venture capital model prioritizing sustainable growth over unicorn exits.  · [#startup](Index-by-Tag#startup) [#funding](Index-by-Tag#funding) [#business-models](Index-by-Tag#business-models)
+* **B** [Time to Upgrade Your Monitor – Programmer's Guide](https://tonsky.me/blog/monitors/) - Opinionated guide to selecting the best monitor for technical work and programming productivity.  · [#hardware](Index-by-Tag#hardware) [#productivity](Index-by-Tag#productivity) [#setup](Index-by-Tag#setup)
+* **B** [VIBE: Video Human Pose and Shape Estimation](https://github.com/mkocabas/VIBE) - GitHub repository for CVPR2020 paper implementing AI video model for human body pose estimation.  · [#ai](Index-by-Tag#ai) [#computer-vision](Index-by-Tag#computer-vision) [#pose-estimation](Index-by-Tag#pose-estimation) [#deep-learning](Index-by-Tag#deep-learning)
+* **B** [AI Summer: Deep Learning and AI Tutorials](https://theaisummer.com/) - Educational blog with tutorials on GANs, computer vision, deep learning, and generative models.  · [#ai](Index-by-Tag#ai) [#deep-learning](Index-by-Tag#deep-learning) [#computer-vision](Index-by-Tag#computer-vision) [#gans](Index-by-Tag#gans)
+* **B** [Introducing P2P Matrix](https://matrix.org/blog/2020/06/02/introducing-p-2-p-matrix) - Matrix Foundation announcement of peer-to-peer mesh networking for decentralized communication.  · [#p2p](Index-by-Tag#p2p) [#matrix](Index-by-Tag#matrix) [#decentralized-messaging](Index-by-Tag#decentralized-messaging) [#networking](Index-by-Tag#networking) · [M](For-Maciek)
+* **B** [May 2020 Gwern Newsletter – GPT-3 Deep Dive](https://www.gwern.net/newsletter/2020/05#gpt-3) - Gwern's analysis of GPT-3 scaling implications, theoretical advances, and deep learning trends.  · [#gpt-3](Index-by-Tag#gpt-3) [#ai](Index-by-Tag#ai) [#nlp](Index-by-Tag#nlp)
+* **B** [App Clips – Apple Developer Documentation](https://developer.apple.com/app-clips/) - Apple framework for creating lightweight, on-demand app experiences and instant product demos.  · [#ios](Index-by-Tag#ios) [#app-development](Index-by-Tag#app-development) [#apple](Index-by-Tag#apple)
+* **B** [Profiling Django Applications](https://stackoverflow.com/questions/2361985/profiling-django) - Stack Overflow discussion on methods and tools for identifying Django performance bottlenecks.  · [#django](Index-by-Tag#django) [#profiling](Index-by-Tag#profiling) [#debugging](Index-by-Tag#debugging)
+* **B** [PyBites: Python Learning Platform](https://pybit.es/) - Community platform offering 500+ coding exercises and challenges for Python and Rust learners.  · [#python](Index-by-Tag#python) [#learning](Index-by-Tag#learning) [#coding-exercises](Index-by-Tag#coding-exercises)
+* **B** [Cypress – JavaScript Testing Framework](https://www.cypress.io/?ref=producthunt) - Modern testing framework with visual debugging for fast, reliable front-end test development.  · [#testing](Index-by-Tag#testing) [#javascript](Index-by-Tag#javascript) [#devtools](Index-by-Tag#devtools) · [M](For-Maciek)
+* **B** [Practical Python Programming Course](https://github.com/dabeaz-course/practical-python) - Free comprehensive Python course with hands-on exercises and real-world programming examples.  · [#python](Index-by-Tag#python) [#programming](Index-by-Tag#programming) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **B** [Tracking Down a Freaky Python Memory Leak](https://benbernardblog.com/tracking-down-a-freaky-python-memory-leak/#monitoringmemoryusingperformancemonitor) - Personal account of discovering and fixing a Python memory leak on Windows using diagnostics.  · [#python](Index-by-Tag#python) [#memory-leaks](Index-by-Tag#memory-leaks) [#debugging](Index-by-Tag#debugging)
+* **B** [How to Profile Memory Usage in Python](https://www.pluralsight.com/blog/tutorials/how-to-profile-memory-usage-in-python) - Tutorial on memory profiling techniques and tools for optimizing Python memory consumption.  · [#python](Index-by-Tag#python) [#memory-profiling](Index-by-Tag#memory-profiling) [#optimization](Index-by-Tag#optimization)
+* **B** [Django Profiling with Hotshot and KCachegrind](https://rk.edu.pl/en/django-profiling-hotshot-and-kcachegrind/) - Guide to profiling Django using hotshot profiler and visualizing results with KCachegrind.  · [#django](Index-by-Tag#django) [#profiling](Index-by-Tag#profiling) [#performance-analysis](Index-by-Tag#performance-analysis)
+* **B** [How to Sell Open Source Software](https://opensource.com/article/20/6/sell-open-source-software) - Guide to business models and monetization strategies for open source projects sustainably.  · [#open-source](Index-by-Tag#open-source) [#business](Index-by-Tag#business) [#monetization](Index-by-Tag#monetization)
+* **B** [Webflow – No-Code Web Design and CMS Platform](https://webflow.com/) - Visual web design platform combining CMS, hosting, analytics, and AI search optimization.  · [#web-design](Index-by-Tag#web-design) [#no-code](Index-by-Tag#no-code) [#cms](Index-by-Tag#cms)
+* **B** [Django Performance and Optimization](https://docs.djangoproject.com/en/3.0/topics/performance/) - Official Django documentation on performance optimization techniques and best practices.  · [#django](Index-by-Tag#django) [#performance](Index-by-Tag#performance) [#optimization](Index-by-Tag#optimization)
+* **B** [Worst Django Practices Discussion](https://stackoverflow.com/questions/2058532/worst-practices-in-django-you-have-ever-seen) - Stack Overflow discussion collecting common Django anti-patterns and framework misuses.  · [#django](Index-by-Tag#django) [#best-practices](Index-by-Tag#best-practices) [#anti-patterns](Index-by-Tag#anti-patterns)
+* **B** [django-profiler Package](https://pypi.org/project/django-profiler/) - PyPI profiling package for identifying performance bottlenecks in Django applications.  · [#django](Index-by-Tag#django) [#profiling](Index-by-Tag#profiling) [#python-packages](Index-by-Tag#python-packages)
+* **B** [Profiling and Optimizing Django View Bottlenecks](https://avilpage.com/2019/08/django-profile-optimize-views.html) - Guide to finding and fixing performance bottlenecks in Django views through profiling.  · [#django](Index-by-Tag#django) [#profiling](Index-by-Tag#profiling) [#optimization](Index-by-Tag#optimization)
+* **B** [Django Profiler: Journey to Code Optimization](https://medium.com/@hggoyal06/django-profiler-my-journey-to-code-optimization-5c66fbdf8c75) - Personal case study using profiling tools to optimize Django application performance.  · [#django](Index-by-Tag#django) [#profiling](Index-by-Tag#profiling) [#optimization](Index-by-Tag#optimization)
+* **B** [Profiling Django with Pympler](https://rk.edu.pl/en/profiling-django-object-size-and-memory-usage-pympler/) - Guide to using Pympler middleware to profile object sizes and memory in Django views.  · [#django](Index-by-Tag#django) [#memory-profiling](Index-by-Tag#memory-profiling) [#pympler](Index-by-Tag#pympler)
+* **B** [Pympler Memory Leak Detection](https://pympler.readthedocs.io/en/latest/muppy.html#muppy) - Documentation for Pympler library and muppy tool for identifying Python memory leaks.  · [#python](Index-by-Tag#python) [#memory-leaks](Index-by-Tag#memory-leaks) [#profiling-tools](Index-by-Tag#profiling-tools)
+* **B** [Python Garbage Collector Interface](https://docs.python.org/3.8/library/gc.html#gc.DEBUG_LEAK) - Official Python documentation for memory management and garbage collection debugging.  · [#python](Index-by-Tag#python) [#memory-management](Index-by-Tag#memory-management) [#standard-library](Index-by-Tag#standard-library)
+* **B** [YC Startup School: One Crucial User Research Lesson](https://codarium.substack.com/p/one-simple-yet-crucial-thing-i-learned) - Core lesson from Y Combinator on the importance of talking directly with users early.  · [#startup](Index-by-Tag#startup) [#user-research](Index-by-Tag#user-research) [#yc](Index-by-Tag#yc)
+* **B** [Hunting for Memory Leaks in Python Applications](https://medium.com/zendesk-engineering/hunting-for-memory-leaks-in-python-applications-6824d0518774) - Zendesk engineering article on techniques and tools for finding Python memory leaks.  · [#python](Index-by-Tag#python) [#memory-leaks](Index-by-Tag#memory-leaks) [#debugging](Index-by-Tag#debugging)
+* **B** [Django Design Philosophies](https://docs.djangoproject.com/en/3.0/misc/design-philosophies/) - Core design principles and architecture philosophy underlying the Django framework.  · [#django](Index-by-Tag#django) [#design-patterns](Index-by-Tag#design-patterns) [#architecture](Index-by-Tag#architecture)
+* **B** [Profiling Django](https://code.djangoproject.com/wiki/ProfilingDjango) - Django wiki page covering profiling tools and techniques for analyzing performance.  · [#django](Index-by-Tag#django) [#profiling](Index-by-Tag#profiling) [#optimization](Index-by-Tag#optimization)
+* **B** [React Mental Models Part 2: useState, useEffect, Lifecycles](https://obedparla.com/code/a-visual-guide-to-react-mental-models-part-2-use-state-use-effect-and-lifecycles/) - Visual guide explaining React hooks and component lifecycles through mental models.  · [#react](Index-by-Tag#react) [#javascript](Index-by-Tag#javascript) [#hooks](Index-by-Tag#hooks) [#frontend](Index-by-Tag#frontend)
+* **B** [Top 10 Mistakes that Django Developers Make](https://www.toptal.com/django/django-top-10-mistakes) - Tutorial covering frequent Django mistakes across all skill levels with solutions.  · [#django](Index-by-Tag#django) [#python](Index-by-Tag#python) [#best-practices](Index-by-Tag#best-practices)
+* **B** [Working Around Memory Leaks in Django Applications](https://adamj.eu/tech/2019/09/19/working-around-memory-leaks-in-your-django-app/) - Strategies for identifying and mitigating memory leaks in Django by Adam Johnson.  · [#django](Index-by-Tag#django) [#memory-leaks](Index-by-Tag#memory-leaks) [#performance-tuning](Index-by-Tag#performance-tuning)
+* **B** [Django Newbie Mistakes](https://code.djangoproject.com/wiki/NewbieMistakes) - Collection of common Django mistakes and pitfalls encountered by new developers.  · [#django](Index-by-Tag#django) [#python](Index-by-Tag#python) [#best-practices](Index-by-Tag#best-practices)
+* **B** [SharedDrop: P2P File Transfer via WebRTC](https://github.com/cowbell/sharedrop) - Open-source peer-to-peer file sharing tool using WebRTC as AirDrop alternative.  · [#p2p](Index-by-Tag#p2p) [#file-transfer](Index-by-Tag#file-transfer) [#webrtc](Index-by-Tag#webrtc) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **B** [Being Glue – Organizational Role in Tech Teams](https://noidea.dog/glue) - Essay on the 'glue person' role in software teams and its career implications.  · [#career](Index-by-Tag#career) [#team-dynamics](Index-by-Tag#team-dynamics) [#organization](Index-by-Tag#organization)
+* **B** [django-silk: Django Profiling Tool](https://github.com/jazzband/django-silk) - Open-source tool for profiling and monitoring Django application performance.  · [#django](Index-by-Tag#django) [#profiling](Index-by-Tag#profiling) [#performance-monitoring](Index-by-Tag#performance-monitoring)
+* **B** [Zero Knowledge Proofs in Auctions](https://courses.csail.mit.edu/6.857/2019/project/18-doNascimento-Kumari-Ganesan.pdf) - MIT research paper applying zero-knowledge proofs to auction mechanisms.  · [#cryptography](Index-by-Tag#cryptography) [#zero-knowledge-proofs](Index-by-Tag#zero-knowledge-proofs) [#research](Index-by-Tag#research) · [M](For-Maciek)
+* **C** [Why You Will Never Become Rich Like Silicon Valley Entrepreneurs](https://allagora.wordpress.com/2020/05/28/why-you-will-never-become-rich-and-famous-like-silicon-valley-entrepreneurs/) - Essay on structural differences between typical entrepreneurs and billionaires; contrarian wealth-building analysis.  · [#business](Index-by-Tag#business) [#startups](Index-by-Tag#startups) [#wealth](Index-by-Tag#wealth)
+* **C** [Is It Too Late to Start Creating Content on YouTube? (HN)](https://news.ycombinator.com/item?id=23444750) - Hacker News thread discussing YouTube saturation, creator strategy, and early-stage content success factors.  · [#content-creation](Index-by-Tag#content-creation) [#youtube](Index-by-Tag#youtube) [#career](Index-by-Tag#career)
+* **C** [P2: WordPress for Groups – Team Shared Workspace](https://p2theme.com/) - WordPress-based collaboration tool for team communication, sharing, and discussion without interruptions.  · [#collaboration](Index-by-Tag#collaboration) [#productivity-tools](Index-by-Tag#productivity-tools) [#wordpress](Index-by-Tag#wordpress)
+* **C** [Better Writing, Better Communication: 10 Years, 300 Posts](https://fredlybrand.com/2020/05/28/better-writing-better-communication-10-years-300-posts-200000-words-4-steps-to-success/) - Blog retrospective on decade of consistent writing practice; methodology for building public voice.  · [#writing](Index-by-Tag#writing) [#communication](Index-by-Tag#communication) [#blogging](Index-by-Tag#blogging)
+* **C** [Recipe Generation Using TensorFlow and LSTM](https://github.com/trekhleb/machine-learning-experiments/blob/master/assets/recipes_generation.en.md) - Machine learning experiment using LSTM networks to generate creative recipe ideas and combinations.  · [#ml](Index-by-Tag#ml) [#tensorflow](Index-by-Tag#tensorflow) [#lstm](Index-by-Tag#lstm) · [M](For-Maciek)
+* **C** [Hyperapp – Functional JavaScript Web Framework](https://hyperapp.dev/) - Lightweight framework for building purely functional, declarative web applications compactly.  · [#javascript](Index-by-Tag#javascript) [#web-framework](Index-by-Tag#web-framework) [#functional](Index-by-Tag#functional)
+* **C** [Is There a Whole Universe of Chinese Software We Don't See? (HN)](https://news.ycombinator.com/item?id=23472692) - Hacker News discussion on hidden ecosystem of Chinese developer tools and software platforms.  · [#software](Index-by-Tag#software) [#markets](Index-by-Tag#markets) [#international](Index-by-Tag#international)
+* **C** [Product Hunt – Galen Framework Alternatives](https://www.producthunt.com/alternatives/galen-framework) - Crowdsourced comparison of alternatives to Galen CSS testing framework for layout validation.  · [#testing](Index-by-Tag#testing) [#css](Index-by-Tag#css) [#dev-tools](Index-by-Tag#dev-tools)
+* **C** [Turbolinks – Fast Navigation for Web Applications](https://github.com/turbolinks/turbolinks) - Framework library that speeds up web application navigation through intelligent page loading.  · [#web-framework](Index-by-Tag#web-framework) [#javascript](Index-by-Tag#javascript) [#performance](Index-by-Tag#performance)
+* **C** [Is a Trillion Dollars Worth of Programming Lying on the Ground?](https://blog.cerebralab.com/Is_a_trillion-dollar_worth_of_programming_lying_on_the_ground) - Essay exploring the value of underutilized code and abandoned software projects.  · [#software-economics](Index-by-Tag#software-economics) [#business](Index-by-Tag#business) [#tech-culture](Index-by-Tag#tech-culture)
+* **C** [Physics in Neural Networks – Chaos Blindness](https://phys.org/news/2020-06-physics-neural-networks-chaos.html) - (unverified - page not reachable)  · [#neural-networks](Index-by-Tag#neural-networks) [#physics](Index-by-Tag#physics) [#research](Index-by-Tag#research)
+* **D** [Protractor – End-to-End Testing for AngularJS](https://www.protractortest.org/#/) - AngularJS E2E testing framework, deprecated as of August 2023; no longer recommended.  · [#testing](Index-by-Tag#testing) [#deprecated](Index-by-Tag#deprecated) [#angularjs](Index-by-Tag#angularjs)
+* **D** [Curve Detectors in Neural Networks](https://distill.pub/2020/circuits/curve-detectors/) - (unverified - page not reachable)  · [#neural-networks](Index-by-Tag#neural-networks) [#interpretability](Index-by-Tag#interpretability) [#research](Index-by-Tag#research)
+* **D** [Django Profiling Guide](https://www.gun.io/blog/fast-as-fuck-django-part-1-using-a-profiler) - (unverified - page not reachable)  · [#django](Index-by-Tag#django) [#profiling](Index-by-Tag#profiling) [#performance](Index-by-Tag#performance) · [archived](https://web.archive.org/web/20220604221027/https://www.gun.io/blog/fast-as-fuck-django-part-1-using-a-profiler)
+* **D** [Do Not Negotiate with Yourself](https://blogofjake.com/2020/05/19/do-not-negotiate-with-yourself/) - (unverified - page not reachable)  · [#motivation](Index-by-Tag#motivation) [#psychology](Index-by-Tag#psychology) · [archived](https://web.archive.org/web/20230529022134/https://blogofjake.com/2020/05/19/do-not-negotiate-with-yourself/)
+* **D** [How to Make a Video Chat App](https://blog.phuaxueyong.com/post/2020-06-15-how-to-make-a-video-chat-app/) - (unverified - page not reachable)  · [#video-chat](Index-by-Tag#video-chat) [#webrtc](Index-by-Tag#webrtc) [#tutorial](Index-by-Tag#tutorial)
+* **D** [On Disproving Your Own Ideas](https://www.calebontiveros.com/on-disproving-your-own-ideas/) - (unverified - page not reachable)  · [#critical-thinking](Index-by-Tag#critical-thinking) [#epistemology](Index-by-Tag#epistemology) · [archived](https://web.archive.org/web/20230606133420/https://www.calebontiveros.com/on-disproving-your-own-ideas/)
+* **D** [One-to-One Meeting Agendas for Managers](https://www.saberr.com/blog-posts/10-essential-one-to-one-meeting-agendas-for-managers) - (unverified - page not reachable)  · [#management](Index-by-Tag#management) [#leadership](Index-by-Tag#leadership) [#meetings](Index-by-Tag#meetings)
+* **D** [Piranha: Automated Stale Code Deletion Tool](https://eng.uber.com/piranha/) - (unverified - page not reachable)  · [#dev-tools](Index-by-Tag#dev-tools) [#code-cleanup](Index-by-Tag#code-cleanup) [#feature-flags](Index-by-Tag#feature-flags) · [M](For-Maciek) · [archived](https://web.archive.org/web/20220626145256/https://eng.uber.com/piranha/)
+* **D** [Proving Yourself Wrong Will Prove You Right Every Time](https://joebalcom.blog/2020/06/01/be-wrong/) - (unverified - page not reachable)  · [#critical-thinking](Index-by-Tag#critical-thinking) [#learning](Index-by-Tag#learning) · `dead`
+* **D** [Storytelling Tips for Technical Interviews](https://stanete.com/storytelling-tips-technical-interviews) - (unverified - page not reachable)  · [#interviewing](Index-by-Tag#interviewing) [#career](Index-by-Tag#career) [#soft-skills](Index-by-Tag#soft-skills) · [archived](https://web.archive.org/web/20240420192436/https://www.stanete.com/storytelling-tips-technical-interviews/)
+* **D** [Why a CSS Kit Made $500K in 3 Days!](https://jay.kanakiya.in/blog/why-a-css-kit-made-500k-in-3-days/) - (unverified - page not reachable)  · [#business](Index-by-Tag#business) [#product](Index-by-Tag#product) [#css](Index-by-Tag#css)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Norns on Raspberry Pi](https://github.com/FigrHed/Norns-on-Raspberry-pi/blob/master/README.md) - Instructions for running Monome Norns music interface/sequencer on Raspberry Pi hardware.  · [#norns](Index-by-Tag#norns) [#monome](Index-by-Tag#monome) [#raspberry-pi](Index-by-Tag#raspberry-pi) [#diy-music](Index-by-Tag#diy-music) · [M](For-Maciek)
+* **A** [This DX7 Cartridge Does Not Exist](https://www.thisdx7cartdoesnotexist.com/) - AI-generated synthesizer presets for classic Yamaha DX7 using deep learning models.  · [#synthesizers](Index-by-Tag#synthesizers) [#ai](Index-by-Tag#ai) [#dx7](Index-by-Tag#dx7) [#music-production](Index-by-Tag#music-production) · [M](For-Maciek)
+* **B** [StreamingKit – Gapless Audio Streaming for macOS/iOS](https://github.com/tumtumtum/StreamingKit) - Extensible gapless audio streaming framework optimized for seamless playback on Apple platforms.  · [#audio](Index-by-Tag#audio) [#streaming](Index-by-Tag#streaming) [#ios](Index-by-Tag#ios) · [M](For-Maciek)
+* **C** [EzAudio NativeScript Plugin](https://market.nativescript.org/plugins/nativescript-ezaudio) - NativeScript plugin for audio playback and recording in cross-platform mobile apps.  · [#audio](Index-by-Tag#audio) [#mobile](Index-by-Tag#mobile) [#nativescript](Index-by-Tag#nativescript) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [SmartMatrix Library for Teensy and ESP32](https://github.com/pixelmatix/SmartMatrix) - C library for driving RGB LED matrix displays on Teensy/ESP32 microcontrollers; hardware abstraction.  · [#led-matrices](Index-by-Tag#led-matrices) [#embedded](Index-by-Tag#embedded) [#teensy](Index-by-Tag#teensy) · [M](For-Maciek)
+* **A** [LED Matrix HUB75 Driver (STM32 + OpenWRT)](https://github.com/Frans-Willem/LEDMatrixHUB75) - STM32F4 driver for 9×32×16 RGB HUB75 LED panels with WiFi control via OpenWRT Art-Net receiver.  · [#led-matrices](Index-by-Tag#led-matrices) [#hub75](Index-by-Tag#hub75) [#stm32](Index-by-Tag#stm32) · [M](For-Maciek)
+* **B** [HUB75 Projects – Hackaday](https://hackaday.com/tag/hub75/) - Curated collection of articles and DIY projects using HUB75 LED matrix displays from Hackaday.  · [#led-matrices](Index-by-Tag#led-matrices) [#hub75](Index-by-Tag#hub75) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [TensorFlow Edge: Smart Security Camera with Raspberry Pi](https://chollinger.com/blog/2019/12/tensorflow-on-edge-or-building-a-smart-security-camera-with-a-raspberry-pi/) - Tutorial for building ML-powered security camera using TensorFlow on Raspberry Pi hardware.  · [#tensorflow](Index-by-Tag#tensorflow) [#raspberry-pi](Index-by-Tag#raspberry-pi) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [Keyboard Layout Analyzer](http://patorjk.com/keyboard-layout-analyzer/#/config) - Interactive tool comparing efficiency and ergonomics of QWERTY, Dvorak, Colemak layouts.  · [#keyboards](Index-by-Tag#keyboards) [#ergonomics](Index-by-Tag#ergonomics) [#productivity-tools](Index-by-Tag#productivity-tools) · [M](For-Maciek)
+* **C** [MyVoiceYourFace – Deep Fake Video Generation](https://myvoiceyourface.com/?1) - Web tool generating deepfake videos from static images and audio; face-swapping and voice-sync technology.  · [#deepfakes](Index-by-Tag#deepfakes) [#video](Index-by-Tag#video) [#ai-video](Index-by-Tag#ai-video) · [M](For-Maciek)
+* **C** [OBS Virtual Webcam for macOS](https://github.com/johnboiles/obs-mac-virtualcam) - ARCHIVED plugin now integrated into OBS; creates virtual camera from OBS output for streaming.  · [#obs](Index-by-Tag#obs) [#streaming](Index-by-Tag#streaming) [#macos](Index-by-Tag#macos) [#video-tools](Index-by-Tag#video-tools) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Surgical Reading: How to Read 12 Books at Once](https://superorganizers.substack.com/p/surgical-reading-how-to-read-12-books) - System for managing parallel reading across multiple books and synthesizing insights efficiently.  · [#reading](Index-by-Tag#reading) [#learning](Index-by-Tag#learning) [#productivity](Index-by-Tag#productivity)
+* **B** [Feynman Lectures on the Strong Interactions (QCD)](https://www.math.columbia.edu/~woit/wordpress/?p=11782) - Course notes from Richard Feynman's 1987-88 lectures on quantum chromodynamics and physics.  · [#physics](Index-by-Tag#physics) [#mathematics](Index-by-Tag#mathematics) [#feynman](Index-by-Tag#feynman)
+* **B** [The Online Books Page – 3 Million Free Books](http://onlinebooks.library.upenn.edu/) - Searchable index of over three million freely available books and texts across the web.  · [#books](Index-by-Tag#books) [#library](Index-by-Tag#library) [#reference](Index-by-Tag#reference)
+* **C** [How French Intellectuals Ruined the West: Postmodernism Explained](https://areomagazine.com/2017/03/27/how-french-intellectuals-ruined-the-west-postmodernism-and-its-impact-explained/) - Critical essay on postmodernism's influence on Western culture and intellectual thought; cultural critique.  · [#philosophy](Index-by-Tag#philosophy) [#culture](Index-by-Tag#culture) [#postmodernism](Index-by-Tag#postmodernism)
+* **C** [The Potential of Psychedelic Drugs to Treat Depression](https://www.theguardian.com/commentisfree/2020/jun/08/psychedelic-drugs-treat-depression) - Imperial College research comparing psilocybin efficacy to conventional antidepressants in clinical trials.  · [#health](Index-by-Tag#health) [#psychology](Index-by-Tag#psychology) [#psychedelics](Index-by-Tag#psychedelics)
+* **C** [#12 - In Defense of Bad Ideas](https://surjan.substack.com/p/12-in-defense-of-bad-ideas) - Poetry-essay defending unconventional thinking and creative exploration; reflective on workshop culture.  · [#creativity](Index-by-Tag#creativity) [#writing](Index-by-Tag#writing) [#philosophy](Index-by-Tag#philosophy)
+* **C** [WikiLeaks 9/11 Files (GitHub Archive)](https://github.com/gadsden0/wikileaks-9-11-files) - GitHub repository archiving declassified US government documents on 9/11 released via WikiLeaks.  · [#history](Index-by-Tag#history) [#politics](Index-by-Tag#politics) [#declassified](Index-by-Tag#declassified)
+* **C** [Lévy Walks in Animal Foraging and Hunting](https://www.quantamagazine.org/random-search-wired-into-animals-may-help-them-hunt-20200611/) - Scientific article on how animals use Lévy walks to optimize search and hunting patterns.  · [#biology](Index-by-Tag#biology) [#mathematics](Index-by-Tag#mathematics) [#animal-behavior](Index-by-Tag#animal-behavior)
+* **C** [The Privilege of Boredom](https://www.the-tls.co.uk/articles/privilege-boredom-philosophy-isolation-anil-gomes/) - (unverified - page not reachable)  · [#philosophy](Index-by-Tag#philosophy) [#psychology](Index-by-Tag#psychology)
+* **D** [Against the Ontological Relevance of Meditation](https://www.calebontiveros.com/against-the-ontological-relevance-of-meditation/) - (unverified - page not reachable)  · [#philosophy](Index-by-Tag#philosophy) [#meditation](Index-by-Tag#meditation) · [archived](https://web.archive.org/web/20241008080844/https://www.calebontiveros.com/against-the-ontological-relevance-of-meditation/)
+* **D** [How I Make Yogurt](https://rmosolgo.github.io/blog/2019/03/28/how-i-make-yogurt/) - (unverified - page not reachable)  · [#food](Index-by-Tag#food) [#diy](Index-by-Tag#diy) [#cooking](Index-by-Tag#cooking) · [archived](https://web.archive.org/web/20200923155318/https://rmosolgo.github.io/blog/2019/03/28/how-i-make-yogurt/)
+* **D** [How Not to Spend Half My Life on Screens](https://blogofjake.com/2020/05/21/how-not-to-spend-half-of-my-life-on-my-screens/) - (unverified - page not reachable)  · [#wellness](Index-by-Tag#wellness) [#digital-health](Index-by-Tag#digital-health) · [archived](https://web.archive.org/web/20230709121037/https://blogofjake.com/2020/05/21/how-not-to-spend-half-of-my-life-on-my-screens/)
+* **D** [What Silicon Valley Doesn't Understand About Agriculture](http://thinkingagriculture.io/what-silicon-valley-doesnt-understand-about-agriculture/) - (unverified - page not reachable)  · [#agriculture](Index-by-Tag#agriculture) [#economics](Index-by-Tag#economics) [#tech-critique](Index-by-Tag#tech-critique) · [archived](https://web.archive.org/web/20210226224129/https://thinkingagriculture.io/what-silicon-valley-doesnt-understand-about-agriculture/)
 
 
-* https://www.preetamnath.com/blog/grow-shopify-micro-saas-to-25k-mrr-in-14-months
-* [Curve Detectors](https://distill.pub/2020/circuits/curve-detectors/)
-* [purely functional, declarative web apps in javascript](https://hyperapp.dev/)
-* https://github.com/FigrHed/Norns-on-Raspberry-pi/blob/master/README.md
-* [ez audio nativescript](https://market.nativescript.org/plugins/nativescript-ezaudio)
-* [audio streaming tumtumtum
-/
-StreamingKit](https://github.com/tumtumtum/StreamingKit)
-* [Surgical Reading: How to Read 12 Books at Once](https://superorganizers.substack.com/p/surgical-reading-how-to-read-12-books)
-* [being glue NO IDEA BLOG](https://noidea.dog/glue)
-* [What Silicon Valley Doesn’t Understand About Agriculture](http://thinkingagriculture.io/what-silicon-valley-doesnt-understand-about-agriculture/)
-* [Introducing App Clips](https://developer.apple.com/app-clips/)
-* [How to sell open source software | Opensource.com](https://opensource.com/article/20/6/sell-open-source-software)
-* [One simple yet crucial thing I learned from YC's StartupSchool](https://codarium.substack.com/p/one-simple-yet-crucial-thing-i-learned)
-* [GPT-3 May 2020 news](https://www.gwern.net/newsletter/2020/05#gpt-3)
-* [What I learned from looking at 200 machine learning tools](https://huyenchip.com/2020/06/22/mlops.html)
-* [Teaching physics to neural networks removes 'chaos blindness'](https://phys.org/news/2020-06-physics-neural-networks-chaos.html)
-* learn python oka mentoring https://pybit.es/
-* https://calebporzio.com/i-just-hit-dollar-100000yr-on-github-sponsors-heres-how-i-did-it
-* [Break the code barrier](https://webflow.com/)
-* [turbolinks
-/
-turbolinks](https://github.com/turbolinks/turbolinks)
-* [cookie recipes using tensorflow and lstm trekhleb
-/
-machine-learning-experiments](https://github.com/trekhleb/machine-learning-experiments/blob/master/assets/recipes_generation.en.md)
-* [tensorflow raspberry camera Christian Hollinger](https://chollinger.com/blog/2019/12/tensorflow-on-edge-or-building-a-smart-security-camera-with-a-raspberry-pi/)
-* [dabeaz-course
-/
-practical-python](https://github.com/dabeaz-course/practical-python)
-* [simple one page sites - Carrd](https://carrd.co/)
-* [Time to upgrade your monitor](https://tonsky.me/blog/monitors/)
-* [making yogurt Robert Mosolgo](https://rmosolgo.github.io/blog/2019/03/28/how-i-make-yogurt/)
-* [A gentle introduction to pointers using the C programming language](https://www.brainstobytes.com/a-gentle-introduction-to-pointers-in-c/)
-* [Random Search Wired Into Animals May Help Them Hunt](https://www.quantamagazine.org/random-search-wired-into-animals-may-help-them-hunt-20200611/)
-* [The Online Books Page](http://onlinebooks.library.upenn.edu/)
-* [Indie.vc: Unicorns Are Out, Profits Are In](https://marker.medium.com/indie-vc-unicorns-are-out-profits-are-in-648d2576319)
-* [Feynman Lectures on the Strong Interactions](https://www.math.columbia.edu/~woit/wordpress/?p=11782)
-* [databases on the radar - cool new databases TileDB](https://lucperkins.dev/blog/new-db-tech-1/)
-* [online drawing tool Excalidraw](https://excalidraw.com/)
-* [front end testing - cypress](https://www.cypress.io/?ref=producthunt)
-* [Alternative products to Galen Framework](https://www.producthunt.com/alternatives/galen-framework)
-* [Protractor JS testing](https://www.protractortest.org/#/)
-* [Storytelling tips for technical interviews](https://stanete.com/storytelling-tips-technical-interviews)
-* [The files from the United States government on 9/11, released by wiki leaks. gadsden0
-/
-wikileaks-9-11-files](https://github.com/gadsden0/wikileaks-9-11-files)
-* [The privilege of boredom](https://www.the-tls.co.uk/articles/privilege-boredom-philosophy-isolation-anil-gomes/)
-* [Introducing Piranha: An Open Source Tool to Automatically Delete Stale Code](https://eng.uber.com/piranha/)
-* [@adlrocha - How I built an IPFS crawler with libp2p](https://adlrocha.substack.com/p/adlrocha-how-i-built-an-ipfs-crawler)
-* [Love life. Love challenges. Love basketball. Always hungry to learn.](https://blog.phuaxueyong.com/post/2020-06-15-how-to-make-a-video-chat-app/)
-* [building a second brain
-I’m not an entrepreneur, freelancer, or executive – is this course right for me?](https://www.buildingasecondbrain.com/)
-* [SmartMatrix Library for Teensy 3 pixelmatix
-/
-SmartMatrix](https://github.com/pixelmatix/SmartMatrix)
-* [Driver for a LED Matrix of 9 32x16 RGB HUB75 Frans-Willem
-/
-LEDMatrixHUB75](https://github.com/Frans-Willem/LEDMatrixHUB75)
-* [hub75 led driver display](https://hackaday.com/tag/hub75/)
-* [A state-of-the-art open source chatbot](https://ai.facebook.com/blog/state-of-the-art-open-source-chatbot)
-* [Group video is better when
-people aren't talking over each other.](https://mixaba.com/)
-* [AI NEWS Synced](https://syncedreview.com/)
-* [CS 330: Deep Multi-Task and Meta Learning](https://cs330.stanford.edu/)
-* [never ending niches Stratechery by Ben Thompson](https://stratechery.com/2020/never-ending-niches/)
-* [Ask HN: Is there a whole universe of Chinese software that we don't see? | Hacker News](https://news.ycombinator.com/item?id=23472692)
-* [Grid.js 
-Advanced Table Plugin](https://gridjs.io/?hn) [[JS]]
-* [We can no longer ignore the potential of psychedelic drugs to treat depression](https://www.theguardian.com/commentisfree/2020/jun/08/psychedelic-drugs-treat-depression)
-* [The path to mastery - guild system](https://iuliangulea.com/blog/the-path-toward-mastery-how-to-become-an-expert/)
-* [No Design Development](https://nodesign.dev/)
-* [Zettelkasten note-taking in 10 minutes](https://blog.viktomas.com/posts/slip-box/)
-* [#12 - In Defense of Bad Ideas](https://surjan.substack.com/p/12-in-defense-of-bad-ideas)
-* [Ask HN: Is it too late to start creating content on YouTube? | Hacker News](https://news.ycombinator.com/item?id=23444750)
-* [Deep Fake Videos](https://myvoiceyourface.com/?1)
-* [DeepFaceDrawing Generates Photorealistic Portraits from Freehand Sketches](https://syncedreview.com/2020/06/04/deepfacedrawing-generates-photorealistic-portraits-from-freehand-sketches/)
-* [Why your programmers just want to code](https://medium.com/swlh/why-your-programmers-just-want-to-code-36da9973388e)
-* [Stanford lab envisions delivery drones that save energy by taking the bus](https://venturebeat.com/2020/06/03/stanford-lab-envisions-delivery-drones-that-save-energy-by-taking-the-bus/)
-* [How French “Intellectuals” Ruined the West: Postmodernism and Its Impact, Explained](https://areomagazine.com/2017/03/27/how-french-intellectuals-ruined-the-west-postmodernism-and-its-impact-explained/)
-* [Better Writing, Better Communication; 10 Years, 300 Posts, 200,000 Words – 4 Steps to Success](https://fredlybrand.com/2020/05/28/better-writing-better-communication-10-years-300-posts-200000-words-4-steps-to-success/)
-* [Why you will never become rich and famous like Silicon Valley Entrepreneurs](https://allagora.wordpress.com/2020/05/28/why-you-will-never-become-rich-and-famous-like-silicon-valley-entrepreneurs/)
-* [Caleb Ontiveros](https://www.calebontiveros.com/on-disproving-your-own-ideas/)
-* [Misc](https://jborichevskiy.com/ideas/)
-* [How not to spend half of my life on my screens](https://blogofjake.com/2020/05/21/how-not-to-spend-half-of-my-life-on-my-screens/)
-* [Dear freelancer, protect yourself.](https://cyberomin.github.io/tech/2020/05/30/dear-freelancer-protect-yourself.html)
-* [Do not negotiate with yourself](https://blogofjake.com/2020/05/19/do-not-negotiate-with-yourself/)
-* [Proving Yourself Wrong Will Prove You Right Every Time](https://joebalcom.blog/2020/06/01/be-wrong/)
-* [Caleb Ontiveros](https://www.calebontiveros.com/against-the-ontological-relevance-of-meditation/)
-* [How to make sure to fail your startup](https://blog.luap.info/how-to-make-sure-to-fail-your-startup.html)
-* [one thing at a time](https://thenuka.io/doing-one-thing-at-a-time/)
-* [Why do you forget most of what you read?](https://blog.viktomas.com/posts/reading-is-hard/)
-* [Why a CSS Kit made $500K in 3 days!](https://jay.kanakiya.in/blog/why-a-css-kit-made-500k-in-3-days/)
-* [Here’s what I didn’t know about “content”](https://www.matuzo.at/blog/heres-what-i-didnt-know-about-content/)
-* [P2: WordPress for Groups](https://p2theme.com/)
-* [Mute background noise
-in any communication app](https://krisp.ai/)
-* **[grow your podcast](https://colinkeeley.com/blog/how-to-actually-grow-your-podcast)**
-## Django code smells and inefficiencies
-* [Worst practices in Django you have ever seen [closed]](https://stackoverflow.com/questions/2058532/worst-practices-in-django-you-have-ever-seen)
-* [Issues](https://code.djangoproject.com/wiki/NewbieMistakes)
-* [Top 10 Mistakes that Django Developers Make](https://www.toptal.com/django/django-top-10-mistakes)
-* [Documentation](https://docs.djangoproject.com/en/3.0/topics/performance/)
-* [Documentation](https://docs.djangoproject.com/en/3.0/misc/design-philosophies/)
+<!-- curator-nav -->
 
-## Django profiling
-* [django profiling jazzband
-/
-django-silk](https://github.com/jazzband/django-silk)
-* [Profiling Django](https://stackoverflow.com/questions/2361985/profiling-django)
-* [Django profiler: My journey to code optimization](https://medium.com/@hggoyal06/django-profiler-my-journey-to-code-optimization-5c66fbdf8c75)
-* [django-profiler 2.0.0](https://pypi.org/project/django-profiler/)
-* **[Profiling & Optimizing Bottlenecks In Django](https://avilpage.com/2019/08/django-profile-optimize-views.html)**
-* **[Faster Django Profiling](https://www.gun.io/blog/fast-as-fuck-django-part-1-using-a-profiler)**
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
 
+**2020**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
 
-* [Tracking Down a Freaky Python Memory Leak](https://benbernardblog.com/tracking-down-a-freaky-python-memory-leak/#monitoringmemoryusingperformancemonitor)
-* [Identifying memory leaks](https://pympler.readthedocs.io/en/latest/muppy.html#muppy)
-* [gc — Garbage Collector interface](https://docs.python.org/3.8/library/gc.html#gc.DEBUG_LEAK)
-* [memory leaks](https://adamj.eu/tech/2019/09/19/working-around-memory-leaks-in-your-django-app/)
-* [RkBlog](https://rk.edu.pl/en/profiling-django-object-size-and-memory-usage-pympler/)
-* [django profiling hotshot](https://rk.edu.pl/en/django-profiling-hotshot-and-kcachegrind/)
-* [Issues](https://code.djangoproject.com/wiki/ProfilingDjango)
-* [How to Profile Memory Usage in Python](https://www.pluralsight.com/blog/tutorials/how-to-profile-memory-usage-in-python)
-* [Hunting for Memory Leaks in Python applications](https://medium.com/zendesk-engineering/hunting-for-memory-leaks-in-python-applications-6824d0518774)
----------------------
-* [Is a trillion-dollars worth of programming lying on the ground ?](https://blog.cerebralab.com/Is_a_trillion-dollar_worth_of_programming_lying_on_the_ground)
-* **[keyboard layout analyzer Configuration](http://patorjk.com/keyboard-layout-analyzer/#/config)**
-* https://github.com/johnboiles/obs-mac-virtualcam
-* [Easy P2P file transfer powered by WebRTC cowbell
-/
-sharedrop](https://github.com/cowbell/sharedrop)
-* [zero knowledge proof applied to auctions](https://courses.csail.mit.edu/6.857/2019/project/18-doNascimento-Kumari-Ganesan.pdf)
-* [Introducing P2P Matrix mesh communicator](https://matrix.org/blog/2020/06/02/introducing-p-2-p-matrix)
-* [GANs in computer vision - semantic image synthesis and learning a generative model from a single image](https://theaisummer.com/)
-* **[managers playbook ksindi/managers-playbook](https://github.com/ksindi/managers-playbook)**
-* [10 Essential One-To-One Meeting Agendas For Managers](https://www.saberr.com/blog-posts/10-essential-one-to-one-meeting-agendas-for-managers)
-* [A Visual Guide To React Mental Models, Part 2: UseState, UseEffect And Lifecycles](https://obedparla.com/code/a-visual-guide-to-react-mental-models-part-2-use-state-use-effect-and-lifecycles/)
-* [video inference for human body pose mkocabas
-/
-VIBE](https://github.com/mkocabas/VIBE)
-* https://www.thisdx7cartdoesnotexist.com/
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)
