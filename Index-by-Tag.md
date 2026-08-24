@@ -450,7 +450,7 @@
 * **C** [FounderPool - De-Risk Equity Across Startups](https://founderpools.com/) - Platform for pooling startup equity across multiple founders to distribute entrepreneurial risk.
 * **D** [How to Validate Your Startup Idea Quickly](https://amanjain.substack.com/p/how-to-validate-your-startup-idea) - (unverified - page not reachable)
 * **D** [Starthouse: The Largest Collection of Startup Pitch Decks](https://starthouse.xyz/?ref=hn) - (unverified - page not reachable)
-* **D** [When Writing Too Much Code Kills Your Business](https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20240211215749/https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975)
+* **D** [When Writing Too Much Code Kills Your Business](https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975) - (unverified - page not reachable)
 
 <a name="open-source"></a>
 ## #open-source  (18)
@@ -972,7 +972,7 @@
 * **C** [Modal Analysis: Vibration Study Methods](https://en.wikipedia.org/wiki/Modal_analysis) - Technical overview of modal analysis methodology for studying structural vibration and resonance characteristics.
 * **C** [Why the Cessna Is Such a Badass Plane](https://www.popularmechanics.com/flight/a29417998/cessna-badass-plane/) - Engineering and history of the versatile Cessna aircraft and its dominance in aviation training.  · [M](For-Maciek)
 * **C** [Technology That Changed Air Travel](https://retool.com/blog/air-travel-software/) - History and engineering of transformative technologies reshaping commercial aviation industry.  · [M](For-Maciek)
-* **D** [When Writing Too Much Code Kills Your Business](https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20240211215749/https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975)
+* **D** [When Writing Too Much Code Kills Your Business](https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975) - (unverified - page not reachable)
 
 <a name="entrepreneurship"></a>
 ## #entrepreneurship  (9)
@@ -1890,7 +1890,7 @@
 
 * **B** [Building Personal Moats and Killer Features](https://productlessons.substack.com/p/building-personal-moats-and-killer) - Product strategy essay on defensible advantages through paradoxes and psychological boldness.
 * **B** [Tweet Photo got acquired – Product journey story](https://marc.io/tweet-photo-acquired) - Case study of Medium post becoming SaaS product then acquisition; indie hacker journey.
-* **D** [When Writing Too Much Code Kills Your Business](https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20240211215749/https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975)
+* **D** [When Writing Too Much Code Kills Your Business](https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975) - (unverified - page not reachable)
 * **D** [Why a CSS Kit Made $500K in 3 Days!](https://jay.kanakiya.in/blog/why-a-css-kit-made-500k-in-3-days/) - (unverified - page not reachable)
 
 <a name="retro-computing"></a>

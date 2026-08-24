@@ -2,7 +2,7 @@
 
 These URLs no longer resolve. Where the Wayback Machine had a copy, the archived version is linked and the description was read from it.
 
-## Work - AI, code, business  (41)
+## Work - AI, code, business  (40)
 
 * **B** [Prevent Scrum from Turning Great Developers Average](https://softwareengineering.stackexchange.com/questions/410482/how-do-i-prevent-scrum-from-turning-great-developers-into-average-developers) - Discussion on maintaining developer skills and autonomy within Scrum project management frameworks.  · [#team-management](Index-by-Tag#team-management) [#engineering-culture](Index-by-Tag#engineering-culture) · [archived](https://web.archive.org/web/20260311051357/https://softwareengineering.stackexchange.com/questions/410482/how-do-i-prevent-scrum-from-turning-great-developers-into-average-developers)
 * **C** [20 Lessons I've Learned As A 15 Year Old Web Developer](https://joshternyak.com/lessons-learned/index.html) - A teenage web developer's practical lessons from building projects early in his career.  · [#web-dev](Index-by-Tag#web-dev) [#early-career](Index-by-Tag#early-career) [#lessons](Index-by-Tag#lessons) · `dead`
@@ -43,7 +43,6 @@ These URLs no longer resolve. Where the Wayback Machine had a copy, the archived
 * **D** [Todorant: Smart Todo App](https://sideprojects.net/posts/ugZ55GHCBimcC5jAD/todorant-smart-todo-app-that-tricks-brain-into-completing) - (unverified - page not reachable)  · [#productivity](Index-by-Tag#productivity) [#tools](Index-by-Tag#tools) · [archived](https://web.archive.org/web/20220924052023/https://sideprojects.net/posts/ugZ55GHCBimcC5jAD/todorant-smart-todo-app-that-tricks-brain-into-completing)
 * **D** [VC Firms Contacts List](https://www.buymeacoffee.com/l/tOWosCm39) - (unverified - page not reachable)  · [#vc-contacts](Index-by-Tag#vc-contacts) [#fundraising](Index-by-Tag#fundraising) · `dead`
 * **D** [Web Audio API: Audio Visualizations](https://dwayne.xyz/post/audio-visualizations-web-audio-api) - (unverified - page not reachable)  · [#web-audio](Index-by-Tag#web-audio) [#visualization](Index-by-Tag#visualization) · [archived](https://web.archive.org/web/20260413055531/https://dwayne.xyz/post/audio-visualizations-web-audio-api)
-* **D** [When Writing Too Much Code Kills Your Business](https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975) - (unverified - page not reachable)  · [#startup](Index-by-Tag#startup) [#product](Index-by-Tag#product) [#engineering](Index-by-Tag#engineering) · [archived](https://web.archive.org/web/20240211215749/https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975)
 * **D** [WorldBrain Open Collective](https://opencollective.com/worldbrain) - (unverified - page not reachable)  · [#open-source](Index-by-Tag#open-source) [#tools](Index-by-Tag#tools) · [archived](https://web.archive.org/web/20250123201327/https://opencollective.com/worldbrain)
 
 ## Music - synths, MIDI, audio  (8)

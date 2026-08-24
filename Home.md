@@ -1,6 +1,6 @@
 # 2020
 
-908 links curated - 894 kept, 14 quarantined as [noise](Noise). 67 unreachable (54 readable via [archive](Dead-Links)).
+908 links curated - 894 kept, 14 quarantined as [noise](Noise). 66 unreachable (53 readable via [archive](Dead-Links)).
 
 ## Start here
 

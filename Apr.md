@@ -46,7 +46,7 @@
 * **C** [FoundersList - Find Your Startup Cofounder](https://founderslist.com/cofounders) - Platform with 320+ cofounder listings for startup matching, free and worldwide.  · [#startups](Index-by-Tag#startups) [#networking](Index-by-Tag#networking) [#cofounders](Index-by-Tag#cofounders)
 * **D** [CS Unplugged - Computer Science Without Computer](https://csunplugged.org/en/) - (unverified - page not reachable)  · [#education](Index-by-Tag#education) [#computer-science](Index-by-Tag#computer-science) [#learning](Index-by-Tag#learning) · [archived](https://web.archive.org/web/20260812010411/https://www.csunplugged.org/en/)
 * **D** [Kurs Python od Podstaw - Akademia Kodu](https://elearning.akademiakodu.pl/product/kurs-python-od-podstaw/) - (unverified - page not reachable)  · [#python](Index-by-Tag#python) [#polish-content](Index-by-Tag#polish-content) [#course](Index-by-Tag#course)
-* **D** [When Writing Too Much Code Kills Your Business](https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975) - (unverified - page not reachable)  · [#startup](Index-by-Tag#startup) [#product](Index-by-Tag#product) [#engineering](Index-by-Tag#engineering) · [archived](https://web.archive.org/web/20240211215749/https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975)
+* **D** [When Writing Too Much Code Kills Your Business](https://www.indiehackers.com/post/when-writing-too-much-code-kills-your-business-3150e57975) - (unverified - page not reachable)  · [#startup](Index-by-Tag#startup) [#product](Index-by-Tag#product) [#engineering](Index-by-Tag#engineering)
 
 <a name="music"></a>
 ## Music - synths, MIDI, audio
